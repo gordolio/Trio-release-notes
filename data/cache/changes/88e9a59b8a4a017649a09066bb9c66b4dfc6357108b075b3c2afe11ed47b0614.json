@@ -1,0 +1,23 @@
+{
+  "inputHash": "6880f1006f4e4eb5f4527e7837295736539d0bfdf9fbda9f8da40473f4a93f43",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1730",
+    "title": "Unify insulin decimal formatting",
+    "changes": [
+      "Insulin amounts now show up to three decimals and respect your locale.",
+      "Pumps using 0.025 U steps will display the third decimal when set that precisely."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1730",
+      "commit:d8790d5a22a5",
+      "diff:88e9a59b8a4a"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

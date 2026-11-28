@@ -1,0 +1,22 @@
+{
+  "inputHash": "f5ff044b749049f642744e75b2a682c41f6de6bf8ca538910d29179ef0be22a9",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1791",
+    "title": "Snooze label uses app duration formatting",
+    "changes": [
+      "Snooze pill now uses the app's shared duration formatter.",
+      "Units, spacing, and spoken wording for snoozed alarms now match other duration labels."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1791",
+      "diff:935ef9f2e5e5"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

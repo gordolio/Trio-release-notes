@@ -1,0 +1,21 @@
+{
+  "inputHash": "583379dad62c4789928b00dac1cb91e48216b0c053f6bb3c348fe68a73140786",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1812",
+    "title": "Watch ignores Low/High alarms turned off on phone",
+    "changes": [
+      "The watch no longer sounds Low or High alarms that are turned off on the phone."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1812",
+      "diff:b488595fa3c9"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

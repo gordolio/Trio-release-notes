@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio Build ad21ba9</title>
+  <style>
+    :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
+    body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    section { margin-top: 2.5rem; }
+    article { border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding: 1rem 0; }
+    .sources, footer { font-size: .875rem; opacity: .8; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trio Build ad21ba9</h1>
+    <p>Built 2026-11-28T19:51:20.000Z from <code>2609c72..ad21ba9</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Snooze label uses app duration formatting</h3><ul><li>Snooze pill now uses the app&#39;s shared duration formatter.</li><li>Units, spacing, and spoken wording for snoozed alarms now match other duration labels.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1791" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Apple Watch: Dexcom G7 &amp; Configurable Complications</h3><ul><li>Trio can read Dexcom G7 directly on Apple Watch and adds configurable Apple Watch complications.</li><li>Complications can show glucose, a gauge, IOB, a chart or loop status and show stale readings as --.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1809" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Watch ignores Low/High alarms turned off on phone</h3><ul><li>The watch no longer sounds Low or High alarms that are turned off on the phone.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1812" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Reject remote boluses and carbs unknown to sender</h3><ul><li>Remote bolus and meal commands are refused if the sender couldn&#39;t have seen recent treatments.</li><li>Commands must be recent, won&#39;t run twice, and a refused meal no longer leaves carbs saved.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1789" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Unify insulin decimal formatting</h3><ul><li>Insulin amounts now show up to three decimals and respect your locale.</li><li>Pumps using 0.025 U steps will display the third decimal when set that precisely.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1730" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Remove unused code and packages</h3><ul><li>Removed unused Swift packages, helper, imports, and dead files. No user-facing changes.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1795" rel="noreferrer">View source on GitHub</a></p></article></section>
+  </main>
+  <footer>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/46181001154">Source workflow 46181001154</a></p>
+  </footer>
+</body>
+</html>

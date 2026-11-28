@@ -1,0 +1,22 @@
+{
+  "inputHash": "cdda3b489ab73016ec0952fefbdf678cd7fc53be997ffeb614dbaeb2577fc980",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1809",
+    "title": "Apple Watch: Dexcom G7 & Configurable Complications",
+    "changes": [
+      "Trio can read Dexcom G7 directly on Apple Watch and adds configurable Apple Watch complications.",
+      "Complications can show glucose, a gauge, IOB, a chart or loop status and show stale readings as --."
+    ],
+    "category": "new-features",
+    "sourceIds": [
+      "pr:nightscout/Trio#1809",
+      "commit:871c9dc2eaba"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

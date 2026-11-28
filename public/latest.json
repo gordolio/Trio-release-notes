@@ -1,50 +1,192 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 45908423494,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/45908423494",
+    "sourceWorkflowRunId": 46181001154,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/46181001154",
     "sourceBranch": "dev",
-    "previousBuiltSha": "9f8982fc1a8c3b540b6b6d288fd0c9f2034b57d3",
-    "currentBuiltSha": "2609c72f585f300fd7d8c085b26c10f27601cb54",
-    "shortSha": "2609c72",
-    "buildDate": "2026-11-26T23:29:51.000Z",
-    "generationDate": "2026-11-26T23:40:05.744Z",
+    "previousBuiltSha": "2609c72f585f300fd7d8c085b26c10f27601cb54",
+    "currentBuiltSha": "ad21ba9a8e491da8698a7b5507e267e5c87a7f52",
+    "shortSha": "ad21ba9",
+    "buildDate": "2026-11-28T19:51:20.000Z",
+    "generationDate": "2026-11-28T20:16:08.584Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1810",
-      "title": "Updated remote control security and crash fix",
+      "changeId": "pr:nightscout/Trio#1791",
+      "title": "Snooze label uses app duration formatting",
       "changes": [
-        "Remote control encryption and push token signing now use CryptoKit.",
-        "Trio no longer crashes when it receives a malformed remote command."
+        "Snooze pill now uses the app's shared duration formatter.",
+        "Units, spacing, and spoken wording for snoozed alarms now match other duration labels."
       ],
-      "category": "fixes",
+      "category": "interface-improvements",
       "sourceIds": [
-        "pr:nightscout/Trio#1810",
-        "commit:7e1f3d41d0bc"
+        "pr:nightscout/Trio#1791",
+        "diff:935ef9f2e5e5"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1810"
+        "pr:nightscout/Trio#1791"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1810",
+          "id": "pr:nightscout/Trio#1791",
           "type": "pull-request",
-          "title": "nightscout/Trio#1810: Replace CryptoSwift and SwiftJWT with CryptoKit",
-          "url": "https://github.com/nightscout/Trio/pull/1810"
+          "title": "nightscout/Trio#1791: Use the shared duration formatter for the snooze pill",
+          "url": "https://github.com/nightscout/Trio/pull/1791"
         },
         {
-          "id": "commit:7e1f3d41d0bc",
+          "id": "diff:935ef9f2e5e5",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1791",
+          "url": "https://github.com/gordolio/Trio/compare/d37fe347e0b0758510e58f9edb0bae14b8a3dc64...8e00ac77708a1f419ddfaf9b795befe71eabd7d1"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1809",
+      "title": "Apple Watch: Dexcom G7 & Configurable Complications",
+      "changes": [
+        "Trio can read Dexcom G7 directly on Apple Watch and adds configurable Apple Watch complications.",
+        "Complications can show glucose, a gauge, IOB, a chart or loop status and show stale readings as --."
+      ],
+      "category": "new-features",
+      "sourceIds": [
+        "pr:nightscout/Trio#1809",
+        "commit:871c9dc2eaba"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1809"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1809",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1809: Add Dexcom G7 Direct to Watch support and Configurable Complications",
+          "url": "https://github.com/nightscout/Trio/pull/1809"
+        },
+        {
+          "id": "commit:871c9dc2eaba",
           "type": "commit",
-          "title": "Replace CryptoSwift and SwiftJWT with CryptoKit (#1810)",
-          "url": "https://github.com/gordolio/Trio/commit/7e1f3d41d0bc6b076108bd77d268f489aa04b574"
+          "title": "Add Dexcom G7 Direct to Watch support and Configurable Complications (#1809)",
+          "url": "https://github.com/gordolio/Trio/commit/871c9dc2eaba776ad03acf5d2b49b59929bdabdf"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1812",
+      "title": "Watch ignores Low/High alarms turned off on phone",
+      "changes": [
+        "The watch no longer sounds Low or High alarms that are turned off on the phone."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1812",
+        "diff:b488595fa3c9"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1812"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1812",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1812: Watch: no Low or High alarm when it's off on the phone; build the watch tests",
+          "url": "https://github.com/nightscout/Trio/pull/1812"
+        },
+        {
+          "id": "diff:b488595fa3c9",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1812",
+          "url": "https://github.com/gordolio/Trio/compare/8b45890ad2d28bb15f0ab335a339fd07bba09a1a...e68603b10a4b0d3e1e77305a0c32208dd214e308"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1789",
+      "title": "Reject remote boluses and carbs unknown to sender",
+      "changes": [
+        "Remote bolus and meal commands are refused if the sender couldn't have seen recent treatments.",
+        "Commands must be recent, won't run twice, and a refused meal no longer leaves carbs saved."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1789",
+        "commit:7e677983f3bc"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1789"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1789",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1789: Refuse remote boluses and carbs that the sender did not know about",
+          "url": "https://github.com/nightscout/Trio/pull/1789"
+        },
+        {
+          "id": "commit:7e677983f3bc",
+          "type": "commit",
+          "title": "Refuse remote boluses and carbs that the sender did not know about (#1789)",
+          "url": "https://github.com/gordolio/Trio/commit/7e677983f3bcd5e104e9db39e545a5c2bcc64527"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1730",
+      "title": "Unify insulin decimal formatting",
+      "changes": [
+        "Insulin amounts now show up to three decimals and respect your locale.",
+        "Pumps using 0.025 U steps will display the third decimal when set that precisely."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1730",
+        "commit:d8790d5a22a5",
+        "diff:88e9a59b8a4a"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1730"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1730",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1730: Fix insulin decimals and unify insulin formatting",
+          "url": "https://github.com/nightscout/Trio/pull/1730"
+        },
+        {
+          "id": "commit:d8790d5a22a5",
+          "type": "commit",
+          "title": "Fix insulin decimals and unify insulin formatting (#1730)",
+          "url": "https://github.com/gordolio/Trio/commit/d8790d5a22a5300536c06ee9dfe94b1e116ee9c8"
+        },
+        {
+          "id": "diff:88e9a59b8a4a",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1730",
+          "url": "https://github.com/gordolio/Trio/compare/48a440803a0f1ad7837d2b79730fdcbeb6d740f4...d8790d5a22a5300536c06ee9dfe94b1e116ee9c8"
         }
       ]
     }
@@ -88,7 +230,48 @@
     {
       "category": "internal-and-build-system",
       "title": "Internal and Build-System Changes",
-      "items": []
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1795",
+          "title": "Remove unused code and packages",
+          "changes": [
+            "Removed unused Swift packages, helper, imports, and dead files. No user-facing changes."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1795",
+            "commit:43fed53ba81a",
+            "diff:ad17111a88f7"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1795"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1795",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1795: Remove unused dependencies and dead code",
+              "url": "https://github.com/nightscout/Trio/pull/1795"
+            },
+            {
+              "id": "commit:43fed53ba81a",
+              "type": "commit",
+              "title": "Remove unused dependencies and dead code (#1795)",
+              "url": "https://github.com/gordolio/Trio/commit/43fed53ba81acf29d80f74eeba8911ada29acf4e"
+            },
+            {
+              "id": "diff:ad17111a88f7",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1795",
+              "url": "https://github.com/gordolio/Trio/compare/d388b85f107f17fcf71cab8bb98c9ad55588a659...43fed53ba81acf29d80f74eeba8911ada29acf4e"
+            }
+          ]
+        }
+      ]
     },
     {
       "category": "known-concerns",
@@ -100,41 +283,215 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1810,
-      "title": "Replace CryptoSwift and SwiftJWT with CryptoKit",
-      "body": "Remote control used CryptoSwift to decrypt commands and SwiftJWT to sign the token for confirmation pushes. Both now use CryptoKit, which removes SwiftJWT and its six dependencies. CryptoSwift stays because OmnipodKit still uses it. LoopFollow does not need any changes. It also fixes a crash when Trio received a malformed command. Added tests to cover token signing and caching.\n",
+      "number": 1791,
+      "title": "Use the shared duration formatter for the snooze pill",
+      "body": "Refs #1780\n\nThe snooze pill was missed in #1743 and still builds its own \"15 m\" label.\nIt now uses the same duration formatter as the other labels, so its units\nand spacing follow the rest of the app.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1810",
-      "mergedAt": "2026-11-25T20:32:51Z"
+      "url": "https://github.com/nightscout/Trio/pull/1791",
+      "mergedAt": "2026-11-28T07:58:28Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1810,
-      "title": "Replace CryptoSwift and SwiftJWT with CryptoKit",
-      "body": "Remote control used CryptoSwift to decrypt commands and SwiftJWT to sign the token for confirmation pushes. Both now use CryptoKit, which removes SwiftJWT and its six dependencies. CryptoSwift stays because OmnipodKit still uses it. LoopFollow does not need any changes. It also fixes a crash when Trio received a malformed command. Added tests to cover token signing and caching.\n",
+      "number": 1791,
+      "title": "Use the shared duration formatter for the snooze pill",
+      "body": "Refs #1780\n\nThe snooze pill was missed in #1743 and still builds its own \"15 m\" label.\nIt now uses the same duration formatter as the other labels, so its units\nand spacing follow the rest of the app.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1810",
-      "mergedAt": "2026-11-25T20:32:51Z"
+      "url": "https://github.com/nightscout/Trio/pull/1791",
+      "mergedAt": "2026-11-28T07:58:28Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1795,
+      "title": "Remove unused dependencies and dead code",
+      "body": "Removes two Swift packages that are not used, IndexedCollection helper, three unused imports and two dead files.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1795",
+      "mergedAt": "2026-11-27T05:18:17Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1795,
+      "title": "Remove unused dependencies and dead code",
+      "body": "Removes two Swift packages that are not used, IndexedCollection helper, three unused imports and two dead files.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1795",
+      "mergedAt": "2026-11-27T05:18:17Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1809,
+      "title": "Add Dexcom G7 Direct to Watch support and Configurable Complications",
+      "body": "This PR brings the work from @EJM0 and @kristinkand for Dexcom G7 direct-to-watch, together with @paulingham 's work on the configurable Apple Watch complications. The two PR's (#1749 and #1723) will be closed and this PR will be tested and merged when it's ready.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1809",
+      "mergedAt": "2026-11-27T06:38:23Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1809,
+      "title": "Add Dexcom G7 Direct to Watch support and Configurable Complications",
+      "body": "This PR brings the work from @EJM0 and @kristinkand for Dexcom G7 direct-to-watch, together with @paulingham 's work on the configurable Apple Watch complications. The two PR's (#1749 and #1723) will be closed and this PR will be tested and merged when it's ready.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1809",
+      "mergedAt": "2026-11-27T06:38:23Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1812,
+      "title": "Watch: no Low or High alarm when it's off on the phone; build the watch tests",
+      "body": "Follow-up to #1809, the two points from my review there.\n\n- When a Low or High alarm is off on the phone, the phone sends 0, which the watch keeps as no threshold. `WatchAlarms` then fell back to the target range, so with High alarms off the watch still sounded \"High Glucose\" at the top of the range while showing its own readings. It now sounds nothing for an alarm without a threshold. The phone sends the thresholds in the same state as the sensor configuration, so a watch reading the sensor itself always has them.\n- The watch app's module is `Trio` since #1809, but the watch tests still imported `Trio_Watch_App`, so the test target didn't build. They now import `Trio`.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1812",
+      "mergedAt": "2026-11-28T07:49:42Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1812,
+      "title": "Watch: no Low or High alarm when it's off on the phone; build the watch tests",
+      "body": "Follow-up to #1809, the two points from my review there.\n\n- When a Low or High alarm is off on the phone, the phone sends 0, which the watch keeps as no threshold. `WatchAlarms` then fell back to the target range, so with High alarms off the watch still sounded \"High Glucose\" at the top of the range while showing its own readings. It now sounds nothing for an alarm without a threshold. The phone sends the thresholds in the same state as the sensor configuration, so a watch reading the sensor itself always has them.\n- The watch app's module is `Trio` since #1809, but the watch tests still imported `Trio_Watch_App`, so the test target didn't build. They now import `Trio`.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1812",
+      "mergedAt": "2026-11-28T07:49:42Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1789,
+      "title": "Refuse remote boluses and carbs that the sender did not know about",
+      "body": "A remote command can arrive minutes after it was sent, and by then a bolus or carbs may have been added that the sender never saw. Dev already refuses a bolus when boluses since the send time reach 20 %. This adds what was missing: LoopFollow sends the Nightscout id of the newest treatment it had, and Trio now saves the Nightscout id of each uploaded bolus and carb entry for 24 hours, so treatments that were not uploaded yet or that the sender had not fetched also count, and so do a running bolus and backdated carbs. The command runs as sent or is refused, never reduced. The same change is open for Loop in LoopKit/LoopWorkspace#594.\n\nCommands are now accepted from 12 minutes old to 2 minutes ahead, handled one at a time, and a command that already ran is not run again.\n\nBug fix: a meal command saved the carbs first and checked the bolus afterwards, so a refused bolus left the carbs saved. The bolus is now checked first.\n\nTested on an iPhone with a simulated pump, LoopFollow on a second phone, real push notifications and a test Nightscout. All passed:\n\n- The same cases as for Loop.\n- A meal whose bolus is refused saves nothing.\n- The same command sent twice runs once.\n\nCompanion: loopandlearn/LoopFollow#842.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1789",
+      "mergedAt": "2026-11-28T16:10:11Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1789,
+      "title": "Refuse remote boluses and carbs that the sender did not know about",
+      "body": "A remote command can arrive minutes after it was sent, and by then a bolus or carbs may have been added that the sender never saw. Dev already refuses a bolus when boluses since the send time reach 20 %. This adds what was missing: LoopFollow sends the Nightscout id of the newest treatment it had, and Trio now saves the Nightscout id of each uploaded bolus and carb entry for 24 hours, so treatments that were not uploaded yet or that the sender had not fetched also count, and so do a running bolus and backdated carbs. The command runs as sent or is refused, never reduced. The same change is open for Loop in LoopKit/LoopWorkspace#594.\n\nCommands are now accepted from 12 minutes old to 2 minutes ahead, handled one at a time, and a command that already ran is not run again.\n\nBug fix: a meal command saved the carbs first and checked the bolus afterwards, so a refused bolus left the carbs saved. The bolus is now checked first.\n\nTested on an iPhone with a simulated pump, LoopFollow on a second phone, real push notifications and a test Nightscout. All passed:\n\n- The same cases as for Loop.\n- A meal whose bolus is refused saves nothing.\n- The same command sent twice runs once.\n\nCompanion: loopandlearn/LoopFollow#842.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1789",
+      "mergedAt": "2026-11-28T16:10:11Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1730,
+      "title": "Fix insulin decimals and unify insulin formatting",
+      "body": "Unify insulin formatting so bolus and basal amounts show the same way while following the user's locale. \r\n\r\n- Bolus and basal amounts show up to three decimals, pumps with 0.05 or 0.1 steps see the same numbers as before\r\n- Pumps with 0.025 U steps no longer lose the third decimal, if used at that precision\r\n- Removed `bolusFormatter` and `decimalFormatterWithThreeFractionDigits`, all insulin amounts use the new `.insulin` format style\r\n\r\nTranslation keys are unchanged.\r\n\r\nI'll follow up with TDD, carbs/COB and Watch/Live Activity in separate PRs.\r\n\r\nFrench locale\r\n| Before | After |\r\n| :---: | :---: |\r\n| <img width=\"1186\" height=\"238\" alt=\"Before_Screenshot iPhone 17 02 11 2026  at 18 59 15\" src=\"https://github.com/user-attachments/assets/5ae41add-714a-45e9-9671-ebe3229d79d3\" /> | <img width=\"1166\" height=\"258\" alt=\"Screenshot iPhone 17 02 11 2026  at 19 43 47\" src=\"https://github.com/user-attachments/assets/5a107178-aaca-48fa-a184-ff4806495e69\" /> |\r\n\r\n\r\n\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1730",
+      "mergedAt": "2026-11-28T18:11:08Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1730,
+      "title": "Fix insulin decimals and unify insulin formatting",
+      "body": "Unify insulin formatting so bolus and basal amounts show the same way while following the user's locale. \r\n\r\n- Bolus and basal amounts show up to three decimals, pumps with 0.05 or 0.1 steps see the same numbers as before\r\n- Pumps with 0.025 U steps no longer lose the third decimal, if used at that precision\r\n- Removed `bolusFormatter` and `decimalFormatterWithThreeFractionDigits`, all insulin amounts use the new `.insulin` format style\r\n\r\nTranslation keys are unchanged.\r\n\r\nI'll follow up with TDD, carbs/COB and Watch/Live Activity in separate PRs.\r\n\r\nFrench locale\r\n| Before | After |\r\n| :---: | :---: |\r\n| <img width=\"1186\" height=\"238\" alt=\"Before_Screenshot iPhone 17 02 11 2026  at 18 59 15\" src=\"https://github.com/user-attachments/assets/5ae41add-714a-45e9-9671-ebe3229d79d3\" /> | <img width=\"1166\" height=\"258\" alt=\"Screenshot iPhone 17 02 11 2026  at 19 43 47\" src=\"https://github.com/user-attachments/assets/5a107178-aaca-48fa-a184-ff4806495e69\" /> |\r\n\r\n\r\n\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1730",
+      "mergedAt": "2026-11-28T18:11:08Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "7e1f3d41d0bc6b076108bd77d268f489aa04b574",
-      "subject": "Replace CryptoSwift and SwiftJWT with CryptoKit (#1810)",
+      "sha": "9d1ca17b82601a549b4707ba7af2725814e824bd",
+      "subject": "Use the shared duration formatter for the snooze pill",
       "author": "Luka Zivkovic",
-      "authoredAt": "2026-11-25T21:32:49+01:00"
+      "authoredAt": "2026-11-19T21:40:39+01:00"
     },
     {
-      "sha": "d388b85f107f17fcf71cab8bb98c9ad55588a659",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.89 [skip ci]",
+      "sha": "7c019936c3ac446053cdd7685dad99350df60b40",
+      "subject": "Merge branch 'dev' into fix/format-snooze-pill",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-22T22:59:05-07:00"
+    },
+    {
+      "sha": "e6ffc75b298105969ea60cc2a51a930d2da73744",
+      "subject": "Merge branch 'dev' into fix/format-snooze-pill",
+      "author": "Luka Zivkovic",
+      "authoredAt": "2026-11-23T22:52:53+01:00"
+    },
+    {
+      "sha": "43fed53ba81acf29d80f74eeba8911ada29acf4e",
+      "subject": "Remove unused dependencies and dead code (#1795)",
+      "author": "Luka Zivkovic",
+      "authoredAt": "2026-11-27T06:18:16+01:00"
+    },
+    {
+      "sha": "165915b1d8ce176ca1a37d9e50a19e3e263f63a3",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.90 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-11-25T20:33:00Z"
+      "authoredAt": "2026-11-27T05:18:28Z"
     },
     {
-      "sha": "2609c72f585f300fd7d8c085b26c10f27601cb54",
-      "subject": "Merge branch 'nightscout:dev' into dev",
+      "sha": "871c9dc2eaba776ad03acf5d2b49b59929bdabdf",
+      "subject": "Add Dexcom G7 Direct to Watch support and Configurable Complications (#1809)",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-11-27T07:38:22+01:00"
+    },
+    {
+      "sha": "8b45890ad2d28bb15f0ab335a339fd07bba09a1a",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.91 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-27T06:38:37Z"
+    },
+    {
+      "sha": "307ca6fac3c78eecdef8a2d45e5681a6a93be281",
+      "subject": "Watch: sound no Low or High alarm that is off on the phone; build the watch tests",
+      "author": "manu-d6s",
+      "authoredAt": "2026-11-27T08:36:25Z"
+    },
+    {
+      "sha": "e68603b10a4b0d3e1e77305a0c32208dd214e308",
+      "subject": "Merge pull request #1812 from manu-d6s/watch-direct-read-fixes",
+      "author": "Marvin Polscheit",
+      "authoredAt": "2026-11-28T07:49:40Z"
+    },
+    {
+      "sha": "e15e4b881b3a96a59dab1a63f5c1dca294e85da4",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.92 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-28T07:49:51Z"
+    },
+    {
+      "sha": "8e00ac77708a1f419ddfaf9b795befe71eabd7d1",
+      "subject": "Merge pull request #1791 from lolzivkovic/fix/format-snooze-pill",
+      "author": "Marvin Polscheit",
+      "authoredAt": "2026-11-28T07:58:27Z"
+    },
+    {
+      "sha": "712abf08bafb0809ce878748e0129911e62dd4bb",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.93 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-28T07:58:39Z"
+    },
+    {
+      "sha": "7e677983f3bcd5e104e9db39e545a5c2bcc64527",
+      "subject": "Refuse remote boluses and carbs that the sender did not know about (#1789)",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-11-28T17:10:10+01:00"
+    },
+    {
+      "sha": "48a440803a0f1ad7837d2b79730fdcbeb6d740f4",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.94 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-28T16:10:20Z"
+    },
+    {
+      "sha": "d8790d5a22a5300536c06ee9dfe94b1e116ee9c8",
+      "subject": "Fix insulin decimals and unify insulin formatting (#1730)",
+      "author": "Luka Zivkovic",
+      "authoredAt": "2026-11-28T19:11:06+01:00"
+    },
+    {
+      "sha": "732808558f826d7d2ca82df1a7531a93b7a816a8",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.95 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-28T18:11:21Z"
+    },
+    {
+      "sha": "ad21ba9a8e491da8698a7b5507e267e5c87a7f52",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-11-26T17:01:17-06:00"
+      "authoredAt": "2026-11-28T12:59:15-06:00"
     }
   ],
   "includedFiles": [
@@ -144,39 +501,383 @@
     },
     {
       "status": "M",
+      "path": "G7SensorKit"
+    },
+    {
+      "status": "D",
+      "path": "Rambafile"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/AIRequests/AIRequestWatchAppDelegate.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/Alarms/WatchAlarms.swift"
+    },
+    {
+      "status": "R074",
+      "path": "Trio Watch App Extension/Alarms/WatchNotificationHandler.swift",
+      "previousPath": "Trio Watch App Extension/Helper/WatchNotificationHandler.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/App/TrioWatchApp.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/App/TrioWatchAppDelegate.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/ComplicationState.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/ComplicationViews.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/Devices/WatchCGMHost.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/Devices/WatchDeviceManagers.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Helper/Helper+Extensions.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Helper/WatchLogger.swift",
+      "previousPath": "Trio Watch App Extension/WatchLogger.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/Info.plist"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/State/WatchState+Requests.swift",
+      "previousPath": "Trio Watch App Extension/WatchState+Requests.swift"
+    },
+    {
+      "status": "R056",
+      "path": "Trio Watch App Extension/State/WatchState.swift",
+      "previousPath": "Trio Watch App Extension/WatchState.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/TrioWatchApp.entitlements"
+    },
+    {
+      "status": "D",
+      "path": "Trio Watch App Extension/TrioWatchApp.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Alarms/AlarmSnoozeView.swift",
+      "previousPath": "Trio Watch App Extension/Views/AlarmSnoozeView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Glucose/GlucoseChartView.swift",
+      "previousPath": "Trio Watch App Extension/Views/GlucoseChartView.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch App Extension/Views/Glucose/GlucoseTrendView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Glucose/TrendShape.swift",
+      "previousPath": "Trio Watch App Extension/Views/TrendShape.swift"
+    },
+    {
+      "status": "D",
+      "path": "Trio Watch App Extension/Views/GlucoseTrendView.swift"
+    },
+    {
+      "status": "R084",
+      "path": "Trio Watch App Extension/Views/Main/TrioMainWatchView.swift",
+      "previousPath": "Trio Watch App Extension/Views/TrioMainWatchView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/AcknowledgementPendingView.swift",
+      "previousPath": "Trio Watch App Extension/Views/AcknowledgementPendingView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/BolusConfirmationView.swift",
+      "previousPath": "Trio Watch App Extension/Views/BolusConfirmationView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/BolusInputView.swift",
+      "previousPath": "Trio Watch App Extension/Views/BolusInputView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/BolusProgressOverlay.swift",
+      "previousPath": "Trio Watch App Extension/Views/BolusProgressOverlay.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/CarbsInputView.swift",
+      "previousPath": "Trio Watch App Extension/Views/CarbsInputView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/OverridePresetsView.swift",
+      "previousPath": "Trio Watch App Extension/Views/OverridePresetsView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/TempTargetPresetsView.swift",
+      "previousPath": "Trio Watch App Extension/Views/TempTargetPresetsView.swift"
+    },
+    {
+      "status": "R100",
+      "path": "Trio Watch App Extension/Views/Treatments/TreatmentMenuView.swift",
+      "previousPath": "Trio Watch App Extension/Views/TreatmentMenuView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Tests/Unit Tests.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch Complication/Info.plist"
+    },
+    {
+      "status": "A",
+      "path": "Trio Watch Complication/TrioWatchComplication.entitlements"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch Complication/TrioWatchComplication.swift"
+    },
+    {
+      "status": "M",
       "path": "Trio.xcodeproj/project.pbxproj"
+    },
+    {
+      "status": "D",
+      "path": "Trio.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
     },
     {
       "status": "M",
       "path": "Trio.xcworkspace/xcshareddata/swiftpm/Package.resolved"
     },
     {
-      "status": "D",
-      "path": "Trio/Sources/Services/RemoteControl/APNSJWTClaims.swift"
-    },
-    {
-      "status": "A",
-      "path": "Trio/Sources/Services/RemoteControl/APNSJWTManager.swift"
+      "status": "M",
+      "path": "Trio/Sources/APS/APSManager.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Services/RemoteControl/SecureMessenger.swift"
+      "path": "Trio/Sources/APS/CGM/PluginSource.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/DeviceDataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Extensions/UserDefaultsExtensions.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/FetchTreatmentsManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Storage/CarbsStorage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/DynamicGlucoseColor.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/Formatters.swift"
+    },
+    {
+      "status": "D",
+      "path": "Trio/Sources/Helpers/IndexedCollection.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/JSON.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/CommandPayload.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/TrioSettings.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/Models/WatchComplicationValue.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/WatchMessageKeys.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/WatchState.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Adjustments/View/AdjustmentsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/BasalProfileEditor/View/BasalProfileEditorRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/History/HistoryDeletionTarget.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/History/View/HistoryRootView+Treatments.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/History/View/HistoryRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/Chart/ChartElements/InsulinView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView+BottomControls.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView+MealPanel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/QuickPickTreatments/QuickPickTreatmentsView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/NightscoutConfig/NightscoutConfigStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Onboarding/OnboardingStateModel+Nightscout.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Onboarding/View/OnboardingSteps/DeliveryLimitsStepView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Onboarding/View/OnboardingSteps/TherapySettings/BasalProfileStepView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Treatments/View/ForecastChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Treatments/View/PopupView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Treatments/View/TreatmentsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/WatchConfig/View/WatchConfigAppleWatchView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/WatchConfig/WatchConfigStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/BolusSafety/BolusSafetyValidator.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Network/Nightscout/NightscoutAPI.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Network/Nightscout/NightscoutManager.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/Services/Network/Nightscout/NightscoutObjectIdStore.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/Services/RemoteControl/RemoteTreatmentGuard.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/RemoteControl/TrioRemoteControl+Bolus.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/RemoteControl/TrioRemoteControl+Meal.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/Services/RemoteControl/TrioRemoteControl+TreatmentGuard.swift"
     },
     {
       "status": "M",
       "path": "Trio/Sources/Services/RemoteControl/TrioRemoteControl.swift"
     },
     {
-      "status": "A",
-      "path": "TrioTests/APNSJWTManagerTests.swift"
+      "status": "M",
+      "path": "Trio/Sources/Services/WatchManager/AppleWatchManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/Bolus/BolusIntentRequest.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Views/SettingInputSection.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/BolusSafetyTests/EnactBolusAmountTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/CarbEntryMutationServiceTests.swift"
     },
     {
       "status": "A",
-      "path": "TrioTests/SecureMessengerTests.swift"
+      "path": "TrioTests/RemoteTreatmentGuardTests.swift"
     },
     {
       "status": "M",
       "path": "TrioTests/TherapyProfileTests/TrioRemoteControlProfileTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "TrioTests/WatchComplicationTests.swift"
     }
   ]
 }
