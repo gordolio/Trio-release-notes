@@ -1,0 +1,22 @@
+{
+  "inputHash": "f61f231e809a804a7854048b03ea2084bf37c1ab0eb11a4c4c2e6399ecf42daf",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1759",
+    "title": "Dynamic Island delta sign alignment fix",
+    "changes": [
+      "Plus/minus sign on the Dynamic Island delta is no longer cropped.",
+      "Delta sign is clearly visible on iPhone Duo and other devices."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1759",
+      "commit:d7f321e14e4f"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

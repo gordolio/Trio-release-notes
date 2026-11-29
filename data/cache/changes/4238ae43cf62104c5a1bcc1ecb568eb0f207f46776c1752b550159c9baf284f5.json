@@ -1,0 +1,23 @@
+{
+  "inputHash": "22c8b3d234b74cbeaf2646a679cac78e6bcf4574a0021affa5dc364ef0003069",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1818",
+    "title": "Restore compact duration labels",
+    "changes": [
+      "Duration labels now use compact units like 2d 15h instead of longer words.",
+      "Home header times no longer wrap and columns stay aligned."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1818",
+      "commit:c3ba3f59e40f",
+      "diff:4238ae43cf62"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
