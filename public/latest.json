@@ -1,91 +1,84 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 46280693364,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/46280693364",
+    "sourceWorkflowRunId": 46340042175,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/46340042175",
     "sourceBranch": "dev",
-    "previousBuiltSha": "ad21ba9a8e491da8698a7b5507e267e5c87a7f52",
-    "currentBuiltSha": "9769bae6cd6f26c815306d15ad7918afd5177220",
-    "shortSha": "9769bae",
-    "buildDate": "2026-11-29T16:19:00.000Z",
-    "generationDate": "2026-11-29T16:34:39.721Z",
+    "previousBuiltSha": "9769bae6cd6f26c815306d15ad7918afd5177220",
+    "currentBuiltSha": "4565b65fbdd34075f73ff234723612a8047c9cb1",
+    "shortSha": "4565b65",
+    "buildDate": "2026-11-30T02:46:37.000Z",
+    "generationDate": "2026-11-30T02:57:23.544Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1818",
-      "title": "Restore compact duration labels",
+      "changeId": "pr:nightscout/Trio#1808",
+      "title": "Flag and warn about non-activatable therapy profiles",
       "changes": [
-        "Duration labels now use compact units like 2d 15h instead of longer words.",
-        "Home header times no longer wrap and columns stay aligned."
+        "Trio now flags therapy profiles that cannot be activated and shows the reason.",
+        "Editors and onboarding limit choices to valid values and warn when a pump makes profiles unusable."
       ],
-      "category": "interface-improvements",
+      "category": "alerting-and-safety",
       "sourceIds": [
-        "pr:nightscout/Trio#1818",
-        "commit:c3ba3f59e40f",
-        "diff:4238ae43cf62"
+        "pr:nightscout/Trio#1808",
+        "commit:9b9b10c9f109"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1818"
+        "pr:nightscout/Trio#1808"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1818",
+          "id": "pr:nightscout/Trio#1808",
           "type": "pull-request",
-          "title": "nightscout/Trio#1818: Fix home header wrapping",
-          "url": "https://github.com/nightscout/Trio/pull/1818"
+          "title": "nightscout/Trio#1808: Flag therapy profiles that cannot be activated and let them be corrected",
+          "url": "https://github.com/nightscout/Trio/pull/1808"
         },
         {
-          "id": "commit:c3ba3f59e40f",
+          "id": "commit:9b9b10c9f109",
           "type": "commit",
-          "title": "Restore compact duration labels (#1818)",
-          "url": "https://github.com/gordolio/Trio/commit/c3ba3f59e40fae929f21853b83b075067dd3048d"
-        },
-        {
-          "id": "diff:4238ae43cf62",
-          "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1818",
-          "url": "https://github.com/gordolio/Trio/compare/732808558f826d7d2ca82df1a7531a93b7a816a8...c3ba3f59e40fae929f21853b83b075067dd3048d"
+          "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+          "url": "https://github.com/gordolio/Trio/commit/9b9b10c9f10998e7d214550d5611a59d7e4c5ec8"
         }
       ]
     },
     {
-      "changeId": "pr:nightscout/Trio#1759",
-      "title": "Dynamic Island delta sign alignment fix",
+      "changeId": "pr:nightscout/Trio#1813",
+      "title": "Count 54 mg/dL as low instead of very low",
       "changes": [
-        "Plus/minus sign on the Dynamic Island delta is no longer cropped.",
-        "Delta sign is clearly visible on iPhone Duo and other devices."
+        "Charts and low-glucose detail now count 54 mg/dL as low instead of very low.",
+        "Percentages and chart segments will update to reflect the new low/very-low split."
       ],
       "category": "interface-improvements",
       "sourceIds": [
-        "pr:nightscout/Trio#1759",
-        "commit:d7f321e14e4f"
+        "pr:nightscout/Trio#1813",
+        "diff:d415a74125ec"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1759"
+        "pr:nightscout/Trio#1813"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1759",
+          "id": "pr:nightscout/Trio#1813",
           "type": "pull-request",
-          "title": "nightscout/Trio#1759: Fix adjustment of Dynamic Island on iPhone Duo",
-          "url": "https://github.com/nightscout/Trio/pull/1759"
+          "title": "nightscout/Trio#1813: Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+          "url": "https://github.com/nightscout/Trio/pull/1813"
         },
         {
-          "id": "commit:d7f321e14e4f",
-          "type": "commit",
-          "title": "Fix adjustment of Dynamic Island on iPhone Duo (#1759)",
-          "url": "https://github.com/gordolio/Trio/commit/d7f321e14e4f23d60bedb7c66c1b611fa8c9b250"
+          "id": "diff:d415a74125ec",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1813",
+          "url": "https://github.com/gordolio/Trio/compare/8b45890ad2d28bb15f0ab335a339fd07bba09a1a...1b763ab018cefdfe98e7daf4a80fbd6f30520e3d"
         }
       ]
     }
@@ -141,71 +134,95 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1818,
-      "title": "Fix home header wrapping",
-      "body": "Refs #1780\r\n\r\nThis PR reverts duration format back to Apple's narrow width, so they show \"2d 15h\"\r\nand \"1h 30m\" again like after #1743. The wider format tried in #1790 made pod\r\nexpiration and loop time wide enough to wrap in the home header and break\r\nthe alignment, even on bigger devices (iPhone 17 tested).\r\n\r\n@g5WS I wanted to notify you in advance, since this takes away the space you\r\nasked for in #1780. Sorry for the back and forth. Apple's compact format has\r\nno option for a space between number and unit (some languages like Spanish\r\nget one, English and German don't). \r\n\r\nI've tested adding the space so it ends up like \"2 d 15 h\", but then pod time wraps on the iPhone SE with larger text sizes. I hope you are fine with this trade off in the interim. \r\n\r\nHonestly every format I've tried ends up worse for someone, so maybe in future we can explore making\r\nthis a user preference. Your SI point is still valid and I'd like to keep it in mind for that.\r\n\r\n| | Before | After |\r\n|---|---|---|\r\n| iPhone SE, default text | <img width=\"750\" height=\"388\" alt=\"normal_before\" src=\"https://github.com/user-attachments/assets/99b67883-9e64-4d70-b2d0-87027b6b7861\" /> | <img width=\"750\" height=\"372\" alt=\"normal_after\" src=\"https://github.com/user-attachments/assets/8d16a1d2-3c27-4e89-9f7e-1e014a65961d\" /> |\r\n| iPhone SE, largest text | <img width=\"750\" height=\"375\" alt=\"xxx_before\" src=\"https://github.com/user-attachments/assets/53c01394-c16b-454a-8bad-ad2a6299826d\" /> | <img width=\"750\" height=\"366\" alt=\"xxx_after\" src=\"https://github.com/user-attachments/assets/a78ccdee-3eb4-4ee1-8298-72ca2fb04d39\" /> |\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+      "number": 1808,
+      "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "body": "These problems came up in the review of the Loop version of therapy profiles (LoopKit/LoopKit#698), and Trio has the same ones. A profile that is not active is only validated when it is activated, so lowering the max basal rate, pairing a pump with other basal rates or older stored values can leave a profile that can't be switched to, and nothing says so until the switch or a scheduled start fails. Such a profile also couldn't always be fixed: a save validated the whole profile, so a profile failing in two schedules was refused whichever schedule was corrected first.\n\nThe Profiles screen, a profile's page and its scheduled starts show a profile that cannot be activated, with the reason. Lowering the max basal rate names the profiles it would rule out, and adding a pump, from onboarding or the device settings, raises an alert for the profiles its rates rule out. A scheduled start to such a profile stays on the current profile and alerts.\n\nSaving a stored profile checks only the schedules that changed, so a profile can be corrected one schedule at a time, locally or remotely, while activating it checks every schedule. The carb ratio, ISF, target and basal editors and onboarding take their values from the validator's limits, and the basal editor offers rates up to the max basal rate.\n\nFollows up on #1763 to #1766 (merged through #1788). It touches the same lines as #1792 in TherapyProfileManager and the editors, so whichever lands second needs small conflict fixes there.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1818",
-      "mergedAt": "2026-11-29T10:12:02Z"
+      "url": "https://github.com/nightscout/Trio/pull/1808",
+      "mergedAt": "2026-11-29T20:49:24Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1818,
-      "title": "Fix home header wrapping",
-      "body": "Refs #1780\r\n\r\nThis PR reverts duration format back to Apple's narrow width, so they show \"2d 15h\"\r\nand \"1h 30m\" again like after #1743. The wider format tried in #1790 made pod\r\nexpiration and loop time wide enough to wrap in the home header and break\r\nthe alignment, even on bigger devices (iPhone 17 tested).\r\n\r\n@g5WS I wanted to notify you in advance, since this takes away the space you\r\nasked for in #1780. Sorry for the back and forth. Apple's compact format has\r\nno option for a space between number and unit (some languages like Spanish\r\nget one, English and German don't). \r\n\r\nI've tested adding the space so it ends up like \"2 d 15 h\", but then pod time wraps on the iPhone SE with larger text sizes. I hope you are fine with this trade off in the interim. \r\n\r\nHonestly every format I've tried ends up worse for someone, so maybe in future we can explore making\r\nthis a user preference. Your SI point is still valid and I'd like to keep it in mind for that.\r\n\r\n| | Before | After |\r\n|---|---|---|\r\n| iPhone SE, default text | <img width=\"750\" height=\"388\" alt=\"normal_before\" src=\"https://github.com/user-attachments/assets/99b67883-9e64-4d70-b2d0-87027b6b7861\" /> | <img width=\"750\" height=\"372\" alt=\"normal_after\" src=\"https://github.com/user-attachments/assets/8d16a1d2-3c27-4e89-9f7e-1e014a65961d\" /> |\r\n| iPhone SE, largest text | <img width=\"750\" height=\"375\" alt=\"xxx_before\" src=\"https://github.com/user-attachments/assets/53c01394-c16b-454a-8bad-ad2a6299826d\" /> | <img width=\"750\" height=\"366\" alt=\"xxx_after\" src=\"https://github.com/user-attachments/assets/a78ccdee-3eb4-4ee1-8298-72ca2fb04d39\" /> |\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+      "number": 1808,
+      "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "body": "These problems came up in the review of the Loop version of therapy profiles (LoopKit/LoopKit#698), and Trio has the same ones. A profile that is not active is only validated when it is activated, so lowering the max basal rate, pairing a pump with other basal rates or older stored values can leave a profile that can't be switched to, and nothing says so until the switch or a scheduled start fails. Such a profile also couldn't always be fixed: a save validated the whole profile, so a profile failing in two schedules was refused whichever schedule was corrected first.\n\nThe Profiles screen, a profile's page and its scheduled starts show a profile that cannot be activated, with the reason. Lowering the max basal rate names the profiles it would rule out, and adding a pump, from onboarding or the device settings, raises an alert for the profiles its rates rule out. A scheduled start to such a profile stays on the current profile and alerts.\n\nSaving a stored profile checks only the schedules that changed, so a profile can be corrected one schedule at a time, locally or remotely, while activating it checks every schedule. The carb ratio, ISF, target and basal editors and onboarding take their values from the validator's limits, and the basal editor offers rates up to the max basal rate.\n\nFollows up on #1763 to #1766 (merged through #1788). It touches the same lines as #1792 in TherapyProfileManager and the editors, so whichever lands second needs small conflict fixes there.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1818",
-      "mergedAt": "2026-11-29T10:12:02Z"
+      "url": "https://github.com/nightscout/Trio/pull/1808",
+      "mergedAt": "2026-11-29T20:49:24Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1759,
-      "title": "Fix adjustment of Dynamic Island on iPhone Duo",
-      "body": "Fixed alignment/cropping of the +/1 sign on the delta value in the Dynamic Island.",
+      "number": 1813,
+      "title": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "body": "The hourly range chart (`StackedChartSetup`) and the Low Glucose details in `GlucoseSectorChart` count a reading of exactly 54 mg/dL as \"<54\". `GlucoseDailyDistributionStats`, the sector chart summary and `GRICalculator` count it as 54-70. With readings [50, 53, 54, 54, 55, 60, 69, 70, 120], the details show 44.4% very low while the GRI breakdown shows 22.2%.\n\nBoth places now use `< 54` and `>= 54`, matching the consensus bands (very low < 54 mg/dL, low 54-69 mg/dL; Battelino et al., Diabetes Care 2019) and the rest of the Stat module.\n\nTesting: `swiftc -parse` on both files; a standalone check against the unchanged `GRICalculator` now gives the same split (22.2% / 55.6%). I could not run the Xcode test target locally.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1759",
-      "mergedAt": "2026-11-29T10:13:34Z"
+      "url": "https://github.com/nightscout/Trio/pull/1813",
+      "mergedAt": "2026-11-29T20:50:11Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1759,
-      "title": "Fix adjustment of Dynamic Island on iPhone Duo",
-      "body": "Fixed alignment/cropping of the +/1 sign on the delta value in the Dynamic Island.",
+      "number": 1813,
+      "title": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "body": "The hourly range chart (`StackedChartSetup`) and the Low Glucose details in `GlucoseSectorChart` count a reading of exactly 54 mg/dL as \"<54\". `GlucoseDailyDistributionStats`, the sector chart summary and `GRICalculator` count it as 54-70. With readings [50, 53, 54, 54, 55, 60, 69, 70, 120], the details show 44.4% very low while the GRI breakdown shows 22.2%.\n\nBoth places now use `< 54` and `>= 54`, matching the consensus bands (very low < 54 mg/dL, low 54-69 mg/dL; Battelino et al., Diabetes Care 2019) and the rest of the Stat module.\n\nTesting: `swiftc -parse` on both files; a standalone check against the unchanged `GRICalculator` now gives the same split (22.2% / 55.6%). I could not run the Xcode test target locally.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1759",
-      "mergedAt": "2026-11-29T10:13:34Z"
+      "url": "https://github.com/nightscout/Trio/pull/1813",
+      "mergedAt": "2026-11-29T20:50:11Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "c3ba3f59e40fae929f21853b83b075067dd3048d",
-      "subject": "Restore compact duration labels (#1818)",
-      "author": "Luka Zivkovic",
-      "authoredAt": "2026-11-29T11:12:01+01:00"
+      "sha": "9b9b10c9f10998e7d214550d5611a59d7e4c5ec8",
+      "subject": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-11-22T19:53:59+01:00"
     },
     {
-      "sha": "ecee96cf7faa6f840e2e4277ac1172210dc3688d",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.96 [skip ci]",
+      "sha": "b494fe7c66ef121536c45ca95ca067d79833f48a",
+      "subject": "Raise the profile alert for every added pump and share the onboarding limits",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-11-22T20:12:18+01:00"
+    },
+    {
+      "sha": "f42508c324148c07a75c95f8c7f018682e56ce4b",
+      "subject": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "author": "Chen-Yang Su",
+      "authoredAt": "2026-11-27T10:24:54-08:00"
+    },
+    {
+      "sha": "c2b6625eeaecb0080485a92fe0c2d29c900a6282",
+      "subject": "Merge branch 'dev' into therapy-profiles-review-fixes",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-28T19:30:01+01:00"
+    },
+    {
+      "sha": "b021071178c1aab248ad6a351b753e3a93f82b74",
+      "subject": "Merge pull request #1808 from bjorkert/therapy-profiles-review-fixes",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-29T21:49:23+01:00"
+    },
+    {
+      "sha": "86eca3e73520306ec26c65d92d83c529f2cded73",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.98 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-11-29T10:12:12Z"
+      "authoredAt": "2026-11-29T20:49:34Z"
     },
     {
-      "sha": "d7f321e14e4f23d60bedb7c66c1b611fa8c9b250",
-      "subject": "Fix adjustment of Dynamic Island on iPhone Duo (#1759)",
-      "author": "Magnus Reintz",
-      "authoredAt": "2026-11-29T11:13:33+01:00"
+      "sha": "1b763ab018cefdfe98e7daf4a80fbd6f30520e3d",
+      "subject": "Merge pull request #1813 from chenyangsu/fix/very-low-54-boundary",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-29T21:50:09+01:00"
     },
     {
-      "sha": "dbc9b3843e8699b9fc9798eeee37fceb99111c18",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.97 [skip ci]",
+      "sha": "095a15d34e2788eb5e43ae2fca6b289461954c04",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.99 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-11-29T10:13:44Z"
+      "authoredAt": "2026-11-29T20:50:21Z"
     },
     {
-      "sha": "9769bae6cd6f26c815306d15ad7918afd5177220",
-      "subject": "Merge branch 'dev' of https://github.com/nightscout/Trio into dev",
-      "author": "GH Action - Upstream Sync",
-      "authoredAt": "2026-11-29T15:51:32Z"
+      "sha": "4565b65fbdd34075f73ff234723612a8047c9cb1",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-11-29T20:17:47-06:00"
     }
   ],
   "includedFiles": [
@@ -215,19 +232,99 @@
     },
     {
       "status": "M",
-      "path": "LiveActivity/LiveActivity.swift"
+      "path": "Trio/Sources/APS/APSManager.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Helpers/Formatters.swift"
+      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Modules/Home/HomeStateModel.swift"
+      "path": "Trio/Sources/Models/TherapyProfile.swift"
     },
     {
       "status": "M",
-      "path": "TrioTests/DurationFormattingTests.swift"
+      "path": "Trio/Sources/Modules/BasalProfileEditor/BasalProfileEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/BasalProfileEditor/View/BasalProfileEditorRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/CarbRatioEditor/CarbRatioEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/GeneralSettings/UnitsLimitsSettingsStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/GeneralSettings/View/UnitsLimitsSettingsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/ISFEditor/ISFEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Onboarding/OnboardingStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/StackedChartSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Glucose/GlucoseSectorChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TargetsEditor/TargetsEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/TherapyProfilesStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/View/TherapyProfileDetailView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/View/TherapyProfilesRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/AlertCatalogRegistry.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/AlertCatalogVendor.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/TherapyProfiles/TherapyProfileManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/TherapyProfiles/TherapyProfileValidator.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/AlertCatalogRegistryEntriesTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileManagerTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileValidatorTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TrioRemoteControlProfileTests.swift"
     }
   ]
 }

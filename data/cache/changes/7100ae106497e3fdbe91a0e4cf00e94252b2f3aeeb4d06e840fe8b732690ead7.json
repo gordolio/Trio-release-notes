@@ -1,0 +1,22 @@
+{
+  "inputHash": "0644db59da3dbc5e7a8a278039206fe40821852581c0ff0b72a1d026ce4d7618",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1808",
+    "title": "Flag and warn about non-activatable therapy profiles",
+    "changes": [
+      "Trio now flags therapy profiles that cannot be activated and shows the reason.",
+      "Editors and onboarding limit choices to valid values and warn when a pump makes profiles unusable."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1808",
+      "commit:9b9b10c9f109"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

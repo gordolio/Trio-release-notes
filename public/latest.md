@@ -1,22 +1,22 @@
-# Trio Build 9769bae
+# Trio Build 4565b65
 
-Built 2026-11-29T16:19:00.000Z from `ad21ba9..9769bae`.
+Built 2026-11-30T02:46:37.000Z from `9769bae..4565b65`.
 
 ## Highlights
 
-- **Restore compact duration labels**
-  - Duration labels now use compact units like 2d 15h instead of longer words.
-  - Home header times no longer wrap and columns stay aligned.
-  - [View source](https://github.com/nightscout/Trio/pull/1818)
-- **Dynamic Island delta sign alignment fix**
-  - Plus/minus sign on the Dynamic Island delta is no longer cropped.
-  - Delta sign is clearly visible on iPhone Duo and other devices.
-  - [View source](https://github.com/nightscout/Trio/pull/1759)
+- **Flag and warn about non-activatable therapy profiles**
+  - Trio now flags therapy profiles that cannot be activated and shows the reason.
+  - Editors and onboarding limit choices to valid values and warn when a pump makes profiles unusable.
+  - [View source](https://github.com/nightscout/Trio/pull/1808)
+- **Count 54 mg/dL as low instead of very low**
+  - Charts and low-glucose detail now count 54 mg/dL as low instead of very low.
+  - Percentages and chart segments will update to reflect the new low/very-low split.
+  - [View source](https://github.com/nightscout/Trio/pull/1813)
 
 ## Build Metadata
 
-- Source workflow: [46280693364](https://github.com/gordolio/Trio/actions/runs/46280693364)
-- Previous built commit: [`ad21ba9a8e491da8698a7b5507e267e5c87a7f52`](https://github.com/gordolio/Trio/commit/ad21ba9a8e491da8698a7b5507e267e5c87a7f52)
-- Current built commit: [`9769bae6cd6f26c815306d15ad7918afd5177220`](https://github.com/gordolio/Trio/commit/9769bae6cd6f26c815306d15ad7918afd5177220)
+- Source workflow: [46340042175](https://github.com/gordolio/Trio/actions/runs/46340042175)
+- Previous built commit: [`9769bae6cd6f26c815306d15ad7918afd5177220`](https://github.com/gordolio/Trio/commit/9769bae6cd6f26c815306d15ad7918afd5177220)
+- Current built commit: [`4565b65fbdd34075f73ff234723612a8047c9cb1`](https://github.com/gordolio/Trio/commit/4565b65fbdd34075f73ff234723612a8047c9cb1)
 - Provenance model: `openai/gpt-5-mini`
 - Generator: `0.3.1`, prompt `7`

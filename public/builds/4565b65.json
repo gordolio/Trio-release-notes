@@ -1,0 +1,330 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 46340042175,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/46340042175",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "9769bae6cd6f26c815306d15ad7918afd5177220",
+    "currentBuiltSha": "4565b65fbdd34075f73ff234723612a8047c9cb1",
+    "shortSha": "4565b65",
+    "buildDate": "2026-11-30T02:46:37.000Z",
+    "generationDate": "2026-11-30T02:57:23.544Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1808",
+      "title": "Flag and warn about non-activatable therapy profiles",
+      "changes": [
+        "Trio now flags therapy profiles that cannot be activated and shows the reason.",
+        "Editors and onboarding limit choices to valid values and warn when a pump makes profiles unusable."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1808",
+        "commit:9b9b10c9f109"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1808"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1808",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1808: Flag therapy profiles that cannot be activated and let them be corrected",
+          "url": "https://github.com/nightscout/Trio/pull/1808"
+        },
+        {
+          "id": "commit:9b9b10c9f109",
+          "type": "commit",
+          "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+          "url": "https://github.com/gordolio/Trio/commit/9b9b10c9f10998e7d214550d5611a59d7e4c5ec8"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1813",
+      "title": "Count 54 mg/dL as low instead of very low",
+      "changes": [
+        "Charts and low-glucose detail now count 54 mg/dL as low instead of very low.",
+        "Percentages and chart segments will update to reflect the new low/very-low split."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1813",
+        "diff:d415a74125ec"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1813"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1813",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1813: Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+          "url": "https://github.com/nightscout/Trio/pull/1813"
+        },
+        {
+          "id": "diff:d415a74125ec",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1813",
+          "url": "https://github.com/gordolio/Trio/compare/8b45890ad2d28bb15f0ab335a339fd07bba09a1a...1b763ab018cefdfe98e7daf4a80fbd6f30520e3d"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1808,
+      "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "body": "These problems came up in the review of the Loop version of therapy profiles (LoopKit/LoopKit#698), and Trio has the same ones. A profile that is not active is only validated when it is activated, so lowering the max basal rate, pairing a pump with other basal rates or older stored values can leave a profile that can't be switched to, and nothing says so until the switch or a scheduled start fails. Such a profile also couldn't always be fixed: a save validated the whole profile, so a profile failing in two schedules was refused whichever schedule was corrected first.\n\nThe Profiles screen, a profile's page and its scheduled starts show a profile that cannot be activated, with the reason. Lowering the max basal rate names the profiles it would rule out, and adding a pump, from onboarding or the device settings, raises an alert for the profiles its rates rule out. A scheduled start to such a profile stays on the current profile and alerts.\n\nSaving a stored profile checks only the schedules that changed, so a profile can be corrected one schedule at a time, locally or remotely, while activating it checks every schedule. The carb ratio, ISF, target and basal editors and onboarding take their values from the validator's limits, and the basal editor offers rates up to the max basal rate.\n\nFollows up on #1763 to #1766 (merged through #1788). It touches the same lines as #1792 in TherapyProfileManager and the editors, so whichever lands second needs small conflict fixes there.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1808",
+      "mergedAt": "2026-11-29T20:49:24Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1808,
+      "title": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "body": "These problems came up in the review of the Loop version of therapy profiles (LoopKit/LoopKit#698), and Trio has the same ones. A profile that is not active is only validated when it is activated, so lowering the max basal rate, pairing a pump with other basal rates or older stored values can leave a profile that can't be switched to, and nothing says so until the switch or a scheduled start fails. Such a profile also couldn't always be fixed: a save validated the whole profile, so a profile failing in two schedules was refused whichever schedule was corrected first.\n\nThe Profiles screen, a profile's page and its scheduled starts show a profile that cannot be activated, with the reason. Lowering the max basal rate names the profiles it would rule out, and adding a pump, from onboarding or the device settings, raises an alert for the profiles its rates rule out. A scheduled start to such a profile stays on the current profile and alerts.\n\nSaving a stored profile checks only the schedules that changed, so a profile can be corrected one schedule at a time, locally or remotely, while activating it checks every schedule. The carb ratio, ISF, target and basal editors and onboarding take their values from the validator's limits, and the basal editor offers rates up to the max basal rate.\n\nFollows up on #1763 to #1766 (merged through #1788). It touches the same lines as #1792 in TherapyProfileManager and the editors, so whichever lands second needs small conflict fixes there.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1808",
+      "mergedAt": "2026-11-29T20:49:24Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1813,
+      "title": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "body": "The hourly range chart (`StackedChartSetup`) and the Low Glucose details in `GlucoseSectorChart` count a reading of exactly 54 mg/dL as \"<54\". `GlucoseDailyDistributionStats`, the sector chart summary and `GRICalculator` count it as 54-70. With readings [50, 53, 54, 54, 55, 60, 69, 70, 120], the details show 44.4% very low while the GRI breakdown shows 22.2%.\n\nBoth places now use `< 54` and `>= 54`, matching the consensus bands (very low < 54 mg/dL, low 54-69 mg/dL; Battelino et al., Diabetes Care 2019) and the rest of the Stat module.\n\nTesting: `swiftc -parse` on both files; a standalone check against the unchanged `GRICalculator` now gives the same split (22.2% / 55.6%). I could not run the Xcode test target locally.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1813",
+      "mergedAt": "2026-11-29T20:50:11Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1813,
+      "title": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "body": "The hourly range chart (`StackedChartSetup`) and the Low Glucose details in `GlucoseSectorChart` count a reading of exactly 54 mg/dL as \"<54\". `GlucoseDailyDistributionStats`, the sector chart summary and `GRICalculator` count it as 54-70. With readings [50, 53, 54, 54, 55, 60, 69, 70, 120], the details show 44.4% very low while the GRI breakdown shows 22.2%.\n\nBoth places now use `< 54` and `>= 54`, matching the consensus bands (very low < 54 mg/dL, low 54-69 mg/dL; Battelino et al., Diabetes Care 2019) and the rest of the Stat module.\n\nTesting: `swiftc -parse` on both files; a standalone check against the unchanged `GRICalculator` now gives the same split (22.2% / 55.6%). I could not run the Xcode test target locally.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1813",
+      "mergedAt": "2026-11-29T20:50:11Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "9b9b10c9f10998e7d214550d5611a59d7e4c5ec8",
+      "subject": "Flag therapy profiles that cannot be activated and let them be corrected",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-11-22T19:53:59+01:00"
+    },
+    {
+      "sha": "b494fe7c66ef121536c45ca95ca067d79833f48a",
+      "subject": "Raise the profile alert for every added pump and share the onboarding limits",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-11-22T20:12:18+01:00"
+    },
+    {
+      "sha": "f42508c324148c07a75c95f8c7f018682e56ce4b",
+      "subject": "Count 54 mg/dL as low, not very low, in the hourly range chart and low glucose details",
+      "author": "Chen-Yang Su",
+      "authoredAt": "2026-11-27T10:24:54-08:00"
+    },
+    {
+      "sha": "c2b6625eeaecb0080485a92fe0c2d29c900a6282",
+      "subject": "Merge branch 'dev' into therapy-profiles-review-fixes",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-28T19:30:01+01:00"
+    },
+    {
+      "sha": "b021071178c1aab248ad6a351b753e3a93f82b74",
+      "subject": "Merge pull request #1808 from bjorkert/therapy-profiles-review-fixes",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-29T21:49:23+01:00"
+    },
+    {
+      "sha": "86eca3e73520306ec26c65d92d83c529f2cded73",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.98 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-29T20:49:34Z"
+    },
+    {
+      "sha": "1b763ab018cefdfe98e7daf4a80fbd6f30520e3d",
+      "subject": "Merge pull request #1813 from chenyangsu/fix/very-low-54-boundary",
+      "author": "Deniz Cengiz",
+      "authoredAt": "2026-11-29T21:50:09+01:00"
+    },
+    {
+      "sha": "095a15d34e2788eb5e43ae2fca6b289461954c04",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.99 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-11-29T20:50:21Z"
+    },
+    {
+      "sha": "4565b65fbdd34075f73ff234723612a8047c9cb1",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-11-29T20:17:47-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/APSManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/TherapyProfile.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/BasalProfileEditor/BasalProfileEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/BasalProfileEditor/View/BasalProfileEditorRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/CarbRatioEditor/CarbRatioEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/GeneralSettings/UnitsLimitsSettingsStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/GeneralSettings/View/UnitsLimitsSettingsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/ISFEditor/ISFEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Onboarding/OnboardingStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/StackedChartSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Glucose/GlucoseSectorChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TargetsEditor/TargetsEditorStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/TherapyProfilesStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/View/TherapyProfileDetailView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/TherapyProfiles/View/TherapyProfilesRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/AlertCatalogRegistry.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/AlertCatalogVendor.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/TherapyProfiles/TherapyProfileManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/TherapyProfiles/TherapyProfileValidator.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/AlertCatalogRegistryEntriesTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileManagerTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileValidatorTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TrioRemoteControlProfileTests.swift"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "c43be967128372a07746df0da396e63153a6b29f0751a31a66f8074850ab1f3d",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1813",
+    "title": "Count 54 mg/dL as low instead of very low",
+    "changes": [
+      "Charts and low-glucose detail now count 54 mg/dL as low instead of very low.",
+      "Percentages and chart segments will update to reflect the new low/very-low split."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1813",
+      "diff:d415a74125ec"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
