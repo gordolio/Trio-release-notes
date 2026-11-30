@@ -1,0 +1,22 @@
+{
+  "inputHash": "654e9727a3afebbbfe09ff4379cf19458c7d657f9aefc18a52fd395261fc7a88",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1616",
+    "title": "Meal-time reminder in bolus calculator",
+    "changes": [
+      "Adds a \"Remind Me to Eat\" timer option to the bolus calculator.",
+      "When set, a home-screen countdown appears and you'll get a timed alert."
+    ],
+    "category": "new-features",
+    "sourceIds": [
+      "pr:nightscout/Trio#1616",
+      "commit:e98469cbd8c8"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

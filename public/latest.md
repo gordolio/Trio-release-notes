@@ -1,22 +1,18 @@
-# Trio Build 4565b65
+# Trio Build f12bbef
 
-Built 2026-11-30T02:46:37.000Z from `9769bae..4565b65`.
+Built 2026-11-30T06:13:46.000Z from `4565b65..f12bbef`.
 
 ## Highlights
 
-- **Flag and warn about non-activatable therapy profiles**
-  - Trio now flags therapy profiles that cannot be activated and shows the reason.
-  - Editors and onboarding limit choices to valid values and warn when a pump makes profiles unusable.
-  - [View source](https://github.com/nightscout/Trio/pull/1808)
-- **Count 54 mg/dL as low instead of very low**
-  - Charts and low-glucose detail now count 54 mg/dL as low instead of very low.
-  - Percentages and chart segments will update to reflect the new low/very-low split.
-  - [View source](https://github.com/nightscout/Trio/pull/1813)
+- **Meal-time reminder in bolus calculator**
+  - Adds a "Remind Me to Eat" timer option to the bolus calculator.
+  - When set, a home-screen countdown appears and you'll get a timed alert.
+  - [View source](https://github.com/nightscout/Trio/pull/1616)
 
 ## Build Metadata
 
-- Source workflow: [46340042175](https://github.com/gordolio/Trio/actions/runs/46340042175)
-- Previous built commit: [`9769bae6cd6f26c815306d15ad7918afd5177220`](https://github.com/gordolio/Trio/commit/9769bae6cd6f26c815306d15ad7918afd5177220)
-- Current built commit: [`4565b65fbdd34075f73ff234723612a8047c9cb1`](https://github.com/gordolio/Trio/commit/4565b65fbdd34075f73ff234723612a8047c9cb1)
+- Source workflow: [46362355742](https://github.com/gordolio/Trio/actions/runs/46362355742)
+- Previous built commit: [`4565b65fbdd34075f73ff234723612a8047c9cb1`](https://github.com/gordolio/Trio/commit/4565b65fbdd34075f73ff234723612a8047c9cb1)
+- Current built commit: [`f12bbef99493255899a9052cd9494b5a0e54eb2a`](https://github.com/gordolio/Trio/commit/f12bbef99493255899a9052cd9494b5a0e54eb2a)
 - Provenance model: `openai/gpt-5-mini`
 - Generator: `0.3.1`, prompt `7`
