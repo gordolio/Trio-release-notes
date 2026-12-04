@@ -1,0 +1,22 @@
+{
+  "inputHash": "1c01dc6f7d930a59d175884e3eb0808881a67aad1988aa7d63594faca38e0391",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1821",
+    "title": "Distinct watch taps for glucose alarms",
+    "changes": [
+      "Watch alarms now use different tap patterns for urgent low, high, and low.",
+      "Urgent-low alerts repeat three-tap bursts until Trio is opened."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1821",
+      "commit:09832b8d5315"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

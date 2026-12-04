@@ -1,0 +1,23 @@
+{
+  "inputHash": "f05fee2bd5664fef17aaec83565ae4cdd535b4cd7c63956e174258821d88373f",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1648",
+    "title": "Watch bolus safety checks and confirmation",
+    "changes": [
+      "Watch-initiated boluses are checked for safety and blocked if over pump limits.",
+      "If a nonblocking check fails, the Watch shows the reason and you can confirm by dialing the crown again."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1648",
+      "commit:944fcbbdd376",
+      "commit:bd63d12482b2"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

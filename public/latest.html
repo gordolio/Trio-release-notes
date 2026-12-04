@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build f12bbef</title>
+  <title>Trio Build c65c764</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,12 +16,20 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build f12bbef</h1>
-    <p>Built 2026-11-30T06:13:46.000Z from <code>4565b65..f12bbef</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Meal-time reminder in bolus calculator</h3><ul><li>Adds a &quot;Remind Me to Eat&quot; timer option to the bolus calculator.</li><li>When set, a home-screen countdown appears and you&#39;ll get a timed alert.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1616" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build c65c764</h1>
+    <p>Built 2026-12-04T15:11:18.000Z from <code>f12bbef..c65c764</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Watch: tapping running preset no longer opens stuck screen</h3><ul><li>Tapping a running preset now just closes the sheet. Other presets still show an acknowledgement.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1796" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Fix alert dismissal snooze behavior</h3><ul><li>Dismissing an alert now snoozes only that alert&#39;s kind or just acknowledges it, not all alarms.</li><li>Pump-related Trio alerts now follow the Device Alarms settings and appear on that screen.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1823" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Distinct watch taps for glucose alarms</h3><ul><li>Watch alarms now use different tap patterns for urgent low, high, and low.</li><li>Urgent-low alerts repeat three-tap bursts until Trio is opened.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1821" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Open Treatments shortcut</h3><ul><li>Open Trio directly to the Treatments screen from Shortcuts, Siri, Spotlight, or the Action Button.</li><li>It only opens the screen and does not enter or deliver any treatments.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1828" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Watch bolus safety checks and confirmation</h3><ul><li>Watch-initiated boluses are checked for safety and blocked if over pump limits.</li><li>If a nonblocking check fails, the Watch shows the reason and you can confirm by dialing the crown again.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1648" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Interface Improvements</h2><article><h3>Clearer snooze time labels</h3><ul><li>Snooze pill now shows durations like &quot;1h 30m&quot; instead of &quot;720m&quot;.</li><li>VoiceOver now reads the remaining snooze time in hours and minutes.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1829" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Show COB and IOB on Treatments pills</h3><ul><li>Treatment pills now show COB and IOB instead of repeating entered carbs and bolus.</li><li>Values match the Home screen and include VoiceOver labels for accessibility.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1831" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Live Activity IOB display improved</h3><ul><li>IOB is now centered, uses insulin blue, and shows the unit with less spacing.</li><li>Numbers are bolder for easier reading.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1830" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Remove unused Crowdin config and CODEOWNERS</h3><ul><li>Removed the unused crowdin.yml file and its CODEOWNERS entry.</li><li>This does not change app behavior for end users.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1801" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/46362355742">Source workflow 46362355742</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/47356356058">Source workflow 47356356058</a></p>
   </footer>
 </body>
 </html>

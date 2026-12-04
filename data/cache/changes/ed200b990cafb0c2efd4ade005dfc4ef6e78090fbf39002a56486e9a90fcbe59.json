@@ -1,0 +1,22 @@
+{
+  "inputHash": "e7439cbeec7e74045e4ed278a64c0c59767f64c9e2a9cb1ce23f7b2793976403",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1828",
+    "title": "Open Treatments shortcut",
+    "changes": [
+      "Open Trio directly to the Treatments screen from Shortcuts, Siri, Spotlight, or the Action Button.",
+      "It only opens the screen and does not enter or deliver any treatments."
+    ],
+    "category": "new-features",
+    "sourceIds": [
+      "pr:nightscout/Trio#1828",
+      "diff:ed200b990caf"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

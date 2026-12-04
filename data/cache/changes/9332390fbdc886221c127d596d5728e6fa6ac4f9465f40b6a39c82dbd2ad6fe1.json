@@ -1,0 +1,23 @@
+{
+  "inputHash": "2d091d9092a14c117059f30a46fd4e013a807058a7205a0c5711408550f05fe4",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1823",
+    "title": "Fix alert dismissal snooze behavior",
+    "changes": [
+      "Dismissing an alert now snoozes only that alert's kind or just acknowledges it, not all alarms.",
+      "Pump-related Trio alerts now follow the Device Alarms settings and appear on that screen."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:gordolio/Trio#1823",
+      "commit:e71c0d33f285",
+      "diff:9332390fbdc8"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "inputHash": "25c7f6a6700a8445ae0ba5cbb6b0c4262d4484728bec1870d95b3a033c415ac4",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1796",
+    "title": "Watch: tapping running preset no longer opens stuck screen",
+    "changes": [
+      "Tapping a running preset now just closes the sheet. Other presets still show an acknowledgement."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:nightscout/Trio#1796",
+      "diff:022595c1d1ed"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

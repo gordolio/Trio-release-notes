@@ -1,0 +1,23 @@
+{
+  "inputHash": "9edf1d0494b9cd01f975fa01ec483cd245b6aa4381f9d0bd3af14f25dce17246",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1830",
+    "title": "Live Activity IOB display improved",
+    "changes": [
+      "IOB is now centered, uses insulin blue, and shows the unit with less spacing.",
+      "Numbers are bolder for easier reading."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1830",
+      "commit:6d670eb7f3fa",
+      "diff:5174800007dc"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

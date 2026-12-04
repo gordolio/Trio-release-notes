@@ -1,0 +1,22 @@
+{
+  "inputHash": "dc38bab0bbaea3ee827f0d4b72be8c9b249799481dc58a62490be5708449cac2",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1829",
+    "title": "Clearer snooze time labels",
+    "changes": [
+      "Snooze pill now shows durations like \"1h 30m\" instead of \"720m\".",
+      "VoiceOver now reads the remaining snooze time in hours and minutes."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1829",
+      "diff:08f432cea17f"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
