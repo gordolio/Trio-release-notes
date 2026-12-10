@@ -1,0 +1,22 @@
+{
+  "inputHash": "6d89ed7f0bae3139dfe4d2e5e0aa23385dc45be6829a24518f1b40b335e01210",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1725",
+    "title": "Rapid glucose change alerts",
+    "changes": [
+      "Alarms now notify when glucose is changing rapidly rather than only when it’s high or low.",
+      "They default to off and add new sounds plus editor options for configuring them."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1725",
+      "diff:31fb24886145"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

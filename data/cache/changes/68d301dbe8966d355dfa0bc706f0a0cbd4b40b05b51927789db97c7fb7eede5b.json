@@ -1,0 +1,22 @@
+{
+  "inputHash": "fd80407c363b841e7b3c50c5757274982f2a295c27d00c4fa836dc0484c20f33",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1785",
+    "title": "Tandem closed-beta pump integration update",
+    "changes": [
+      "Updates Tandem pump integration used by the closed-beta branch.",
+      "Users in the Tandem closed beta may notice updated Tandem pump behavior."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1785",
+      "diff:68d301dbe896"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "e4eb1ab216f060b963c1730ab6674febbd2495e6c2e82f3f53e302fef7b25d8d",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1848",
+    "title": "Fix data race in persisted properties",
+    "changes": [
+      "Fixes a background data race in persisted properties used for suspension and temp-basal state.",
+      "Users should see no change in behavior but fewer rare timing-related errors."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1848",
+      "commit:7d214c1ddb85"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

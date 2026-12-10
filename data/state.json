@@ -742,6 +742,11 @@
       "fullSha": "c65c76409eaaacfca6f7aaf8fd6dd2b7dfe58038",
       "reportPath": "public/builds/c65c764.json",
       "processedAt": "2026-12-04T15:29:41.612Z"
+    },
+    "48473342092": {
+      "fullSha": "601f6d12d3d5cf75061f88697c47c2c482be05dd",
+      "reportPath": "public/builds/601f6d1.json",
+      "processedAt": "2026-12-10T05:25:06.984Z"
     }
   },
   "successfulBuilds": [
@@ -1944,6 +1949,22 @@
       "shortSha": "c65c764",
       "builtAt": "2026-12-04T14:40:02Z",
       "reportPath": "public/builds/c65c764.json"
+    },
+    {
+      "runId": 47891407305,
+      "branch": "dev",
+      "fullSha": "5803ce42f5da56756348e05616e40ee860779972",
+      "shortSha": "5803ce4",
+      "builtAt": "2026-12-07T18:30:21Z",
+      "reportPath": null
+    },
+    {
+      "runId": 48473342092,
+      "branch": "dev",
+      "fullSha": "601f6d12d3d5cf75061f88697c47c2c482be05dd",
+      "shortSha": "601f6d1",
+      "builtAt": "2026-12-10T04:37:25Z",
+      "reportPath": "public/builds/601f6d1.json"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "inputHash": "cd277669dc45ab886ebc3ca6489da12f8f0d158832e668306051c962d150358a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1825",
+    "title": "Watch uploads readings to Nightscout",
+    "changes": [
+      "Your Apple Watch can upload its glucose readings to Nightscout when the phone stops.",
+      "A new Watch setting lets you enable this so followers keep seeing continuous glucose data."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1825",
+      "commit:6a5d4aba16fc",
+      "diff:608904e531aa"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

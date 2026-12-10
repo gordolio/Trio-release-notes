@@ -1,0 +1,22 @@
+{
+  "inputHash": "c2ea697b4d32ba04b414b9c6a2aedf57db67561772f57756bbac03d8b31cbdff",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1834",
+    "title": "Show Apple Watch battery in Nightscout status",
+    "changes": [
+      "Trio can add your Apple Watch battery level and charging status to Nightscout.",
+      "A new Apple Watch setting (off by default) lets you enable this upload."
+    ],
+    "category": "new-features",
+    "sourceIds": [
+      "pr:nightscout/Trio#1834",
+      "commit:789b4bf94fe7"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

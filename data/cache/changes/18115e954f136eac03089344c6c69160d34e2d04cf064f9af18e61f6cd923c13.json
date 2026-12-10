@@ -1,0 +1,21 @@
+{
+  "inputHash": "94eea9dfcc7731ef3acb650fbd64f1c983884edeefce1386f3657bae9f5eb3ed",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1859",
+    "title": "Add Tandem Mobi (Beta) pump option",
+    "changes": [
+      "Trio now offers Tandem Mobi as a pump option. It appears as Tandem Mobi (Beta) in the pump picker."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1859",
+      "diff:18115e954f13"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

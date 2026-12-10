@@ -1,0 +1,22 @@
+{
+  "inputHash": "e47b336c5720be858e826dcae88579446a624cd085de2338cead9a2e9e70e4e0",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1856",
+    "title": "Double and triple trend arrows on watch bobble",
+    "changes": [
+      "The watch will show one or two extra arrows to indicate double or triple glucose trends.",
+      "Arrow cutouts are now filled with the background so the bobble's glow doesn't show through."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1856",
+      "diff:8baad2dcede7"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "f913500d793852535adf8d732c606f93fe7a9c82108832c3d538f8e34f048ce2",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1857",
+    "title": "Show xDrip4iOS sensor and transmitter status",
+    "changes": [
+      "Trio shows xDrip4iOS sensor and transmitter status in Settings and Home.",
+      "You can view recent readings, lifecycle info (warmup/expiry/remaining), and battery details."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1857",
+      "commit:ab5c8812f7e0"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

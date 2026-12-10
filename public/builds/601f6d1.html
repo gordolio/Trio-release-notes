@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio Build 601f6d1</title>
+  <style>
+    :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
+    body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    section { margin-top: 2.5rem; }
+    article { border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding: 1rem 0; }
+    .sources, footer { font-size: .875rem; opacity: .8; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trio Build 601f6d1</h1>
+    <p>Built 2026-12-10T05:10:30.000Z from <code>5803ce4..601f6d1</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Support for Tandem Mobi pump</h3><ul><li>Trio can now pair with and use Tandem Mobi pumps.</li><li>Tandem pump alarms and alerts show in Trio and follow your Device Alarms settings.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1786" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Rapid glucose change alerts</h3><ul><li>Alarms now notify when glucose is changing rapidly rather than only when it’s high or low.</li><li>They default to off and add new sounds plus editor options for configuring them.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1725" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Replaces Dexcom G6 driver with G6SensorKit</h3><ul><li>Your existing Dexcom G6 settings migrate and start in passive mode.</li><li>Apple Watch can now read the transmitter, and G5 users will no longer have a selected CGM.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1861" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Watch uploads readings to Nightscout</h3><ul><li>Your Apple Watch can upload its glucose readings to Nightscout when the phone stops.</li><li>A new Watch setting lets you enable this so followers keep seeing continuous glucose data.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1825" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Glucose tablet simulator for CGM</h3><ul><li>Adds a simulated &#39;glucose tablet&#39; to the CGM simulator to test carb-ratio calibration.</li><li>New settings let you take or clear a tablet, set a 90 min target delta, and preview BG changes and trends.</li></ul><p class="sources"><a href="https://github.com/gordolio/Trio/commit/1df091cb97e112ef7ebecc39d681ad92fc607360" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>New Features</h2><article><h3>Show Apple Watch battery in Nightscout status</h3><ul><li>Trio can add your Apple Watch battery level and charging status to Nightscout.</li><li>A new Apple Watch setting (off by default) lets you enable this upload.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1834" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Fixes</h2><article><h3>Fix profile name update on Home screen</h3><ul><li>Home now updates the active therapy profile name safely.</li><li>The profile name shown over the chart will update reliably when profiles change.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1847" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Algorithm and Dosing Changes</h2><article><h3>Prevent temp basal cancellations from tiny rounding errors</h3><ul><li>Running temp basal rates will no longer be cancelled due to tiny numerical differences.</li><li>Messages and displayed rates will use the normalized value instead of confusing long decimals.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1854" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Pump and CGM Changes</h2><article><h3>Tandem closed-beta pump integration update</h3><ul><li>Updates Tandem pump integration used by the closed-beta branch.</li><li>Users in the Tandem closed beta may notice updated Tandem pump behavior.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1785" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Show Tandem reservoir on home screen</h3><ul><li>Tandem pump reservoir level now appears on the home screen.</li><li>Nightscout device status will include Tandem reservoir levels.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1774" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Add Tandem Mobi (Beta) pump option</h3><ul><li>Trio now offers Tandem Mobi as a pump option. It appears as Tandem Mobi (Beta) in the pump picker.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1859" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Alerting and Safety Changes</h2><article><h3>Tandem pump alerts now match Trio&#39;s catalog</h3><ul><li>Tandem pump alerts now match Trio&#39;s alert catalog, so device alarm settings and sounds work.</li><li>Tandem now appears correctly in the device catalog with an explicit identifier.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1722" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Fix data race in persisted properties</h3><ul><li>Fixes a background data race in persisted properties used for suspension and temp-basal state.</li><li>Users should see no change in behavior but fewer rare timing-related errors.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1848" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Watch blocks actions disallowed by usage mode</h3><ul><li>The watch now immediately refuses actions your Watch Usage Mode disallows.</li><li>It shows the same refusal message the phone would.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1855" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Interface Improvements</h2><article><h3>New Liquid Glass app icon</h3><ul><li>Trio uses a new Liquid Glass app icon (liqglass) as the default on iPhone and Apple Watch.</li><li>You can still pick any existing icon in Settings → Features → App Icons.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1811" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Double and triple trend arrows on watch bobble</h3><ul><li>The watch will show one or two extra arrows to indicate double or triple glucose trends.</li><li>Arrow cutouts are now filled with the background so the bobble&#39;s glow doesn&#39;t show through.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1856" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Show xDrip4iOS sensor and transmitter status</h3><ul><li>Trio shows xDrip4iOS sensor and transmitter status in Settings and Home.</li><li>You can view recent readings, lifecycle info (warmup/expiry/remaining), and battery details.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1857" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Remove (Beta) from Libre 3 device name</h3><ul><li>Libre 3 / 3+ no longer show “(Beta)” in their device name.</li><li>Localized app text updated to reflect the removal.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1866" rel="noreferrer">View source on GitHub</a></p></article></section>
+  </main>
+  <footer>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/48473342092">Source workflow 48473342092</a></p>
+  </footer>
+</body>
+</html>

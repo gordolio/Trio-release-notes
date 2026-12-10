@@ -1,0 +1,22 @@
+{
+  "inputHash": "bb4c92a601ddcc501ccad279072b5c4b09a63482eb9a63c32206d5480dc0158b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1854",
+    "title": "Prevent temp basal cancellations from tiny rounding errors",
+    "changes": [
+      "Running temp basal rates will no longer be cancelled due to tiny numerical differences.",
+      "Messages and displayed rates will use the normalized value instead of confusing long decimals."
+    ],
+    "category": "algorithm-and-dosing",
+    "sourceIds": [
+      "pr:nightscout/Trio#1854",
+      "diff:5866b48b783b"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

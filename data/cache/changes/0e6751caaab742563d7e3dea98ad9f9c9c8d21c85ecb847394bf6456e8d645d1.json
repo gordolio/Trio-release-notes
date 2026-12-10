@@ -1,0 +1,22 @@
+{
+  "inputHash": "248b7eefa219c65e948ee191d2b948486a02b0cf84c08d0867427f85ba4ff14a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "commit:1df091cb97e112ef7ebecc39d681ad92fc607360",
+    "title": "Glucose tablet simulator for CGM",
+    "changes": [
+      "Adds a simulated 'glucose tablet' to the CGM simulator to test carb-ratio calibration.",
+      "New settings let you take or clear a tablet, set a 90 min target delta, and preview BG changes and trends."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "commit:1df091cb97e1",
+      "diff:0e6751caaab7"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

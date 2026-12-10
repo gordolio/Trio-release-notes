@@ -1,0 +1,22 @@
+{
+  "inputHash": "da13f8b43215144bf2e0b3bc25f6958c1fbff83a3da1266a778e0f69ef2f61f9",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1774",
+    "title": "Show Tandem reservoir on home screen",
+    "changes": [
+      "Tandem pump reservoir level now appears on the home screen.",
+      "Nightscout device status will include Tandem reservoir levels."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1774",
+      "commit:5393385631e6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

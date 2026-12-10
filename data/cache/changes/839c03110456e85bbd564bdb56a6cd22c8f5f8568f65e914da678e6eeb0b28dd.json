@@ -1,0 +1,22 @@
+{
+  "inputHash": "ed529bab36ff69365745018fe27c087773346aa710e5e90016aaebaa0eeac7b7",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1811",
+    "title": "New Liquid Glass app icon",
+    "changes": [
+      "Trio uses a new Liquid Glass app icon (liqglass) as the default on iPhone and Apple Watch.",
+      "You can still pick any existing icon in Settings → Features → App Icons."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1811",
+      "commit:db8c9941abff"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "63cb8957678b1d31fd85c0c75f4b95e5527def68c5bb122c977aa70e3cedd0e3",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1847",
+    "title": "Fix profile name update on Home screen",
+    "changes": [
+      "Home now updates the active therapy profile name safely.",
+      "The profile name shown over the chart will update reliably when profiles change."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:nightscout/Trio#1847",
+      "commit:6e5eb68c74e9"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

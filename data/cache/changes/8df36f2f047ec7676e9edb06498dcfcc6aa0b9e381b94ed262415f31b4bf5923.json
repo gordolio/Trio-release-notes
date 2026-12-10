@@ -1,0 +1,22 @@
+{
+  "inputHash": "64a3d9095cf8f74a8bbac42f6393e148144d7afb7616fa194657f4699e3149d4",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1861",
+    "title": "Replaces Dexcom G6 driver with G6SensorKit",
+    "changes": [
+      "Your existing Dexcom G6 settings migrate and start in passive mode.",
+      "Apple Watch can now read the transmitter, and G5 users will no longer have a selected CGM."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1861",
+      "commit:c70b764b3228"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

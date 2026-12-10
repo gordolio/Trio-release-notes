@@ -1,0 +1,22 @@
+{
+  "inputHash": "582098d804028630fe4f17d77e8b246cc2416f8690557b8a55513f1085d17a57",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1722",
+    "title": "Tandem pump alerts now match Trio's catalog",
+    "changes": [
+      "Tandem pump alerts now match Trio's alert catalog, so device alarm settings and sounds work.",
+      "Tandem now appears correctly in the device catalog with an explicit identifier."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1722",
+      "diff:02c83613925e"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

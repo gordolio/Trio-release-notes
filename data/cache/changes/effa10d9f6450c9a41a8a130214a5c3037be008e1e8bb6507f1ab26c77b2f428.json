@@ -1,0 +1,22 @@
+{
+  "inputHash": "f993e6e47319ce60fe8624c52d193f2b2e5b378d401ca9de6c1d7f00b751ad97",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1786",
+    "title": "Support for Tandem Mobi pump",
+    "changes": [
+      "Trio can now pair with and use Tandem Mobi pumps.",
+      "Tandem pump alarms and alerts show in Trio and follow your Device Alarms settings."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1786",
+      "commit:2dbd437b8d3d"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
