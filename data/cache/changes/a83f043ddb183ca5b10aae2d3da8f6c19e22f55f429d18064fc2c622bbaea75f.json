@@ -1,0 +1,22 @@
+{
+  "inputHash": "459d655cb01b7a4a114be90ec869224887111d914cf3de060648b2346f6553f6",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1874",
+    "title": "Fix false CGM sensor start after migration",
+    "changes": [
+      "Trio no longer reports a spurious sensorStart after updating from CGMBLEKit.",
+      "Migrating users won't get an unnecessary calibration or sensor reset on the first reading."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1874",
+      "commit:c6a79dafd254"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

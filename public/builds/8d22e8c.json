@@ -1,0 +1,575 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 49134010468,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/49134010468",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "601f6d12d3d5cf75061f88697c47c2c482be05dd",
+    "currentBuiltSha": "8d22e8c482b23f66534357e3851bad00d89500e2",
+    "shortSha": "8d22e8c",
+    "buildDate": "2026-12-13T16:57:32.000Z",
+    "generationDate": "2026-12-13T17:11:07.001Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1840",
+      "title": "Relicense to AGPL and update privacy text",
+      "changes": [
+        "Trio's license is changed to AGPL-3.0-or-later and legal notices updated.",
+        "In-app privacy and Report a Problem text now clearly explain what data you can share."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1840",
+        "diff:7b2e705dde72"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1840"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1840",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1840: Relicense under AGPL-3.0 and Update Privacy Policy",
+          "url": "https://github.com/nightscout/Trio/pull/1840"
+        },
+        {
+          "id": "diff:7b2e705dde72",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1840",
+          "url": "https://github.com/gordolio/Trio/compare/e7ded6fe89df9d6816b30f74cfd72225fab7b7d5...1b59d51ba5151f3835393860a7bc122a2ab4a4a2"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1864",
+      "title": "Watch retries Nightscout credentials after unlock",
+      "changes": [
+        "The watch retries reading Nightscout credentials after a restart until it can use them.",
+        "Uploads resume after the watch is unlocked instead of waiting for the phone to resend credentials."
+      ],
+      "category": "fixes",
+      "sourceIds": [
+        "pr:nightscout/Trio#1864",
+        "diff:9ec5f414eae6"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1864"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1864",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1864: Watch readings upload: read the credentials again after the first unlock",
+          "url": "https://github.com/nightscout/Trio/pull/1864"
+        },
+        {
+          "id": "diff:9ec5f414eae6",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1864",
+          "url": "https://github.com/gordolio/Trio/compare/4c22f2cfe86df30207a966e28111511806c84ff3...72570d1cfc0a55688e034ebb55056c296c6e99c3"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1863",
+      "title": "Nightscout credentials only when Watch reads sensor",
+      "changes": [
+        "The phone stops sending Nightscout credentials to watches that don't read the sensor.",
+        "Turning off Read on Apple Watch removes saved Nightscout credentials from the watch."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1863",
+        "commit:7760d85798ef"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1863"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1863",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1863: Watch readings upload: Nightscout credentials only to a watch that re…",
+          "url": "https://github.com/nightscout/Trio/pull/1863"
+        },
+        {
+          "id": "commit:7760d85798ef",
+          "type": "commit",
+          "title": "Watch readings upload: Nightscout credentials only to a watch that reads the sensor",
+          "url": "https://github.com/gordolio/Trio/commit/7760d85798efb1977ff0e720960601b281c7b03d"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1871",
+      "title": "Updated app translations (many languages)",
+      "changes": [
+        "Many user-visible strings were translated or improved across multiple languages.",
+        "Privacy and permission texts (e.g., camera, Bluetooth, notifications) now show localized wording."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1871",
+        "diff:dd92c65845e9"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1871"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1871",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1871: Translation Updates for 1.1.0",
+          "url": "https://github.com/nightscout/Trio/pull/1871"
+        },
+        {
+          "id": "diff:dd92c65845e9",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1871",
+          "url": "https://github.com/gordolio/Trio/compare/a4158d8bfdf5fdacb17951a9509acb1909ba2475...47f604eae6eb5ec670ca7516afb5178e870aa0c6"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1874",
+      "title": "Fix false CGM sensor start after migration",
+      "changes": [
+        "Trio no longer reports a spurious sensorStart after updating from CGMBLEKit.",
+        "Migrating users won't get an unnecessary calibration or sensor reset on the first reading."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1874",
+        "commit:c6a79dafd254"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1874"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1874",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1874: Bump G6SensorKit: no spurious sensor start after migrating from CGMBLEKit",
+          "url": "https://github.com/nightscout/Trio/pull/1874"
+        },
+        {
+          "id": "commit:c6a79dafd254",
+          "type": "commit",
+          "title": "chore(g6): bump G6SensorKit to 8417e62",
+          "url": "https://github.com/gordolio/Trio/commit/c6a79dafd25452704edc5de45018da37c6f38333"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1865",
+          "title": "Watch logs failed Nightscout credential saves",
+          "changes": [
+            "If the watch can't save Nightscout credentials, it now writes a warning to the watch log.",
+            "Uploads continue from memory, but after a restart the watch may wait for the phone; the log will explain why."
+          ],
+          "category": "alerting-and-safety",
+          "sourceIds": [
+            "pr:nightscout/Trio#1865",
+            "commit:41f2236117c7"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1865"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1865",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1865: Watch readings upload: log a failed save of the credentials",
+              "url": "https://github.com/nightscout/Trio/pull/1865"
+            },
+            {
+              "id": "commit:41f2236117c7",
+              "type": "commit",
+              "title": "Watch readings upload: log a failed save of the credentials",
+              "url": "https://github.com/gordolio/Trio/commit/41f2236117c745fcf2a97ec5e7bc7c9d7224ef13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1840,
+      "title": "Relicense under AGPL-3.0 and Update Privacy Policy",
+      "body": "# Relicense Trio Under AGPL-3.0 and Clarify Legal and Privacy Copy\r\n\r\n## Summary\r\n\r\nTrio shipped under MIT and a two-bullet disclaimer in README.md. With the new Report a Problem tool privacy policy also needed an update.\r\n\r\nThis PR relicenses Trio under AGPL-3.0-or-later, states plainly what Trio is and that it’s used at the user's own risk and liability, disclaims affiliation with the device manufacturers whose drivers Trio uses, and brings the privacy policy and the in-app copy in line with what the code actually does.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1840",
+      "mergedAt": "2026-12-12T08:34:25Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1840,
+      "title": "Relicense under AGPL-3.0 and Update Privacy Policy",
+      "body": "# Relicense Trio Under AGPL-3.0 and Clarify Legal and Privacy Copy\r\n\r\n## Summary\r\n\r\nTrio shipped under MIT and a two-bullet disclaimer in README.md. With the new Report a Problem tool privacy policy also needed an update.\r\n\r\nThis PR relicenses Trio under AGPL-3.0-or-later, states plainly what Trio is and that it’s used at the user's own risk and liability, disclaims affiliation with the device manufacturers whose drivers Trio uses, and brings the privacy policy and the in-app copy in line with what the code actually does.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1840",
+      "mergedAt": "2026-12-12T08:34:25Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1864,
+      "title": "Watch readings upload: read the credentials again after the first unlock",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe watch read its Nightscout credentials from the keychain once, when `WatchNightscoutUploader` started. Before the watch's first unlock after a restart, the keychain refuses that read (`errSecInteractionNotAllowed`, the item is `AfterFirstUnlockThisDeviceOnly`). The watch then had no credentials until the phone sent them again, which is exactly when the phone may be away.\n\nNow the read is tried again at the next upload (and when the phone sends credentials) until the keychain answers. While it is locked, the watch log says so.\n\n### Testing\n- Builds.\n- Not yet seen on a device: it needs a watch restarted and left locked while the phone is away.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1864",
+      "mergedAt": "2026-12-12T08:14:59Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1864,
+      "title": "Watch readings upload: read the credentials again after the first unlock",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe watch read its Nightscout credentials from the keychain once, when `WatchNightscoutUploader` started. Before the watch's first unlock after a restart, the keychain refuses that read (`errSecInteractionNotAllowed`, the item is `AfterFirstUnlockThisDeviceOnly`). The watch then had no credentials until the phone sent them again, which is exactly when the phone may be away.\n\nNow the read is tried again at the next upload (and when the phone sends credentials) until the keychain answers. While it is locked, the watch log says so.\n\n### Testing\n- Builds.\n- Not yet seen on a device: it needs a watch restarted and left locked while the phone is away.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1864",
+      "mergedAt": "2026-12-12T08:14:59Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1865,
+      "title": "Watch readings upload: log a failed save of the credentials",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe watch saved its Nightscout credentials with `SecItemAdd` and ignored the result. A failed save now writes a warning with the keychain status to the watch log. The URL and the secret are not logged.\n\nThe credentials stay in memory, so uploads go on; without the saved copy the watch waits for the phone after its next restart, and the log now explains why.\n\n### Testing\n- Builds.\n- The warning only appears on a failed save, which hasn't happened in testing.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1865",
+      "mergedAt": "2026-12-12T08:15:30Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1865,
+      "title": "Watch readings upload: log a failed save of the credentials",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe watch saved its Nightscout credentials with `SecItemAdd` and ignored the result. A failed save now writes a warning with the keychain status to the watch log. The URL and the secret are not logged.\n\nThe credentials stay in memory, so uploads go on; without the saved copy the watch waits for the phone after its next restart, and the log now explains why.\n\n### Testing\n- Builds.\n- The warning only appears on a failed save, which hasn't happened in testing.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1865",
+      "mergedAt": "2026-12-12T08:15:30Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1863,
+      "title": "Watch readings upload: Nightscout credentials only to a watch that re…",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe phone sent the Nightscout URL and the API secret's hash to the watch whenever **Upload Watch Readings to Nightscout** was on, also when the watch doesn't read the sensor and so has nothing to upload.\n\nNow they go to the watch only while **Read on Apple Watch** is on. Turning it off sends empty credentials, and the watch removes its saved copy.\n\n### Testing\n- Builds.\n- To check: with Read on Apple Watch off, the watch log says \"Nightscout: the watch doesn't upload its readings\"; on again, \"the watch uploads its readings while the phone's have stopped\".\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1863",
+      "mergedAt": "2026-12-12T07:54:41Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1863,
+      "title": "Watch readings upload: Nightscout credentials only to a watch that re…",
+      "body": "Follow-up to #1825, from `@dnzxy`'s review there.\n\n### What changes\nThe phone sent the Nightscout URL and the API secret's hash to the watch whenever **Upload Watch Readings to Nightscout** was on, also when the watch doesn't read the sensor and so has nothing to upload.\n\nNow they go to the watch only while **Read on Apple Watch** is on. Turning it off sends empty credentials, and the watch removes its saved copy.\n\n### Testing\n- Builds.\n- To check: with Read on Apple Watch off, the watch log says \"Nightscout: the watch doesn't upload its readings\"; on again, \"the watch uploads its readings while the phone's have stopped\".\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1863",
+      "mergedAt": "2026-12-12T07:54:41Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1871,
+      "title": "Translation Updates for 1.1.0",
+      "body": "Major localization updates. English, French and Norwegian are at 100%. Turkish has been reworked completely and improved a lot. \n\nAdditional translation PR might come later depending on timing, but this one can be merged when it passes automated build tests.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1871",
+      "mergedAt": "2026-12-12T10:10:30Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1871,
+      "title": "Translation Updates for 1.1.0",
+      "body": "Major localization updates. English, French and Norwegian are at 100%. Turkish has been reworked completely and improved a lot. \n\nAdditional translation PR might come later depending on timing, but this one can be merged when it passes automated build tests.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1871",
+      "mergedAt": "2026-12-12T10:10:30Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1874,
+      "title": "Bump G6SensorKit: no spurious sensor start after migrating from CGMBLEKit",
+      "body": "Bumps G6SensorKit from `cd33a43` to `8417e62` (trioneer-dev/G6SensorKit@8417e62).\n\n## The bug\nThe first reading after an update from CGMBLEKit to G6SensorKit reported a `sensorStart` CGM event for the sensor session that was already running.\n\nThe transmitter reports its session start as seconds since its activation, so the session is fixed in transmitter time. The activation date is only an estimate (phone clock minus transmitter clock), and estimates drift between reads. When G6SensorKit read the transmitter clock, it updated `transmitterStartDate` but left `sensorStartDate` where it was. A start saved against an older estimate was then compared against a fresh one.\n\nCGMBLEKit's saved activation was 24 s off the first G6SensorKit read, which is more than the 15 s tolerance. From a user's log:\n\n```\n21:14:58 State snapshot (migrated from CGMBLEKit): sensorStartDate 2026-12-09 22:03:21, transmitterStartDate 2026-09-23 12:49:51\n21:16:41 Transmitter clock read; activation 2026-09-23 12:50:15\n21:16:41 Trio [Cgm] CGM event CgmEventType(rawValue: \"sensorStart\") at 2026-12-09 22:03:45 +0000\n```\n\nToday Trio reacts to that event by removing calibrations and resetting the CGM sensor-state notes. With #1302, it would also reset the adaptive smoother's learned noise. In each case the sensor hadn't changed.\n\n## The fix\nThe start/end decision moves to `SessionReconciler` in G6SensorCore. It moves the stored start along with each new activation estimate before comparing, so only a different transmitter session counts as a new sensor. A real new sensor is still reported, including one Trio only sees hours after it was started.\n\n## Tests\n`SessionReconcilerTests` (11 tests) in G6SensorCore. They replay the migrated state and all 128 transmitter clock reads from that log. That gives no events across the whole log, and the final state matches the log's last snapshot. With the old comparison, the replay fails. The other cases (new sensor, late-noticed new sensor, stopped session, clock drift) use synthetic dates. `swift test`: 142 tests pass. The G6SensorKit framework builds in the Trio workspace.\n\nOnly users moving from CGMBLEKit are affected, once, on their first reading after the update.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1874",
+      "mergedAt": "2026-12-12T10:06:15Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1874,
+      "title": "Bump G6SensorKit: no spurious sensor start after migrating from CGMBLEKit",
+      "body": "Bumps G6SensorKit from `cd33a43` to `8417e62` (trioneer-dev/G6SensorKit@8417e62).\n\n## The bug\nThe first reading after an update from CGMBLEKit to G6SensorKit reported a `sensorStart` CGM event for the sensor session that was already running.\n\nThe transmitter reports its session start as seconds since its activation, so the session is fixed in transmitter time. The activation date is only an estimate (phone clock minus transmitter clock), and estimates drift between reads. When G6SensorKit read the transmitter clock, it updated `transmitterStartDate` but left `sensorStartDate` where it was. A start saved against an older estimate was then compared against a fresh one.\n\nCGMBLEKit's saved activation was 24 s off the first G6SensorKit read, which is more than the 15 s tolerance. From a user's log:\n\n```\n21:14:58 State snapshot (migrated from CGMBLEKit): sensorStartDate 2026-12-09 22:03:21, transmitterStartDate 2026-09-23 12:49:51\n21:16:41 Transmitter clock read; activation 2026-09-23 12:50:15\n21:16:41 Trio [Cgm] CGM event CgmEventType(rawValue: \"sensorStart\") at 2026-12-09 22:03:45 +0000\n```\n\nToday Trio reacts to that event by removing calibrations and resetting the CGM sensor-state notes. With #1302, it would also reset the adaptive smoother's learned noise. In each case the sensor hadn't changed.\n\n## The fix\nThe start/end decision moves to `SessionReconciler` in G6SensorCore. It moves the stored start along with each new activation estimate before comparing, so only a different transmitter session counts as a new sensor. A real new sensor is still reported, including one Trio only sees hours after it was started.\n\n## Tests\n`SessionReconcilerTests` (11 tests) in G6SensorCore. They replay the migrated state and all 128 transmitter clock reads from that log. That gives no events across the whole log, and the final state matches the log's last snapshot. With the old comparison, the replay fails. The other cases (new sensor, late-noticed new sensor, stopped session, clock drift) use synthetic dates. `swift test`: 142 tests pass. The G6SensorKit framework builds in the Trio workspace.\n\nOnly users moving from CGMBLEKit are affected, once, on their first reading after the update.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1874",
+      "mergedAt": "2026-12-12T10:06:15Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "980af183aeafd7f7c518f95d29976a41a0cd217c",
+      "subject": "WIP: Relicense under AGPL-3.0 and clarify privacy",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-05T13:48:43+01:00"
+    },
+    {
+      "sha": "2e4274c5a76bb64f2828b15c57854e355fe92af3",
+      "subject": "Address privacy review and soften README disclaimer",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-08T21:23:39+01:00"
+    },
+    {
+      "sha": "12a8b60e70335be95c93ea7ea8445817950bd3bd",
+      "subject": "Watch readings upload: read the credentials again after the first unlock",
+      "author": "kristinkand",
+      "authoredAt": "2026-12-09T09:30:40Z"
+    },
+    {
+      "sha": "41f2236117c745fcf2a97ec5e7bc7c9d7224ef13",
+      "subject": "Watch readings upload: log a failed save of the credentials",
+      "author": "kristinkand",
+      "authoredAt": "2026-12-09T09:30:47Z"
+    },
+    {
+      "sha": "7760d85798efb1977ff0e720960601b281c7b03d",
+      "subject": "Watch readings upload: Nightscout credentials only to a watch that reads the sensor",
+      "author": "kristinkand",
+      "authoredAt": "2026-12-09T09:30:55Z"
+    },
+    {
+      "sha": "efd2a45a35eb808afb4371026604d119be1d1c99",
+      "subject": "Merge branch 'dev' into docs/agpl-and-report-privacy",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-09T13:42:40-05:00"
+    },
+    {
+      "sha": "f9bd761de20c4dceae1cd2a14084db62c13438f6",
+      "subject": "Add Garmin, Syai and SOOIL to trademark lists",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-10T00:29:55+01:00"
+    },
+    {
+      "sha": "35614ead3693d2294b522f17264b06064913dda4",
+      "subject": "Add product names and bridge makers to trademark lists",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-10T22:35:21+01:00"
+    },
+    {
+      "sha": "69e30abb593564a749c4af555046a6202c37af71",
+      "subject": "Update localization files (InfoPlist and Localizable)",
+      "author": "t1dude",
+      "authoredAt": "2026-12-11T07:53:40+01:00"
+    },
+    {
+      "sha": "c6a79dafd25452704edc5de45018da37c6f38333",
+      "subject": "chore(g6): bump G6SensorKit to 8417e62",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-11T18:33:37+01:00"
+    },
+    {
+      "sha": "83880dfd6c807925bca9a326ff1044e58f419cda",
+      "subject": "Merge pull request #1863 from kristinkand/feature/watch-nightscout-only-when-reading",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-12T08:54:40+01:00"
+    },
+    {
+      "sha": "af2648859cdbea9179f0744b31a3762f3d603457",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.128 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T07:54:50Z"
+    },
+    {
+      "sha": "72570d1cfc0a55688e034ebb55056c296c6e99c3",
+      "subject": "Merge pull request #1864 from kristinkand/feature/watch-nightscout-keychain-unlock",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-12T09:14:58+01:00"
+    },
+    {
+      "sha": "ae276a1669331f04740c5785d8e139800331c92c",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.129 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T08:15:15Z"
+    },
+    {
+      "sha": "bd4a73bf3f191e3bc909caef5a85cb0469f90181",
+      "subject": "Merge pull request #1865 from kristinkand/feature/watch-nightscout-save-warning",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-12T09:15:29+01:00"
+    },
+    {
+      "sha": "444a5e2c10996b3047205ac8bcd3db51580849aa",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.130 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T08:15:45Z"
+    },
+    {
+      "sha": "1b59d51ba5151f3835393860a7bc122a2ab4a4a2",
+      "subject": "Merge pull request #1840 from dnzxy/docs/agpl-and-report-privacy",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-12T09:34:24+01:00"
+    },
+    {
+      "sha": "eb43a0a5e80e1e5f4f7666a460fb82c4f0f7866f",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.131 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T08:34:39Z"
+    },
+    {
+      "sha": "ce0e237f3c2140d4f00c39a7f4dec159a88da1f3",
+      "subject": "Merge pull request #1874 from ETolboom/fix/g6-session-start-migration",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-12T11:06:14+01:00"
+    },
+    {
+      "sha": "2d8cefbfe59e32ff16341e23ae6108c489bee117",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.132 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T10:06:24Z"
+    },
+    {
+      "sha": "47f604eae6eb5ec670ca7516afb5178e870aa0c6",
+      "subject": "Merge pull request #1871 from t1dude/crowdin-1.1.0",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-12T11:10:29+01:00"
+    },
+    {
+      "sha": "10c36fc0cba0f9baf441c7ab5dcafecdd1befce9",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.133 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-12T10:10:40Z"
+    },
+    {
+      "sha": "8d22e8c482b23f66534357e3851bad00d89500e2",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-13T10:25:18-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": "CONTRIBUTING.md"
+    },
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "G6SensorKit"
+    },
+    {
+      "status": "M",
+      "path": "LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "NOTICE.md"
+    },
+    {
+      "status": "M",
+      "path": "PRIVACY_POLICY.md"
+    },
+    {
+      "status": "M",
+      "path": "README.md"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Devices/WatchNightscoutUploader.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Resources/InfoPlist.xcstrings"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/AppDiagnostics/AppDiagnosticsStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Telemetry/View/TelemetryPrivacyView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/WatchManager/AppleWatchManager.swift"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "070b0ec813fe530eea95e6eba55dcbb9ff13f712a48fa0b894102912ac84b476",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1840",
+    "title": "Relicense to AGPL and update privacy text",
+    "changes": [
+      "Trio's license is changed to AGPL-3.0-or-later and legal notices updated.",
+      "In-app privacy and Report a Problem text now clearly explain what data you can share."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1840",
+      "diff:7b2e705dde72"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

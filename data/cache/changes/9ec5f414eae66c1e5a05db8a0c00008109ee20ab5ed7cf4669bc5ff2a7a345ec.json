@@ -1,0 +1,22 @@
+{
+  "inputHash": "20a69237ccef8ae8578605926731105cc81e12fb59d98b884869ae8ccabe8483",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1864",
+    "title": "Watch retries Nightscout credentials after unlock",
+    "changes": [
+      "The watch retries reading Nightscout credentials after a restart until it can use them.",
+      "Uploads resume after the watch is unlocked instead of waiting for the phone to resend credentials."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:nightscout/Trio#1864",
+      "diff:9ec5f414eae6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

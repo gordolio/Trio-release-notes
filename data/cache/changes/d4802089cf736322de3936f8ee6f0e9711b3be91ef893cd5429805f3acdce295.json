@@ -1,0 +1,22 @@
+{
+  "inputHash": "0e1e71ab62cddd644b4958d9d40c7194547368d46eed1aed32250836b0849777",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1865",
+    "title": "Watch logs failed Nightscout credential saves",
+    "changes": [
+      "If the watch can't save Nightscout credentials, it now writes a warning to the watch log.",
+      "Uploads continue from memory, but after a restart the watch may wait for the phone; the log will explain why."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1865",
+      "commit:41f2236117c7"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "eb87801215db718b8ea8ed63cf2cac424ad3c6aa0fca82abc8d8dd4fc06b4971",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1863",
+    "title": "Nightscout credentials only when Watch reads sensor",
+    "changes": [
+      "The phone stops sending Nightscout credentials to watches that don't read the sensor.",
+      "Turning off Read on Apple Watch removes saved Nightscout credentials from the watch."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1863",
+      "commit:7760d85798ef"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
