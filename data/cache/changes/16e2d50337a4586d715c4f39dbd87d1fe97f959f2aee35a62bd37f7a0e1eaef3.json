@@ -1,0 +1,22 @@
+{
+  "inputHash": "ca873049e90eb68ddf883d9a83c5de87cb307e22d28c3a29f3c329e98d72dc7e",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1878",
+    "title": "Translation updates for Polish and French",
+    "changes": [
+      "Updated Polish and French translations and removed stale strings.",
+      "Polish and French users will see updated text in the app."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1878",
+      "diff:16e2d50337a4"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

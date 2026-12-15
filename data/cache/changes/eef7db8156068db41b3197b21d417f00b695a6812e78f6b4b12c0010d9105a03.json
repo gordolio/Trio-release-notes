@@ -1,0 +1,22 @@
+{
+  "inputHash": "de044ed1287e767898e343149252cf3379eab92b90816bf96425964f6824b264",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1851",
+    "title": "Show reason when a run produces no forecast",
+    "changes": [
+      "Logs now include the reason when a determination produces no forecast.",
+      "Runs that include a forecast are logged the same as before."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1851",
+      "commit:dcb472f41b4e"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

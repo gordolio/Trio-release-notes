@@ -1,0 +1,22 @@
+{
+  "inputHash": "f178d089d6de3e7e20604be3a47b8700249d17b99e315404149436cd09e49b5a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1877",
+    "title": "Use the actual primary app icon",
+    "changes": [
+      "The app now correctly detects and uses the primary app icon chosen at build time.",
+      "The icon picker shows the correct selected icon and tapping icons now works as expected."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1877",
+      "commit:f3bbdbb906d6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

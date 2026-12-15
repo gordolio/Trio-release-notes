@@ -1,0 +1,21 @@
+{
+  "inputHash": "8cde29e25ca46d0b5be557e4d5e027c54bd8e287c94b2305d960ea387eb8ee1b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:gordolio/Trio#33",
+    "title": "Separate fork translations from upstream",
+    "changes": [
+      "App screens and labels remain unchanged and translations are preserved."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:gordolio/Trio#33",
+      "commit:5e75832e3693"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
