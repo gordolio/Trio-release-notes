@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 49867067466,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/49867067466",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "5ca09375aacba913201fee9cd60be6b66a661865",
+    "currentBuiltSha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+    "shortSha": "bbaa1f7",
+    "buildDate": "2026-12-16T19:03:15.000Z",
+    "generationDate": "2026-12-16T19:26:37.785Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1849",
+      "title": "Prevent app freeze when critical alert plays",
+      "changes": [
+        "Critical alert sounds no longer freeze the app's interface when the audio is slow.",
+        "Vibration still starts immediately and alerts can be acknowledged or stopped as before."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1849",
+        "commit:dcfa35c03196"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1849"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1849",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1849: Start critical alert audio off the main thread",
+          "url": "https://github.com/nightscout/Trio/pull/1849"
+        },
+        {
+          "id": "commit:dcfa35c03196",
+          "type": "commit",
+          "title": "Start critical alert audio off the main thread",
+          "url": "https://github.com/gordolio/Trio/commit/dcfa35c03196a0d4d6881be377fe1ed8444d6f0f"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1883",
+      "title": "Ignore future-dated glucose readings",
+      "changes": [
+        "Trio now ignores glucose readings timestamped more than a few minutes in the future.",
+        "If a future-dated reading had stopped your loop, updating should let it resume without deleting data."
+      ],
+      "category": "fixes",
+      "sourceIds": [
+        "pr:nightscout/Trio#1883",
+        "commit:684545458f9b"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1883"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1883",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1883: Bump G6SensorKit and ignore future-dated glucose readings",
+          "url": "https://github.com/nightscout/Trio/pull/1883"
+        },
+        {
+          "id": "commit:684545458f9b",
+          "type": "commit",
+          "title": "fix(glucose): ignore future-dated glucose readings",
+          "url": "https://github.com/gordolio/Trio/commit/684545458f9b77a9669802f19ec9526a7d6db95d"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1887",
+      "title": "Alert title fix",
+      "changes": [
+        "Alert messages now display the corrected titles."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1887",
+        "diff:8fb9ff5f9b81"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1887"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1887",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1887: Update TandemKit to include alert title fix",
+          "url": "https://github.com/nightscout/Trio/pull/1887"
+        },
+        {
+          "id": "diff:8fb9ff5f9b81",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1887",
+          "url": "https://github.com/gordolio/Trio/compare/8d04b334114488268293df3f6c3954d911da79ed...daa3695ac8e43176b596c3a022b7c69fce2e707d"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1888",
+      "title": "Libre 2 Gen 2 sensor support",
+      "changes": [
+        "Trio now supports FreeStyle Libre 2 Gen 2 sensors."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1888",
+        "commit:edd2e04b550a"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1888"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1888",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1888: Bump LibreTransmitter for Libre 2 Gen 2 support",
+          "url": "https://github.com/nightscout/Trio/pull/1888"
+        },
+        {
+          "id": "commit:edd2e04b550a",
+          "type": "commit",
+          "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+          "url": "https://github.com/gordolio/Trio/commit/edd2e04b550a3ad3a1e35f0fde4236d171867cee"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1849,
+      "title": "Start critical alert audio off the main thread",
+      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1849",
+      "mergedAt": "2026-12-16T12:17:41Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1849,
+      "title": "Start critical alert audio off the main thread",
+      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1849",
+      "mergedAt": "2026-12-16T12:17:41Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1883,
+      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
+      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1883",
+      "mergedAt": "2026-12-16T06:53:30Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1883,
+      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
+      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1883",
+      "mergedAt": "2026-12-16T06:53:30Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1887,
+      "title": "Update TandemKit to include alert title fix",
+      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1887",
+      "mergedAt": "2026-12-16T12:16:33Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1887,
+      "title": "Update TandemKit to include alert title fix",
+      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1887",
+      "mergedAt": "2026-12-16T12:16:33Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1888,
+      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1888",
+      "mergedAt": "2026-12-16T12:16:05Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1888,
+      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1888",
+      "mergedAt": "2026-12-16T12:16:05Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "dcfa35c03196a0d4d6881be377fe1ed8444d6f0f",
+      "subject": "Start critical alert audio off the main thread",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-05T22:38:56Z"
+    },
+    {
+      "sha": "c25c735cc99f0d7c9088c30f12318b5b55028a84",
+      "subject": "Handle the critical alert stop timer on main without a Task hop",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-08T01:57:19Z"
+    },
+    {
+      "sha": "90609e0453df5b01101014fd3582c9338092f95b",
+      "subject": "Trim the critical alert audio comments",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-10T14:48:46Z"
+    },
+    {
+      "sha": "fecd4be2dc691cba17f284f19f97fa19396a131f",
+      "subject": "Merge branch 'dev' into fix/critical-alert-main-thread-hang",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-11T07:41:13+01:00"
+    },
+    {
+      "sha": "dc10dc64c965e0053eb734da8a67dc2268c34332",
+      "subject": "chore(g6): bump G6SensorKit to 7b80754 (validate backfill window, reject non-glucose streams)",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T10:50:36+01:00"
+    },
+    {
+      "sha": "684545458f9b77a9669802f19ec9526a7d6db95d",
+      "subject": "fix(glucose): ignore future-dated glucose readings",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T10:39:41+01:00"
+    },
+    {
+      "sha": "45167c80a446665d5863a1c354882c53c14f75c2",
+      "subject": "refactor(glucose): drop future-dated readings in the storage layer",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T11:48:13+01:00"
+    },
+    {
+      "sha": "fd4c2a9512faeaa6f29be9a4c36e3f45cb6d6c1d",
+      "subject": "bump TandemKit",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-16T01:45:59-05:00"
+    },
+    {
+      "sha": "24bb59f4e809e77ab32d8124b6fdceea1b178d51",
+      "subject": "Merge pull request #1883 from ETolboom/fix/future-glucose-guard",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-16T07:53:29+01:00"
+    },
+    {
+      "sha": "6c61fd24ea4c54d1dba121342182383b93b1f158",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.137 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-16T06:53:40Z"
+    },
+    {
+      "sha": "edd2e04b550a3ad3a1e35f0fde4236d171867cee",
+      "subject": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "author": "t1dude",
+      "authoredAt": "2026-12-16T08:02:16+01:00"
+    },
+    {
+      "sha": "73cf1b2f2969cbf9f3a75b7a2e168382e4a74546",
+      "subject": "Merge pull request #1888 from nightscout/chore/libretransmitter-libre2-gen2",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:16:04+01:00"
+    },
+    {
+      "sha": "cb7d017286619f9785df036e1e140ec0b268fb92",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.138 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-16T12:16:17Z"
+    },
+    {
+      "sha": "daa3695ac8e43176b596c3a022b7c69fce2e707d",
+      "subject": "Merge pull request #1887 from jwoglom/bump-tandemkit-20261216",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:16:32+01:00"
+    },
+    {
+      "sha": "43626798916b13b18f580e85e98c39217b5d9831",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.139 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-16T12:16:44Z"
+    },
+    {
+      "sha": "a0eb4073ec0f647a7642f61e110e41fd29faabb9",
+      "subject": "Merge pull request #1849 from nightscout/fix/critical-alert-main-thread-hang",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:17:40+01:00"
+    },
+    {
+      "sha": "3dd16bd457afe7f4177858078cb95c4157078434",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.140 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-16T12:17:51Z"
+    },
+    {
+      "sha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-16T12:04:07-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "G6SensorKit"
+    },
+    {
+      "status": "M",
+      "path": "LibreTransmitter"
+    },
+    {
+      "status": "M",
+      "path": "Model/Helper/NSPredicates.swift"
+    },
+    {
+      "status": "M",
+      "path": "TandemKit"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Storage/GlucoseStorage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/CriticalAlertAudioPlayer.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/GlucoseStorageTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "TrioTests/CriticalAlertAudioPlayerTests.swift"
+    }
+  ]
+}

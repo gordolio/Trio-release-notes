@@ -1,0 +1,21 @@
+{
+  "inputHash": "f9516330cb35181ebbb511c53343948d3aecac4e3fd0a806439013e54d36f7e9",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1888",
+    "title": "Libre 2 Gen 2 sensor support",
+    "changes": [
+      "Trio now supports FreeStyle Libre 2 Gen 2 sensors."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1888",
+      "commit:edd2e04b550a"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

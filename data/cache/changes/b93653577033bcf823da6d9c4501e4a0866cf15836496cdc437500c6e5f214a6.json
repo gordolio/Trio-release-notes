@@ -1,0 +1,22 @@
+{
+  "inputHash": "59e44c1813000a83ae89d7d32fa76133124c5c5b80535e240dfc09b5dfc2782a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1883",
+    "title": "Ignore future-dated glucose readings",
+    "changes": [
+      "Trio now ignores glucose readings timestamped more than a few minutes in the future.",
+      "If a future-dated reading had stopped your loop, updating should let it resume without deleting data."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:nightscout/Trio#1883",
+      "commit:684545458f9b"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

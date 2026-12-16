@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build 5ca0937</title>
+  <title>Trio Build bbaa1f7</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,15 +16,15 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build 5ca0937</h1>
-    <p>Built 2026-12-15T06:04:43.000Z from <code>8d22e8c..5ca0937</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Show reason when a run produces no forecast</h3><ul><li>Logs now include the reason when a determination produces no forecast.</li><li>Runs that include a forecast are logged the same as before.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1851" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Use the actual primary app icon</h3><ul><li>The app now correctly detects and uses the primary app icon chosen at build time.</li><li>The icon picker shows the correct selected icon and tapping icons now works as expected.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1877" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Translation updates for Polish and French</h3><ul><li>Updated Polish and French translations and removed stale strings.</li><li>Polish and French users will see updated text in the app.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1878" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Separate fork translations from upstream</h3><ul><li>App screens and labels remain unchanged and translations are preserved.</li></ul><p class="sources"><a href="https://github.com/gordolio/Trio/pull/33" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build bbaa1f7</h1>
+    <p>Built 2026-12-16T19:03:15.000Z from <code>5ca0937..bbaa1f7</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Prevent app freeze when critical alert plays</h3><ul><li>Critical alert sounds no longer freeze the app&#39;s interface when the audio is slow.</li><li>Vibration still starts immediately and alerts can be acknowledged or stopped as before.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1849" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Ignore future-dated glucose readings</h3><ul><li>Trio now ignores glucose readings timestamped more than a few minutes in the future.</li><li>If a future-dated reading had stopped your loop, updating should let it resume without deleting data.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1883" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Alert title fix</h3><ul><li>Alert messages now display the corrected titles.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1887" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Libre 2 Gen 2 sensor support</h3><ul><li>Trio now supports FreeStyle Libre 2 Gen 2 sensors.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1888" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/49472271680">Source workflow 49472271680</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/49867067466">Source workflow 49867067466</a></p>
   </footer>
 </body>
 </html>

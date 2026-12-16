@@ -1,151 +1,150 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 49472271680,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/49472271680",
+    "sourceWorkflowRunId": 49867067466,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/49867067466",
     "sourceBranch": "dev",
-    "previousBuiltSha": "8d22e8c482b23f66534357e3851bad00d89500e2",
-    "currentBuiltSha": "5ca09375aacba913201fee9cd60be6b66a661865",
-    "shortSha": "5ca0937",
-    "buildDate": "2026-12-15T06:04:43.000Z",
-    "generationDate": "2026-12-15T06:17:44.088Z",
+    "previousBuiltSha": "5ca09375aacba913201fee9cd60be6b66a661865",
+    "currentBuiltSha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+    "shortSha": "bbaa1f7",
+    "buildDate": "2026-12-16T19:03:15.000Z",
+    "generationDate": "2026-12-16T19:26:37.785Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1851",
-      "title": "Show reason when a run produces no forecast",
+      "changeId": "pr:nightscout/Trio#1849",
+      "title": "Prevent app freeze when critical alert plays",
       "changes": [
-        "Logs now include the reason when a determination produces no forecast.",
-        "Runs that include a forecast are logged the same as before."
+        "Critical alert sounds no longer freeze the app's interface when the audio is slow.",
+        "Vibration still starts immediately and alerts can be acknowledged or stopped as before."
       ],
-      "category": "interface-improvements",
+      "category": "alerting-and-safety",
       "sourceIds": [
-        "pr:nightscout/Trio#1851",
-        "commit:dcb472f41b4e"
+        "pr:nightscout/Trio#1849",
+        "commit:dcfa35c03196"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1851"
+        "pr:nightscout/Trio#1849"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1851",
+          "id": "pr:nightscout/Trio#1849",
           "type": "pull-request",
-          "title": "nightscout/Trio#1851: Log why a determination carries no forecast",
-          "url": "https://github.com/nightscout/Trio/pull/1851"
+          "title": "nightscout/Trio#1849: Start critical alert audio off the main thread",
+          "url": "https://github.com/nightscout/Trio/pull/1849"
         },
         {
-          "id": "commit:dcb472f41b4e",
+          "id": "commit:dcfa35c03196",
           "type": "commit",
-          "title": "Log why a determination carries no forecast",
-          "url": "https://github.com/gordolio/Trio/commit/dcb472f41b4e07083792a7210ac5d713d8305b4e"
+          "title": "Start critical alert audio off the main thread",
+          "url": "https://github.com/gordolio/Trio/commit/dcfa35c03196a0d4d6881be377fe1ed8444d6f0f"
         }
       ]
     },
     {
-      "changeId": "pr:nightscout/Trio#1877",
-      "title": "Use the actual primary app icon",
+      "changeId": "pr:nightscout/Trio#1883",
+      "title": "Ignore future-dated glucose readings",
       "changes": [
-        "The app now correctly detects and uses the primary app icon chosen at build time.",
-        "The icon picker shows the correct selected icon and tapping icons now works as expected."
+        "Trio now ignores glucose readings timestamped more than a few minutes in the future.",
+        "If a future-dated reading had stopped your loop, updating should let it resume without deleting data."
       ],
-      "category": "interface-improvements",
+      "category": "fixes",
       "sourceIds": [
-        "pr:nightscout/Trio#1877",
-        "commit:f3bbdbb906d6"
+        "pr:nightscout/Trio#1883",
+        "commit:684545458f9b"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1877"
+        "pr:nightscout/Trio#1883"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1877",
+          "id": "pr:nightscout/Trio#1883",
           "type": "pull-request",
-          "title": "nightscout/Trio#1877: Icons: read the primary icon from the bundle instead of assuming",
-          "url": "https://github.com/nightscout/Trio/pull/1877"
+          "title": "nightscout/Trio#1883: Bump G6SensorKit and ignore future-dated glucose readings",
+          "url": "https://github.com/nightscout/Trio/pull/1883"
         },
         {
-          "id": "commit:f3bbdbb906d6",
+          "id": "commit:684545458f9b",
           "type": "commit",
-          "title": "Icons: read the primary icon from the bundle instead of assuming trioBlack",
-          "url": "https://github.com/gordolio/Trio/commit/f3bbdbb906d69900203ac35a6be60dee997773cb"
+          "title": "fix(glucose): ignore future-dated glucose readings",
+          "url": "https://github.com/gordolio/Trio/commit/684545458f9b77a9669802f19ec9526a7d6db95d"
         }
       ]
     },
     {
-      "changeId": "pr:nightscout/Trio#1878",
-      "title": "Translation updates for Polish and French",
+      "changeId": "pr:nightscout/Trio#1887",
+      "title": "Alert title fix",
       "changes": [
-        "Updated Polish and French translations and removed stale strings.",
-        "Polish and French users will see updated text in the app."
+        "Alert messages now display the corrected titles."
       ],
-      "category": "interface-improvements",
+      "category": "alerting-and-safety",
       "sourceIds": [
-        "pr:nightscout/Trio#1878",
-        "diff:16e2d50337a4"
+        "pr:nightscout/Trio#1887",
+        "diff:8fb9ff5f9b81"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1878"
+        "pr:nightscout/Trio#1887"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1878",
+          "id": "pr:nightscout/Trio#1887",
           "type": "pull-request",
-          "title": "nightscout/Trio#1878: Crowdin translation updates 2026-12-13",
-          "url": "https://github.com/nightscout/Trio/pull/1878"
+          "title": "nightscout/Trio#1887: Update TandemKit to include alert title fix",
+          "url": "https://github.com/nightscout/Trio/pull/1887"
         },
         {
-          "id": "diff:16e2d50337a4",
+          "id": "diff:8fb9ff5f9b81",
           "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1878",
-          "url": "https://github.com/gordolio/Trio/compare/10c36fc0cba0f9baf441c7ab5dcafecdd1befce9...a77a9f51d665633a1e4c1d2237797ea3ff67e4c8"
+          "title": "Diff for pr:nightscout/Trio#1887",
+          "url": "https://github.com/gordolio/Trio/compare/8d04b334114488268293df3f6c3954d911da79ed...daa3695ac8e43176b596c3a022b7c69fce2e707d"
         }
       ]
     },
     {
-      "changeId": "pr:gordolio/Trio#33",
-      "title": "Separate fork translations from upstream",
+      "changeId": "pr:nightscout/Trio#1888",
+      "title": "Libre 2 Gen 2 sensor support",
       "changes": [
-        "App screens and labels remain unchanged and translations are preserved."
+        "Trio now supports FreeStyle Libre 2 Gen 2 sensors."
       ],
-      "category": "interface-improvements",
+      "category": "pump-and-cgm",
       "sourceIds": [
-        "pr:gordolio/Trio#33",
-        "commit:5e75832e3693"
+        "pr:nightscout/Trio#1888",
+        "commit:edd2e04b550a"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:gordolio/Trio#33"
+        "pr:nightscout/Trio#1888"
       ],
       "highlight": true,
-      "provenance": "mixed",
+      "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:gordolio/Trio#33",
+          "id": "pr:nightscout/Trio#1888",
           "type": "pull-request",
-          "title": "gordolio/Trio#33: chore(strings): Move fork strings to a Fork string table",
-          "url": "https://github.com/gordolio/Trio/pull/33"
+          "title": "nightscout/Trio#1888: Bump LibreTransmitter for Libre 2 Gen 2 support",
+          "url": "https://github.com/nightscout/Trio/pull/1888"
         },
         {
-          "id": "commit:5e75832e3693",
+          "id": "commit:edd2e04b550a",
           "type": "commit",
-          "title": "Move fork strings to a Fork string table",
-          "url": "https://github.com/gordolio/Trio/commit/5e75832e3693448e4d3fc21e0c3e54167f7ff020"
+          "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+          "url": "https://github.com/gordolio/Trio/commit/edd2e04b550a3ad3a1e35f0fde4236d171867cee"
         }
       ]
     }
@@ -197,176 +196,189 @@
       "items": []
     }
   ],
-  "maintenanceHotspots": [
-    "Trio/Sources/Localizations/Main/Localizable.xcstrings"
-  ],
+  "maintenanceHotspots": [],
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1851,
-      "title": "Log why a determination carries no forecast",
-      "body": "A determination with no forecast reaches the log as a rate and a duration of\nzero, and nothing else:\n\n```\nDetermination: eventual BG none, temp basal 0 U/h for 0 min, SMB 0 U\n```\n\nA reader takes that for a run that decided nothing. It is often the opposite.\nThe algorithm compares the temp basal the pump reports with the last one in pump\nhistory, and cancels the temp when the two disagree. The store holds the reason:\n\n```\nWarning: currenttemp rate 0 != lastTemp rate 2.4 from pumphistory; canceling temp\n```\n\nThat cancel is a decision, and the reason is the only thing that says so. It was\nin the store and never in the log.\n\nThe log now carries the reason when there is no forecast. A run with a forecast\nprints as before. Nothing reads this line, and a reason of this kind runs to\nabout 90 characters.\n",
+      "number": 1849,
+      "title": "Start critical alert audio off the main thread",
+      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1851",
-      "mergedAt": "2026-12-14T20:45:09Z"
+      "url": "https://github.com/nightscout/Trio/pull/1849",
+      "mergedAt": "2026-12-16T12:17:41Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1851,
-      "title": "Log why a determination carries no forecast",
-      "body": "A determination with no forecast reaches the log as a rate and a duration of\nzero, and nothing else:\n\n```\nDetermination: eventual BG none, temp basal 0 U/h for 0 min, SMB 0 U\n```\n\nA reader takes that for a run that decided nothing. It is often the opposite.\nThe algorithm compares the temp basal the pump reports with the last one in pump\nhistory, and cancels the temp when the two disagree. The store holds the reason:\n\n```\nWarning: currenttemp rate 0 != lastTemp rate 2.4 from pumphistory; canceling temp\n```\n\nThat cancel is a decision, and the reason is the only thing that says so. It was\nin the store and never in the log.\n\nThe log now carries the reason when there is no forecast. A run with a forecast\nprints as before. Nothing reads this line, and a reason of this kind runs to\nabout 90 characters.\n",
+      "number": 1849,
+      "title": "Start critical alert audio off the main thread",
+      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1851",
-      "mergedAt": "2026-12-14T20:45:09Z"
+      "url": "https://github.com/nightscout/Trio/pull/1849",
+      "mergedAt": "2026-12-16T12:17:41Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1877,
-      "title": "Icons: read the primary icon from the bundle instead of assuming",
-      "body": "this fixes [this comment](https://github.com/nightscout/Trio/pull/1811#issuecomment-7672484766)\n\nWith APP_ICON set to another icon (e.g. catWithPod in ConfigOverride.xcconfig) that icon is the primary one and trioBlack an alternate, so the picker showed the wrong icon as selected, tapping trioBlack did nothing and tapping the primary icon failed.",
+      "number": 1883,
+      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
+      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1877",
-      "mergedAt": "2026-12-14T20:46:50Z"
+      "url": "https://github.com/nightscout/Trio/pull/1883",
+      "mergedAt": "2026-12-16T06:53:30Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1877,
-      "title": "Icons: read the primary icon from the bundle instead of assuming",
-      "body": "this fixes [this comment](https://github.com/nightscout/Trio/pull/1811#issuecomment-7672484766)\n\nWith APP_ICON set to another icon (e.g. catWithPod in ConfigOverride.xcconfig) that icon is the primary one and trioBlack an alternate, so the picker showed the wrong icon as selected, tapping trioBlack did nothing and tapping the primary icon failed.",
+      "number": 1883,
+      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
+      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1877",
-      "mergedAt": "2026-12-14T20:46:50Z"
+      "url": "https://github.com/nightscout/Trio/pull/1883",
+      "mergedAt": "2026-12-16T06:53:30Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1878,
-      "title": "Crowdin translation updates 2026-12-13",
-      "body": "Polish and French translations updated. Cleaned up (removed) stale strings.",
+      "number": 1887,
+      "title": "Update TandemKit to include alert title fix",
+      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1878",
-      "mergedAt": "2026-12-14T20:43:50Z"
+      "url": "https://github.com/nightscout/Trio/pull/1887",
+      "mergedAt": "2026-12-16T12:16:33Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1878,
-      "title": "Crowdin translation updates 2026-12-13",
-      "body": "Polish and French translations updated. Cleaned up (removed) stale strings.",
+      "number": 1887,
+      "title": "Update TandemKit to include alert title fix",
+      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1878",
-      "mergedAt": "2026-12-14T20:43:50Z"
+      "url": "https://github.com/nightscout/Trio/pull/1887",
+      "mergedAt": "2026-12-16T12:16:33Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 33,
-      "title": "chore(strings): Move fork strings to a Fork string table",
-      "body": "Fork strings now go to a \"Fork\" table (`Fork.xcstrings` for the app and the watch) instead of upstream's `Localizable.xcstrings`, which goes back to upstream's exact copy. Syncs with nightscout/Trio no longer conflict on the string catalog, so dev can be synced from GitHub's Sync fork button. Strings upstream already has, like \"OK\" and \"Cancel\", stay in Localizable and keep upstream's translations. Screens look the same.\n\n`ForkStringTableTests` reads the build's string data and fails on any new string that goes to the Localizable table without `tableName: \"Fork\"`.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **New Features**\n  * Added a dedicated localization catalog for fork-specific text across AI assistants, food analysis, glucose and insulin workflows, settings tests, notifications, and shortcuts.\n  * Updated interface text, alerts, accessibility labels, and notifications to use the catalog, with translations available for selected text.\n* **Tests**\n  * Added a check to flag app strings that should use the fork-specific localization catalog.\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "number": 1888,
+      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
       "labels": [],
-      "url": "https://github.com/gordolio/Trio/pull/33",
-      "mergedAt": "2026-12-15T05:29:32Z"
+      "url": "https://github.com/nightscout/Trio/pull/1888",
+      "mergedAt": "2026-12-16T12:16:05Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1888,
+      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1888",
+      "mergedAt": "2026-12-16T12:16:05Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "dcb472f41b4e07083792a7210ac5d713d8305b4e",
-      "subject": "Log why a determination carries no forecast",
-      "author": "Uneo7",
-      "authoredAt": "2026-12-06T07:29:57+01:00"
+      "sha": "dcfa35c03196a0d4d6881be377fe1ed8444d6f0f",
+      "subject": "Start critical alert audio off the main thread",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-05T22:38:56Z"
     },
     {
-      "sha": "9adfadd8ce6834c2b059ab11e8afc728883aa192",
-      "subject": "Merge branch 'dev' into empty-cycles-basal-fallback",
-      "author": "Baptiste",
-      "authoredAt": "2026-12-11T01:39:43+01:00"
+      "sha": "c25c735cc99f0d7c9088c30f12318b5b55028a84",
+      "subject": "Handle the critical alert stop timer on main without a Task hop",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-08T01:57:19Z"
     },
     {
-      "sha": "f3bbdbb906d69900203ac35a6be60dee997773cb",
-      "subject": "Icons: read the primary icon from the bundle instead of assuming trioBlack",
-      "author": "ejm0",
-      "authoredAt": "2026-12-13T14:49:15+01:00"
+      "sha": "90609e0453df5b01101014fd3582c9338092f95b",
+      "subject": "Trim the critical alert audio comments",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-10T14:48:46Z"
     },
     {
-      "sha": "f304b2fa67f26683a8bbb5f02c2c43167bb10c1a",
-      "subject": "Crowdin translation updates 2026-12-13",
+      "sha": "fecd4be2dc691cba17f284f19f97fa19396a131f",
+      "subject": "Merge branch 'dev' into fix/critical-alert-main-thread-hang",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-11T07:41:13+01:00"
+    },
+    {
+      "sha": "dc10dc64c965e0053eb734da8a67dc2268c34332",
+      "subject": "chore(g6): bump G6SensorKit to 7b80754 (validate backfill window, reject non-glucose streams)",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T10:50:36+01:00"
+    },
+    {
+      "sha": "684545458f9b77a9669802f19ec9526a7d6db95d",
+      "subject": "fix(glucose): ignore future-dated glucose readings",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T10:39:41+01:00"
+    },
+    {
+      "sha": "45167c80a446665d5863a1c354882c53c14f75c2",
+      "subject": "refactor(glucose): drop future-dated readings in the storage layer",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-15T11:48:13+01:00"
+    },
+    {
+      "sha": "fd4c2a9512faeaa6f29be9a4c36e3f45cb6d6c1d",
+      "subject": "bump TandemKit",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-16T01:45:59-05:00"
+    },
+    {
+      "sha": "24bb59f4e809e77ab32d8124b6fdceea1b178d51",
+      "subject": "Merge pull request #1883 from ETolboom/fix/future-glucose-guard",
+      "author": "Magnus Reintz",
+      "authoredAt": "2026-12-16T07:53:29+01:00"
+    },
+    {
+      "sha": "6c61fd24ea4c54d1dba121342182383b93b1f158",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.137 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-16T06:53:40Z"
+    },
+    {
+      "sha": "edd2e04b550a3ad3a1e35f0fde4236d171867cee",
+      "subject": "Bump LibreTransmitter for Libre 2 Gen 2 support",
       "author": "t1dude",
-      "authoredAt": "2026-12-13T19:52:41+01:00"
+      "authoredAt": "2026-12-16T08:02:16+01:00"
     },
     {
-      "sha": "a77a9f51d665633a1e4c1d2237797ea3ff67e4c8",
-      "subject": "Merge pull request #1878 from t1dude/crowdin-2026-12-13",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-14T20:43:49Z"
+      "sha": "73cf1b2f2969cbf9f3a75b7a2e168382e4a74546",
+      "subject": "Merge pull request #1888 from nightscout/chore/libretransmitter-libre2-gen2",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:16:04+01:00"
     },
     {
-      "sha": "779f4e76a0a754e2b20b093bbe3d468c5bd27d17",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.134 [skip ci]",
+      "sha": "cb7d017286619f9785df036e1e140ec0b268fb92",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.138 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-14T20:44:05Z"
+      "authoredAt": "2026-12-16T12:16:17Z"
     },
     {
-      "sha": "b73eee4ec091008b0ddc742d67049a16ff5c31f9",
-      "subject": "Merge pull request #1851 from Uneo7/empty-cycles-basal-fallback",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-14T20:45:08Z"
+      "sha": "daa3695ac8e43176b596c3a022b7c69fce2e707d",
+      "subject": "Merge pull request #1887 from jwoglom/bump-tandemkit-20261216",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:16:32+01:00"
     },
     {
-      "sha": "b539b2e29d6522319d2a5f9f2921144fcadb72d3",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.135 [skip ci]",
+      "sha": "43626798916b13b18f580e85e98c39217b5d9831",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.139 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-14T20:45:20Z"
+      "authoredAt": "2026-12-16T12:16:44Z"
     },
     {
-      "sha": "d763d0410b01bc813007d61709593dff07029e1d",
-      "subject": "Merge pull request #1877 from EJM0/feat/liqglass-icon",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-14T20:46:49Z"
+      "sha": "a0eb4073ec0f647a7642f61e110e41fd29faabb9",
+      "subject": "Merge pull request #1849 from nightscout/fix/critical-alert-main-thread-hang",
+      "author": "trioneer-dev",
+      "authoredAt": "2026-12-16T13:17:40+01:00"
     },
     {
-      "sha": "8d04b334114488268293df3f6c3954d911da79ed",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.136 [skip ci]",
+      "sha": "3dd16bd457afe7f4177858078cb95c4157078434",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.140 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-14T20:47:00Z"
+      "authoredAt": "2026-12-16T12:17:51Z"
     },
     {
-      "sha": "cc9f219c0addfdc812b1df9f8ce23a3d18001370",
-      "subject": "Merge remote-tracking branch 'upstream/dev' into dev",
+      "sha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+      "subject": "Merge branch 'nightscout:dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-12-14T15:18:47-06:00"
-    },
-    {
-      "sha": "5e75832e3693448e4d3fc21e0c3e54167f7ff020",
-      "subject": "Move fork strings to a Fork string table",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T18:17:53-06:00"
-    },
-    {
-      "sha": "fccbaf7e44b27ab95c02236b2763d65fde663a6d",
-      "subject": "Fix fork strings CodeRabbit found on the Localizable table",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T21:30:38-06:00"
-    },
-    {
-      "sha": "308ee1a9557f7701ade2cb256e8f611565059d20",
-      "subject": "Require tableName: \"Fork\" in the NSLocalizedString check",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T22:39:41-06:00"
-    },
-    {
-      "sha": "2357554cd0134862a81bd088727c067f85fbcb08",
-      "subject": "Tighten ForkStringTableTests' exemptions and source scan",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T22:54:24-06:00"
-    },
-    {
-      "sha": "797a7f777544f1c469c8705e64d10688c6566428",
-      "subject": "Cover raw keys, parenthesized tables and stale build data in ForkStringTableTests",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T23:23:28-06:00"
-    },
-    {
-      "sha": "5ca09375aacba913201fee9cd60be6b66a661865",
-      "subject": "Merge pull request #33 from gordolio/feat/fork-string-table",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-14T23:29:32-06:00"
+      "authoredAt": "2026-12-16T12:04:07-06:00"
     }
   ],
   "includedFiles": [
@@ -375,388 +387,36 @@
       "path": "Config.xcconfig"
     },
     {
-      "status": "A",
-      "path": "Trio Watch App Extension/Fork.xcstrings"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Resources/InfoPlist.xcstrings"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/APS/APSManager.swift"
-    },
-    {
-      "status": "A",
-      "path": "Trio/Sources/Localizations/Fork/Fork.xcstrings"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Models/AIRequests/AIRequestIdentifiers.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Models/AIRequests/AIRequestWatchFlowController.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Models/CalibrationTestState.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Models/GlucoseTabletBrand.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Models/Icons.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/AIAssistantsConfigContent.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/AIAssistantsConfigStateModel+Display.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/AIAssistantsConfigStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantSetupView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsAccountSection.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsApprovalSection.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsConfigPreviews.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsConfigRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsConnectSection.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsHeaderView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIAssistantsConfig/View/AIAssistantsQuestionsSection.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIServiceSettings/AIServiceSettingsStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/AIServiceSettings/View/AIServiceSettingsRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/BasalTestDataFlow.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/BasalTestModels.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/BasalTestStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/View/BasalTestCheckView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/View/BasalTestFastView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/View/BasalTestResultView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/BasalTest/View/BasalTestRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CGMSettings/View/GlucoseTabletSimulationSection.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/CarbRatioCalibrationDataFlow.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/CarbRatioCalibrationStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/CarbRatioCalibrationRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/ObservationPhaseView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/PreflightCheckView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/PrepPhaseView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/ResultsView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/CarbRatioCalibration/View/TestPhaseView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/ISFTestDataFlow.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/ISFTestModels.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/ISFTestRunnerRules.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/ISFTestStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestCheckView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestDoseView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestRaiseView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestResultView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestSettleView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestWaitView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/ISFTest/View/ISFTestWaitingCards.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/NightscoutConfig/View/GlucoseBackfillViews.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Settings/View/Subviews/BuildReleaseNotesView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Settings/View/Subviews/ServicesView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Settings/View/Subviews/TherapySettingsView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/SettingsTestModels.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/SettingsTestSchedule.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/SettingsTestStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/View/SettingsTestComponents.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/View/SettingsTestFormula.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/SettingsTest/View/SettingsTestRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/AIChatView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/AIFoodAnalysisView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ChatCarbSummaryView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ChatMessageBubbles.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ChatMessageView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ChatPublishedNutritionView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/FoodDescriptionInputView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/FoodItemsSelectionView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/FoodScannerOverlayView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/PhotoPickerWrapper.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/PublishedBadge.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/PublishedSourceVerificationView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ServingPickerView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/AI/ShimmerModifier.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AI/AIFoodItem.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AI/AIProviderType.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AI/OpenRouterFrontierModels.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AI/OpenRouterService.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/AIAssistantsService.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/Requests/AIRequestDisplayText.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/Requests/AIRequestLeftText.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/Requests/AIRequestPhoneBackup.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/Requests/AIRequestPorts.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/AIAssistants/Requests/BaseAIRequestTreatments.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/CalibrationMode/CalibrationModeService.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/Network/Nightscout/NightscoutBackfill.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/SettingsTest/BasalTestRunner.swift"
-    },
-    {
       "status": "M",
-      "path": "Trio/Sources/Services/SettingsTest/ISFTestRunnerFinish.swift"
+      "path": "G6SensorKit"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Services/SettingsTest/SettingsTestNotices.swift"
+      "path": "LibreTransmitter"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Services/SettingsTest/SettingsTestRunner.swift"
+      "path": "Model/Helper/NSPredicates.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Services/SettingsTest/SettingsTestService.swift"
+      "path": "TandemKit"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Shortcuts/AppShortcuts.swift"
+      "path": "Trio/Sources/APS/Storage/GlucoseStorage.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Shortcuts/OpenTreatmentIntent.swift"
+      "path": "Trio/Sources/Services/Alerts/CriticalAlertAudioPlayer.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Shortcuts/ScanFoodIntent.swift"
+      "path": "TrioTests/CoreDataTests/GlucoseStorageTests.swift"
     },
     {
       "status": "A",
-      "path": "TrioTests/ForkStringTableTests.swift"
+      "path": "TrioTests/CriticalAlertAudioPlayerTests.swift"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "inputHash": "71fb3221d800d17ed5611f230a91467be9a71409da3cc1effee4f3a55664496b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1849",
+    "title": "Prevent app freeze when critical alert plays",
+    "changes": [
+      "Critical alert sounds no longer freeze the app's interface when the audio is slow.",
+      "Vibration still starts immediately and alerts can be acknowledged or stopped as before."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1849",
+      "commit:dcfa35c03196"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

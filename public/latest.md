@@ -1,29 +1,28 @@
-# Trio Build 5ca0937
+# Trio Build bbaa1f7
 
-Built 2026-12-15T06:04:43.000Z from `8d22e8c..5ca0937`.
+Built 2026-12-16T19:03:15.000Z from `5ca0937..bbaa1f7`.
 
 ## Highlights
 
-- **Show reason when a run produces no forecast**
-  - Logs now include the reason when a determination produces no forecast.
-  - Runs that include a forecast are logged the same as before.
-  - [View source](https://github.com/nightscout/Trio/pull/1851)
-- **Use the actual primary app icon**
-  - The app now correctly detects and uses the primary app icon chosen at build time.
-  - The icon picker shows the correct selected icon and tapping icons now works as expected.
-  - [View source](https://github.com/nightscout/Trio/pull/1877)
-- **Translation updates for Polish and French**
-  - Updated Polish and French translations and removed stale strings.
-  - Polish and French users will see updated text in the app.
-  - [View source](https://github.com/nightscout/Trio/pull/1878)
-- **Separate fork translations from upstream**
-  - App screens and labels remain unchanged and translations are preserved.
-  - [View source](https://github.com/gordolio/Trio/pull/33)
+- **Prevent app freeze when critical alert plays**
+  - Critical alert sounds no longer freeze the app's interface when the audio is slow.
+  - Vibration still starts immediately and alerts can be acknowledged or stopped as before.
+  - [View source](https://github.com/nightscout/Trio/pull/1849)
+- **Ignore future-dated glucose readings**
+  - Trio now ignores glucose readings timestamped more than a few minutes in the future.
+  - If a future-dated reading had stopped your loop, updating should let it resume without deleting data.
+  - [View source](https://github.com/nightscout/Trio/pull/1883)
+- **Alert title fix**
+  - Alert messages now display the corrected titles.
+  - [View source](https://github.com/nightscout/Trio/pull/1887)
+- **Libre 2 Gen 2 sensor support**
+  - Trio now supports FreeStyle Libre 2 Gen 2 sensors.
+  - [View source](https://github.com/nightscout/Trio/pull/1888)
 
 ## Build Metadata
 
-- Source workflow: [49472271680](https://github.com/gordolio/Trio/actions/runs/49472271680)
-- Previous built commit: [`8d22e8c482b23f66534357e3851bad00d89500e2`](https://github.com/gordolio/Trio/commit/8d22e8c482b23f66534357e3851bad00d89500e2)
-- Current built commit: [`5ca09375aacba913201fee9cd60be6b66a661865`](https://github.com/gordolio/Trio/commit/5ca09375aacba913201fee9cd60be6b66a661865)
+- Source workflow: [49867067466](https://github.com/gordolio/Trio/actions/runs/49867067466)
+- Previous built commit: [`5ca09375aacba913201fee9cd60be6b66a661865`](https://github.com/gordolio/Trio/commit/5ca09375aacba913201fee9cd60be6b66a661865)
+- Current built commit: [`bbaa1f75ae0c09f0697d467c07f3652815317c60`](https://github.com/gordolio/Trio/commit/bbaa1f75ae0c09f0697d467c07f3652815317c60)
 - Provenance model: `openai/gpt-5-mini`
 - Generator: `0.3.1`, prompt `7`
