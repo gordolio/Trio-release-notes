@@ -1,0 +1,22 @@
+{
+  "inputHash": "6b8452081d53f1ac7fc1179e765e87f0f0a15f2daddbb80009ed24969cc2a021",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1890",
+    "title": "Meal reminder cancel icon updated",
+    "changes": [
+      "Meal-time reminder banner uses the same ⊠ cancel icon and title size as other Home cancel buttons.",
+      "Tapping the icon still cancels the reminder as before."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1890",
+      "diff:a03c2b0bf190"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

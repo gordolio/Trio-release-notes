@@ -1,0 +1,22 @@
+{
+  "inputHash": "2f8d34af5236f62f8627303bf8dd81848c01c3bbc47390fc4b63f8331e4289a3",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1302",
+    "title": "Adaptive CGM smoothing replaces exponential smoother",
+    "changes": [
+      "CGM smoothing now uses Adaptive Smoothing when Smooth Glucose Value is on.",
+      "You may see a smoother CGM chart with fewer spikes and better trend responsiveness."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1302",
+      "commit:e72f846c1cd6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

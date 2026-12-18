@@ -1,0 +1,22 @@
+{
+  "inputHash": "406f4bcaaeeaf42f9ce31eee2b97becc97d424745c415808e372dd20ffabba81",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1889",
+    "title": "Czech translation updates",
+    "changes": [
+      "Updated Czech translations and other localized app text.",
+      "You may notice wording tweaks and some Czech unit labels changed from \"U\" to \"j\"."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1889",
+      "diff:21ca128dff94"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

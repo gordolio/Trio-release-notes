@@ -1,150 +1,118 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 49867067466,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/49867067466",
+    "sourceWorkflowRunId": 50192588028,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/50192588028",
     "sourceBranch": "dev",
-    "previousBuiltSha": "5ca09375aacba913201fee9cd60be6b66a661865",
-    "currentBuiltSha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
-    "shortSha": "bbaa1f7",
-    "buildDate": "2026-12-16T19:03:15.000Z",
-    "generationDate": "2026-12-16T19:26:37.785Z",
+    "previousBuiltSha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+    "currentBuiltSha": "71e835f68841d4e06843d61797976423475ad626",
+    "shortSha": "71e835f",
+    "buildDate": "2026-12-18T00:55:19.000Z",
+    "generationDate": "2026-12-18T01:06:10.641Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1849",
-      "title": "Prevent app freeze when critical alert plays",
+      "changeId": "pr:nightscout/Trio#1302",
+      "title": "Adaptive CGM smoothing replaces exponential smoother",
       "changes": [
-        "Critical alert sounds no longer freeze the app's interface when the audio is slow.",
-        "Vibration still starts immediately and alerts can be acknowledged or stopped as before."
-      ],
-      "category": "alerting-and-safety",
-      "sourceIds": [
-        "pr:nightscout/Trio#1849",
-        "commit:dcfa35c03196"
-      ],
-      "confidence": "high",
-      "humanReviewRequired": false,
-      "changeIds": [
-        "pr:nightscout/Trio#1849"
-      ],
-      "highlight": true,
-      "provenance": "upstream",
-      "sources": [
-        {
-          "id": "pr:nightscout/Trio#1849",
-          "type": "pull-request",
-          "title": "nightscout/Trio#1849: Start critical alert audio off the main thread",
-          "url": "https://github.com/nightscout/Trio/pull/1849"
-        },
-        {
-          "id": "commit:dcfa35c03196",
-          "type": "commit",
-          "title": "Start critical alert audio off the main thread",
-          "url": "https://github.com/gordolio/Trio/commit/dcfa35c03196a0d4d6881be377fe1ed8444d6f0f"
-        }
-      ]
-    },
-    {
-      "changeId": "pr:nightscout/Trio#1883",
-      "title": "Ignore future-dated glucose readings",
-      "changes": [
-        "Trio now ignores glucose readings timestamped more than a few minutes in the future.",
-        "If a future-dated reading had stopped your loop, updating should let it resume without deleting data."
-      ],
-      "category": "fixes",
-      "sourceIds": [
-        "pr:nightscout/Trio#1883",
-        "commit:684545458f9b"
-      ],
-      "confidence": "high",
-      "humanReviewRequired": false,
-      "changeIds": [
-        "pr:nightscout/Trio#1883"
-      ],
-      "highlight": true,
-      "provenance": "upstream",
-      "sources": [
-        {
-          "id": "pr:nightscout/Trio#1883",
-          "type": "pull-request",
-          "title": "nightscout/Trio#1883: Bump G6SensorKit and ignore future-dated glucose readings",
-          "url": "https://github.com/nightscout/Trio/pull/1883"
-        },
-        {
-          "id": "commit:684545458f9b",
-          "type": "commit",
-          "title": "fix(glucose): ignore future-dated glucose readings",
-          "url": "https://github.com/gordolio/Trio/commit/684545458f9b77a9669802f19ec9526a7d6db95d"
-        }
-      ]
-    },
-    {
-      "changeId": "pr:nightscout/Trio#1887",
-      "title": "Alert title fix",
-      "changes": [
-        "Alert messages now display the corrected titles."
-      ],
-      "category": "alerting-and-safety",
-      "sourceIds": [
-        "pr:nightscout/Trio#1887",
-        "diff:8fb9ff5f9b81"
-      ],
-      "confidence": "high",
-      "humanReviewRequired": false,
-      "changeIds": [
-        "pr:nightscout/Trio#1887"
-      ],
-      "highlight": true,
-      "provenance": "upstream",
-      "sources": [
-        {
-          "id": "pr:nightscout/Trio#1887",
-          "type": "pull-request",
-          "title": "nightscout/Trio#1887: Update TandemKit to include alert title fix",
-          "url": "https://github.com/nightscout/Trio/pull/1887"
-        },
-        {
-          "id": "diff:8fb9ff5f9b81",
-          "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1887",
-          "url": "https://github.com/gordolio/Trio/compare/8d04b334114488268293df3f6c3954d911da79ed...daa3695ac8e43176b596c3a022b7c69fce2e707d"
-        }
-      ]
-    },
-    {
-      "changeId": "pr:nightscout/Trio#1888",
-      "title": "Libre 2 Gen 2 sensor support",
-      "changes": [
-        "Trio now supports FreeStyle Libre 2 Gen 2 sensors."
+        "CGM smoothing now uses Adaptive Smoothing when Smooth Glucose Value is on.",
+        "You may see a smoother CGM chart with fewer spikes and better trend responsiveness."
       ],
       "category": "pump-and-cgm",
       "sourceIds": [
-        "pr:nightscout/Trio#1888",
-        "commit:edd2e04b550a"
+        "pr:nightscout/Trio#1302",
+        "commit:e72f846c1cd6"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1888"
+        "pr:nightscout/Trio#1302"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1888",
+          "id": "pr:nightscout/Trio#1302",
           "type": "pull-request",
-          "title": "nightscout/Trio#1888: Bump LibreTransmitter for Libre 2 Gen 2 support",
-          "url": "https://github.com/nightscout/Trio/pull/1888"
+          "title": "nightscout/Trio#1302: feat(smoothing): replace the exponential glucose smoother with Adaptive Smoothing",
+          "url": "https://github.com/nightscout/Trio/pull/1302"
         },
         {
-          "id": "commit:edd2e04b550a",
+          "id": "commit:e72f846c1cd6",
           "type": "commit",
-          "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
-          "url": "https://github.com/gordolio/Trio/commit/edd2e04b550a3ad3a1e35f0fde4236d171867cee"
+          "title": "Smooth glucose with the UKF when Smooth Glucose Value is on",
+          "url": "https://github.com/gordolio/Trio/commit/e72f846c1cd6cd61be37b85916fb216c9df56478"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1889",
+      "title": "Czech translation updates",
+      "changes": [
+        "Updated Czech translations and other localized app text.",
+        "You may notice wording tweaks and some Czech unit labels changed from \"U\" to \"j\"."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1889",
+        "diff:21ca128dff94"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1889"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1889",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1889: Crowdin updates 2026-12-16",
+          "url": "https://github.com/nightscout/Trio/pull/1889"
+        },
+        {
+          "id": "diff:21ca128dff94",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1889",
+          "url": "https://github.com/gordolio/Trio/compare/3dd16bd457afe7f4177858078cb95c4157078434...0692943f342d7236dbb4742ec49906aa263c3b70"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1890",
+      "title": "Meal reminder cancel icon updated",
+      "changes": [
+        "Meal-time reminder banner uses the same ⊠ cancel icon and title size as other Home cancel buttons.",
+        "Tapping the icon still cancels the reminder as before."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1890",
+        "diff:a03c2b0bf190"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1890"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1890",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1890: Fix meal-reminder cancel icon (#1858)",
+          "url": "https://github.com/nightscout/Trio/pull/1890"
+        },
+        {
+          "id": "diff:a03c2b0bf190",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1890",
+          "url": "https://github.com/gordolio/Trio/compare/440d82c27572063052f900b6ab1152eb02972b57...b97c56fa4778e178626ac5358e94dc76994fb50d"
         }
       ]
     }
@@ -188,7 +156,42 @@
     {
       "category": "internal-and-build-system",
       "title": "Internal and Build-System Changes",
-      "items": []
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1876",
+          "title": "Handle Trio App Group missing from Apple profiles",
+          "changes": [
+            "Build tools will recreate provisioning profiles that lack the Trio App Group.",
+            "Regular app users should see no difference."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1876",
+            "commit:7606200a1013"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1876"
+          ],
+          "highlight": false,
+          "provenance": "internal",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1876",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1876: Regenerate match profiles that lack the Trio App Group",
+              "url": "https://github.com/nightscout/Trio/pull/1876"
+            },
+            {
+              "id": "commit:7606200a1013",
+              "type": "commit",
+              "title": "Regenerate match profiles that lack the Trio App Group",
+              "url": "https://github.com/gordolio/Trio/commit/7606200a101328cbcb8d2cf8d458561ba38550f6"
+            }
+          ]
+        }
+      ]
     },
     {
       "category": "known-concerns",
@@ -200,199 +203,241 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1849,
-      "title": "Start critical alert audio off the main thread",
-      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "number": 1302,
+      "title": "feat(smoothing): replace the exponential glucose smoother with Adaptive Smoothing",
+      "body": "Replaces Trio's double-exponential CGM glucose smoother with **Adaptive Smoothing**. The existing *Settings → CGM → Smooth Glucose Value* toggle now drives Adaptive Smoothing directly; the exponential algorithm and its settings are removed. **Off by default** — with the toggle off, nothing here runs and behaviour is byte-identical to today.\n\n## Why replace exponential\nThe double-exponential smoother trades lag for smoothness with fixed coefficients: it lags fast moves and can overshoot sustained ones (on real data it dips *below* a held low while masking its onset). Adaptive Smoothing estimates both the glucose **level and its rate**, learns each sensor's noise online, and reacts to genuine trends while rejecting one-off spikes — less lag *and* less jitter, with no per-user tuning.\n\n## What it actually does\nDespite the core class name, this is **much more than a Kalman filter**. It estimates `x = [G, Ġ]` (level mg/dL and rate mg/dL·min⁻¹); the useful behaviour comes from the layers around a UKF core:\n\n1. **Unscented state estimation** — constant-velocity + rate-decay model propagated through Van der Merwe sigma points; analytical 2×2 Cholesky, **no linear-algebra dependency**.\n2. **Online-learned measurement noise** (the \"adaptive\" part) — estimates *this* sensor's noise from its own innovations (trimmed-mean) and eases toward it; a quiet sensor is trusted more, a noisy one smoothed harder, automatically.\n3. **Huber-style outlier rejection** — a reading far outside the filter's own predicted uncertainty barely moves the estimate (an isolated 300 among 100s is pulled well below 200).\n4. **Real-trend detection** — a 2-of-3 same-sign >2σ gate inflates process noise so the filter accelerates onto a genuine fast move instead of lagging.\n5. **IOB-gated compression-low guard** — a steep low with little insulin on board is treated as probable sensor compression and down-weighted, capped so a real low isn't masked for long. Requires an IOB provider; **off by default** (fail-safe, matching the production default).\n6. **Gap-aware segmentation** — splits at >60-min gaps / invalid spacing / error-code readings; bridges minor gaps by decaying the rate.\n7. **Rauch–Tung–Striebel backward pass** — the forward filter serves the live/dosing point; the RTS pass refines past points for the chart.\n8. **Fail-safe throughout** — every returned point is ≥39 and non-nil; a point it can't model is filled with the raw value, so removing the exponential fallback loses nothing (an unset point falls back to `glucose` in oref, as before).\n\nThe core (`GlucoseSmoothingCore`, a dependency-free Swift package) is a 1:1 port of AndroidAPS `UnscentedKalmanFilterPlugin.kt`, validated **bit-exact** against a reference Python implementation and 9 golden vectors. Full detail: `GlucoseSmoothing/README.md`.\n\n## Integration\n`FetchGlucoseManager.applyAdaptiveSmoothingAndStore` runs the engine and writes `smoothedGlucose` (which feeds oref when smoothing is on, and the chart's smoothed line). The primary glucose number and dots always remain the **raw** reading.\n\n## Production faithfulness — matches the real AndroidAPS *pipeline*, not just per-call\nAAPS's smoother is a **persistent singleton fed 5-min-bucketed data over a 34 h window**. Per-call bit-exactness isn't enough — the branch reproduces the whole production pipeline, because each layer was found to matter on real data:\n\n- **Persistent instance** — one reused smoother, so learned state (`learnedR`, innovation windows, session counters) carries **across cycles** and **across app restarts** (persisted to `UserDefaults`; reset on sensor change). Rebuilding the filter each cycle diverged from AAPS by up to **~15 mg/dL** on real data.\n- **34 h input window** — matches AAPS `LoadBgDataWorker` (24 h + 10 h max DIA). This fetch is **private to smoothing**, so display / dosing / watch fetches are untouched.\n- **5-min bucketing** — the window is bucketed onto a 5-min grid before smoothing (a faithful port of AAPS `AutosensDataStoreObject.createBucketedData`), then the smoothed grid is projected back onto each stored reading by linear interpolation. Without it, densely/irregularly-spaced CGM data broke segmentation and spiked the line (see below). Bucketing is pure preprocessing — the UKF core is unchanged, so its per-call parity still holds.\n\n## Bugs this surfaced (fixed here)\n- **Ordering** — `fetchGlucose` returns readings oldest-first but the filter requires newest-first; fed backwards it copied raw and went inert. Reversed, guarded by a regression test.\n- **No cross-cycle persistence** — the engine was rebuilt every fetch, so learned state never carried while AAPS persists it (~15 mg/dL divergence on real data; invisible to per-call tests). Fixed by reusing one persistent, restart-surviving instance.\n- **Sub-2-minute \"V-spike\"** — a CGM backfill/catch-up landing <2 min after the previous reading tripped a segment break, re-initialising the filter from that raw value → a sharp downward spike below the trace, then a near-vertical recovery. Root-caused by exact replay of a reporting user's trace; fixed by the AAPS-faithful 5-min bucketing above (which regularises the spacing). Regression-tested in `GlucoseBucketingTests`.\n- **Live display refresh** — the view context served cached objects, so smoothed values written in another context only surfaced after a relaunch. This is now handled by `dev`'s `NSFetchedResultsController` + persistent-history merge (the earlier manual refresh was superseded when this branch merged `dev`).\n\n## Testing — three-way equivalence to the real AAPS pipeline\nValidated that Trio's Swift engine reproduces the **actual shipped AndroidAPS code** and the Python reference, over real + synthetic data:\n\n- **Per-call algorithm** — Trio Swift ≡ real AAPS Kotlin `UnscentedKalmanFilterPlugin` ≡ Python `V4UKF`, **bit-exact across ~665k points** (33 months of real Dexcom data + a synthetic edge-case suite).\n- **5-min bucketing** — Swift `GlucoseBucketing` ≡ real AAPS `AutosensDataStoreObject.createBucketedData`, **bit-exact on values *and* timestamps** over the full **333,601-reading, 33-month** real history tiled into production-sized 34 h windows (698 traces / 292,771 bucket points, 0 mismatches).\n- **`bucket → smooth` pipeline** — Swift ≡ Python `V4UKF` over the same corpus, worst |Δ| ≈ 1×10⁻¹¹.\n- Unit / integration — `GlucoseSmoothingCore` golden vectors + Python parity + `GlucoseBucketingTests`; `GlucoseSmoothingTests` + `UkfOrderingRegressionTest` (TrioTests).\n- End-to-end — full iOS-Simulator soak on live Nightscout: smooths live, driven by the toggle, learned state persists across a terminate/relaunch, and the smoothed line refreshes live on new readings.\n\nHarnesses + method live in a separate back-test repo; the bucketing / pipeline parity there uses the real shipped AAPS `createBucketedData` and `smooth()`.\n\n## Scope / safety\nA **sensing** change only — no dosing, time-in-range, or glycaemic-outcome claim. Gated behind a default-off toggle; with smoothing off, none of this runs. Fail-safe by construction (any degenerate input copies the raw value, floored at 39 mg/dL).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1849",
-      "mergedAt": "2026-12-16T12:17:41Z"
+      "url": "https://github.com/nightscout/Trio/pull/1302",
+      "mergedAt": "2026-12-17T08:50:49Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1849,
-      "title": "Start critical alert audio off the main thread",
-      "body": "Before: when a critical alert fell back to in-process audio (no Critical Alerts entitlement, AlarmKit not available), `CriticalAlertAudioPlayer.play()` activated the `AVAudioSession` and called `AVAudioPlayer.play()` synchronously on the main actor. Both can block while the audio server starts output. The TandemKit stress harness caught Trio's main thread stuck for 90 s inside `AVAudioPlayer.play()` (`AudioQueueStart` waiting on a CoreAudio HAL mach message) on the iOS simulator, called from `BaseTrioAlertManager.playCriticalAudioFallbackIfNeeded` -> `playAudioFallback` -> `CriticalAlertAudioPlayer.play`. The UI was frozen for the whole time.\n\nAfter: session activation, playback start/stop and session deactivation run on a dedicated serial queue. `play()` and `stop()` return at once, and the main thread stays responsive even if the audio server is slow. The alarm itself behaves the same: vibration starts immediately, the sound loops for the same burst length, the volume floor is applied once the session is active, and acknowledging or retracting still stops it.\n\nHow: the blocking calls move into a small `CriticalAlertAudioEngine` protocol (`SystemCriticalAlertAudioEngine` is the AVFoundation implementation, with unchanged session category/options and player settings). `CriticalAlertAudioPlayer` calls it only on its serial audio queue, so a `stop()` is always ordered behind the start before it and a stopped alarm can't be left sounding. Results come back to the main actor tagged with a generation, and stale ones are dropped. One safety detail: the 6 s fallback timer used to bound vibration only if audio setup failed. Since setup is now asynchronous, if the timer fires while audio is still starting it ends the vibration but leaves the audio pending, and the full burst is armed when the sound starts, so a slow start doesn't cut the alarm short. The stop timer's fire is handled synchronously on the main run loop and ignored unless it is still the current timer, so a fire that was already due can't stop a burst that has just been armed.\n\nTests: `TrioTests/CriticalAlertAudioPlayerTests.swift` injects a recording engine and checks that every engine call runs off the main thread, that `play()` returns in under 1 s while session activation is blocked, and that `stop()` right after `play()` stops the audio after it starts and doesn't leave the player marked as playing. Two more cover a slow audio start that outlasts the fallback timer (the alarm still plays a full burst) and a session activation that throws (no playback, and the alarm ends on the fallback timer).\n\nFound by the TandemKit stress harness: https://github.com/jwoglom/tandemkit-stress/issues/21\n\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+      "number": 1302,
+      "title": "feat(smoothing): replace the exponential glucose smoother with Adaptive Smoothing",
+      "body": "Replaces Trio's double-exponential CGM glucose smoother with **Adaptive Smoothing**. The existing *Settings → CGM → Smooth Glucose Value* toggle now drives Adaptive Smoothing directly; the exponential algorithm and its settings are removed. **Off by default** — with the toggle off, nothing here runs and behaviour is byte-identical to today.\n\n## Why replace exponential\nThe double-exponential smoother trades lag for smoothness with fixed coefficients: it lags fast moves and can overshoot sustained ones (on real data it dips *below* a held low while masking its onset). Adaptive Smoothing estimates both the glucose **level and its rate**, learns each sensor's noise online, and reacts to genuine trends while rejecting one-off spikes — less lag *and* less jitter, with no per-user tuning.\n\n## What it actually does\nDespite the core class name, this is **much more than a Kalman filter**. It estimates `x = [G, Ġ]` (level mg/dL and rate mg/dL·min⁻¹); the useful behaviour comes from the layers around a UKF core:\n\n1. **Unscented state estimation** — constant-velocity + rate-decay model propagated through Van der Merwe sigma points; analytical 2×2 Cholesky, **no linear-algebra dependency**.\n2. **Online-learned measurement noise** (the \"adaptive\" part) — estimates *this* sensor's noise from its own innovations (trimmed-mean) and eases toward it; a quiet sensor is trusted more, a noisy one smoothed harder, automatically.\n3. **Huber-style outlier rejection** — a reading far outside the filter's own predicted uncertainty barely moves the estimate (an isolated 300 among 100s is pulled well below 200).\n4. **Real-trend detection** — a 2-of-3 same-sign >2σ gate inflates process noise so the filter accelerates onto a genuine fast move instead of lagging.\n5. **IOB-gated compression-low guard** — a steep low with little insulin on board is treated as probable sensor compression and down-weighted, capped so a real low isn't masked for long. Requires an IOB provider; **off by default** (fail-safe, matching the production default).\n6. **Gap-aware segmentation** — splits at >60-min gaps / invalid spacing / error-code readings; bridges minor gaps by decaying the rate.\n7. **Rauch–Tung–Striebel backward pass** — the forward filter serves the live/dosing point; the RTS pass refines past points for the chart.\n8. **Fail-safe throughout** — every returned point is ≥39 and non-nil; a point it can't model is filled with the raw value, so removing the exponential fallback loses nothing (an unset point falls back to `glucose` in oref, as before).\n\nThe core (`GlucoseSmoothingCore`, a dependency-free Swift package) is a 1:1 port of AndroidAPS `UnscentedKalmanFilterPlugin.kt`, validated **bit-exact** against a reference Python implementation and 9 golden vectors. Full detail: `GlucoseSmoothing/README.md`.\n\n## Integration\n`FetchGlucoseManager.applyAdaptiveSmoothingAndStore` runs the engine and writes `smoothedGlucose` (which feeds oref when smoothing is on, and the chart's smoothed line). The primary glucose number and dots always remain the **raw** reading.\n\n## Production faithfulness — matches the real AndroidAPS *pipeline*, not just per-call\nAAPS's smoother is a **persistent singleton fed 5-min-bucketed data over a 34 h window**. Per-call bit-exactness isn't enough — the branch reproduces the whole production pipeline, because each layer was found to matter on real data:\n\n- **Persistent instance** — one reused smoother, so learned state (`learnedR`, innovation windows, session counters) carries **across cycles** and **across app restarts** (persisted to `UserDefaults`; reset on sensor change). Rebuilding the filter each cycle diverged from AAPS by up to **~15 mg/dL** on real data.\n- **34 h input window** — matches AAPS `LoadBgDataWorker` (24 h + 10 h max DIA). This fetch is **private to smoothing**, so display / dosing / watch fetches are untouched.\n- **5-min bucketing** — the window is bucketed onto a 5-min grid before smoothing (a faithful port of AAPS `AutosensDataStoreObject.createBucketedData`), then the smoothed grid is projected back onto each stored reading by linear interpolation. Without it, densely/irregularly-spaced CGM data broke segmentation and spiked the line (see below). Bucketing is pure preprocessing — the UKF core is unchanged, so its per-call parity still holds.\n\n## Bugs this surfaced (fixed here)\n- **Ordering** — `fetchGlucose` returns readings oldest-first but the filter requires newest-first; fed backwards it copied raw and went inert. Reversed, guarded by a regression test.\n- **No cross-cycle persistence** — the engine was rebuilt every fetch, so learned state never carried while AAPS persists it (~15 mg/dL divergence on real data; invisible to per-call tests). Fixed by reusing one persistent, restart-surviving instance.\n- **Sub-2-minute \"V-spike\"** — a CGM backfill/catch-up landing <2 min after the previous reading tripped a segment break, re-initialising the filter from that raw value → a sharp downward spike below the trace, then a near-vertical recovery. Root-caused by exact replay of a reporting user's trace; fixed by the AAPS-faithful 5-min bucketing above (which regularises the spacing). Regression-tested in `GlucoseBucketingTests`.\n- **Live display refresh** — the view context served cached objects, so smoothed values written in another context only surfaced after a relaunch. This is now handled by `dev`'s `NSFetchedResultsController` + persistent-history merge (the earlier manual refresh was superseded when this branch merged `dev`).\n\n## Testing — three-way equivalence to the real AAPS pipeline\nValidated that Trio's Swift engine reproduces the **actual shipped AndroidAPS code** and the Python reference, over real + synthetic data:\n\n- **Per-call algorithm** — Trio Swift ≡ real AAPS Kotlin `UnscentedKalmanFilterPlugin` ≡ Python `V4UKF`, **bit-exact across ~665k points** (33 months of real Dexcom data + a synthetic edge-case suite).\n- **5-min bucketing** — Swift `GlucoseBucketing` ≡ real AAPS `AutosensDataStoreObject.createBucketedData`, **bit-exact on values *and* timestamps** over the full **333,601-reading, 33-month** real history tiled into production-sized 34 h windows (698 traces / 292,771 bucket points, 0 mismatches).\n- **`bucket → smooth` pipeline** — Swift ≡ Python `V4UKF` over the same corpus, worst |Δ| ≈ 1×10⁻¹¹.\n- Unit / integration — `GlucoseSmoothingCore` golden vectors + Python parity + `GlucoseBucketingTests`; `GlucoseSmoothingTests` + `UkfOrderingRegressionTest` (TrioTests).\n- End-to-end — full iOS-Simulator soak on live Nightscout: smooths live, driven by the toggle, learned state persists across a terminate/relaunch, and the smoothed line refreshes live on new readings.\n\nHarnesses + method live in a separate back-test repo; the bucketing / pipeline parity there uses the real shipped AAPS `createBucketedData` and `smooth()`.\n\n## Scope / safety\nA **sensing** change only — no dosing, time-in-range, or glycaemic-outcome claim. Gated behind a default-off toggle; with smoothing off, none of this runs. Fail-safe by construction (any degenerate input copies the raw value, floored at 39 mg/dL).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1849",
-      "mergedAt": "2026-12-16T12:17:41Z"
+      "url": "https://github.com/nightscout/Trio/pull/1302",
+      "mergedAt": "2026-12-17T08:50:49Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1883,
-      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
-      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
+      "number": 1876,
+      "title": "Regenerate match profiles that lack the Trio App Group",
+      "body": "When Browser Builders build 1.0.2.91 or later for the first time, they have to re-add their Trio App Group to the TrioWatchComplication in Apple Developer. This PR is aimed at preventing that from being required.\n\nA profile made before the App Group was assigned to its identifier stays valid on the portal without the group, so match keeps reusing it.\n\nbuild_trio now checks the Trio, watch app and complication profiles and regenerates any that lack the group. If a new profile still lacks it, the identifier itself is missing the group and the build stops with a clear message naming it.\n\nAs I’ve already built later than 1.0.2.91, I can’t personally test if this solves the issue, but I did successfully build it with browser build.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1883",
-      "mergedAt": "2026-12-16T06:53:30Z"
+      "url": "https://github.com/nightscout/Trio/pull/1876",
+      "mergedAt": "2026-12-17T11:44:54Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1883,
-      "title": "Bump G6SensorKit and ignore future-dated glucose readings",
-      "body": "Bumps G6SensorKit from `8417e62` to `7b80754` (trioneer-dev/G6SensorKit#16) and stops Trio from storing or acting on glucose readings dated in the future.\n\n## The bug\nIn passive mode, the Dexcom G6 app also requests non-glucose streams over the backfill opcode. G6SensorKit accepted about half of them as glucose backfill. Their payload bytes became random timestamps, often years ahead, with clamped `400` mg/dL values.\n\nA single such reading stops the loop indefinitely:\n- `syncDate()` and `lastGlucoseDate()` have no upper date bound, so the future reading becomes the latest reading.\n- `PluginSource.startDateToFilterNewData` passes that date to the CGM manager, which then discards every real reading as older than the last one.\n- determineBasal refuses to dose (`minAgo < -5`, \"BG data is too old\"). That check stops wrong doses, but it never clears, because the bad row stays the newest one.\n\n## The fix\n**G6SensorKit (#16):** passive backfill must match the acknowledged window exactly, as in CGMBLEKit, with a valid CRC. Active backfill drops readings from before the session start or more than 60 s ahead. Details are in the G6SensorKit PR.\n\n**Trio**, all in `GlucoseStorage`, so that no glucose source can cause this again:\n- **Write:** `storeGlucose` and `backfillGlucose` drop readings dated more than 5 minutes ahead and log them. Every CGM source and the Nightscout backfill go through these two methods.\n- **Read, as a stopgap for data that's already stored:** `syncDate()`, `lastGlucoseDate()`, the algorithm's glucose fetch (`getGlucoseForAlgorithm`) and the glucose alarm ignore rows dated in the future. Affected setups start looping again after updating, without deleting anything. The capped sync dates matter as much as the oref input: without them, the CGM plugin keeps discarding new readings as older than the future one. The bad rows still show in History and can be swiped away there.\n\nThe 5-minute margin matches oref's own `minAgo < -5` limit.\n\n## Behaviour change\nIf the phone clock runs more than 5 minutes behind a source that timestamps readings elsewhere (Nightscout backfill), those readings are now dropped instead of stored. oref already refused to loop on them, so only their display changes. They come back after the clock is corrected, because the Nightscout backfill re-fetches the last 24 hours. Phone-clock sources (CGM plugins, xDrip4iOS, simulator) are not affected.\n\n## Tests\n`GlucoseStorageTests` (11 tests pass):\n- \"Future-dated glucose is not stored\": through `storeGlucose` and `backfillGlucose`, a reading 1 minute ahead (clock drift) is kept, and readings 3 years ahead are dropped.\n- \"A stored future reading does not block new CGM data\": with a future row in the store, `syncDate()`, `lastGlucoseDate()` and `getGlucoseForAlgorithm` return the real latest reading.\n",
+      "number": 1876,
+      "title": "Regenerate match profiles that lack the Trio App Group",
+      "body": "When Browser Builders build 1.0.2.91 or later for the first time, they have to re-add their Trio App Group to the TrioWatchComplication in Apple Developer. This PR is aimed at preventing that from being required.\n\nA profile made before the App Group was assigned to its identifier stays valid on the portal without the group, so match keeps reusing it.\n\nbuild_trio now checks the Trio, watch app and complication profiles and regenerates any that lack the group. If a new profile still lacks it, the identifier itself is missing the group and the build stops with a clear message naming it.\n\nAs I’ve already built later than 1.0.2.91, I can’t personally test if this solves the issue, but I did successfully build it with browser build.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1883",
-      "mergedAt": "2026-12-16T06:53:30Z"
+      "url": "https://github.com/nightscout/Trio/pull/1876",
+      "mergedAt": "2026-12-17T11:44:54Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1887,
-      "title": "Update TandemKit to include alert title fix",
-      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
+      "number": 1889,
+      "title": "Crowdin updates 2026-12-16",
+      "body": "Adds latest updates for Czech language.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1887",
-      "mergedAt": "2026-12-16T12:16:33Z"
+      "url": "https://github.com/nightscout/Trio/pull/1889",
+      "mergedAt": "2026-12-16T20:14:33Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1887,
-      "title": "Update TandemKit to include alert title fix",
-      "body": "Includes:\n\n* https://github.com/jwoglom/TandemKit/pull/688\n* https://github.com/jwoglom/TandemKit/pull/687\n* https://github.com/jwoglom/TandemKit/pull/691\n\nhttps://github.com/jwoglom/TandemKit/compare/f65fee288b190e65a068ada6b2dc300d6bd484e8...6046258b9b1c91a437c11fe9a8ceb43d45139cfe",
+      "number": 1889,
+      "title": "Crowdin updates 2026-12-16",
+      "body": "Adds latest updates for Czech language.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1887",
-      "mergedAt": "2026-12-16T12:16:33Z"
+      "url": "https://github.com/nightscout/Trio/pull/1889",
+      "mergedAt": "2026-12-16T20:14:33Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1888,
-      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
-      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
+      "number": 1890,
+      "title": "Fix meal-reminder cancel icon (#1858)",
+      "body": "## Summary\nCloses #1858\n\nOn the Home screen, the meal-time reminder banner used `stop.fill` for its cancel button, which renders as a solid square. Every other cancel control on Home (overrides, temp targets) uses `xmark.app` at `.title` size via `adjustmentsCancelView`. This change makes the reminder banner match.\n\n## Change\n`Trio/Sources/Modules/Home/View/HomeRootView+BottomControls.swift`, `mealTimeReminderCountdownView`:\n- `Image(systemName: \"stop.fill\")` → `Image(systemName: \"xmark.app\")`\n- `.font(.system(size: 25))` → `.font(.title)`\n\nThe button action (`state.cancelMealTimeReminder()`), foreground color and accessibility label (\"Stop meal-time reminder\") are unchanged.\n\n## Testing\n- Built the Trio scheme for iOS Simulator (Xcode 27.3, iPhone 18 Pro, iOS 27.3).\n- Armed a 45-minute meal-time reminder and confirmed the banner now shows the ⊠ icon, matching the override/temp target cancel buttons.\n- Tapped the new icon: the reminder cancels and the panel returns to its normal state.\n\n## Screenshots\n| Before | After |\n| --- | --- |\n| <img width=\"1206\" height=\"197\" alt=\"before-banner\" src=\"https://github.com/user-attachments/assets/5d1d603d-278c-4bc4-97a5-a80d3ff58d7a\" />| <img width=\"1206\" height=\"197\" alt=\"after-banner\" src=\"https://github.com/user-attachments/assets/53634a8e-ec5f-450f-88df-27aeeb00ce32\" /> |\n\n\n\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1888",
-      "mergedAt": "2026-12-16T12:16:05Z"
+      "url": "https://github.com/nightscout/Trio/pull/1890",
+      "mergedAt": "2026-12-17T08:51:31Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1888,
-      "title": "Bump LibreTransmitter for Libre 2 Gen 2 support",
-      "body": "Updates LibreTransmitter to 02048dc (loopandlearn/LibreTransmitter#4).\r\n\r\nAdds Libre 2 Gen 2 support. Pairing downloads the Gen 2 keys once and checks them against a pinned SHA-256.",
+      "number": 1890,
+      "title": "Fix meal-reminder cancel icon (#1858)",
+      "body": "## Summary\nCloses #1858\n\nOn the Home screen, the meal-time reminder banner used `stop.fill` for its cancel button, which renders as a solid square. Every other cancel control on Home (overrides, temp targets) uses `xmark.app` at `.title` size via `adjustmentsCancelView`. This change makes the reminder banner match.\n\n## Change\n`Trio/Sources/Modules/Home/View/HomeRootView+BottomControls.swift`, `mealTimeReminderCountdownView`:\n- `Image(systemName: \"stop.fill\")` → `Image(systemName: \"xmark.app\")`\n- `.font(.system(size: 25))` → `.font(.title)`\n\nThe button action (`state.cancelMealTimeReminder()`), foreground color and accessibility label (\"Stop meal-time reminder\") are unchanged.\n\n## Testing\n- Built the Trio scheme for iOS Simulator (Xcode 27.3, iPhone 18 Pro, iOS 27.3).\n- Armed a 45-minute meal-time reminder and confirmed the banner now shows the ⊠ icon, matching the override/temp target cancel buttons.\n- Tapped the new icon: the reminder cancels and the panel returns to its normal state.\n\n## Screenshots\n| Before | After |\n| --- | --- |\n| <img width=\"1206\" height=\"197\" alt=\"before-banner\" src=\"https://github.com/user-attachments/assets/5d1d603d-278c-4bc4-97a5-a80d3ff58d7a\" />| <img width=\"1206\" height=\"197\" alt=\"after-banner\" src=\"https://github.com/user-attachments/assets/53634a8e-ec5f-450f-88df-27aeeb00ce32\" /> |\n\n\n\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1888",
-      "mergedAt": "2026-12-16T12:16:05Z"
+      "url": "https://github.com/nightscout/Trio/pull/1890",
+      "mergedAt": "2026-12-17T08:51:31Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "dcfa35c03196a0d4d6881be377fe1ed8444d6f0f",
-      "subject": "Start critical alert audio off the main thread",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-05T22:38:56Z"
+      "sha": "714f1def828d0e37712a13d3ae480665848bdb35",
+      "subject": "Add the GlucoseSmoothing package: AndroidAPS UKF port and Trio's exponential smoother",
+      "author": "tim@diabettech.com",
+      "authoredAt": "2026-12-11T00:17:33Z"
     },
     {
-      "sha": "c25c735cc99f0d7c9088c30f12318b5b55028a84",
-      "subject": "Handle the critical alert stop timer on main without a Task hop",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-08T01:57:19Z"
+      "sha": "e72f846c1cd6cd61be37b85916fb216c9df56478",
+      "subject": "Smooth glucose with the UKF when Smooth Glucose Value is on",
+      "author": "tim@diabettech.com",
+      "authoredAt": "2026-12-11T00:19:27Z"
     },
     {
-      "sha": "90609e0453df5b01101014fd3582c9338092f95b",
-      "subject": "Trim the critical alert audio comments",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-10T14:48:46Z"
+      "sha": "7606200a101328cbcb8d2cf8d458561ba38550f6",
+      "subject": "Regenerate match profiles that lack the Trio App Group",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-10T21:50:37-05:00"
     },
     {
-      "sha": "fecd4be2dc691cba17f284f19f97fa19396a131f",
-      "subject": "Merge branch 'dev' into fix/critical-alert-main-thread-hang",
-      "author": "Magnus Reintz",
-      "authoredAt": "2026-12-11T07:41:13+01:00"
+      "sha": "228bf7f75e77ac054f8b0d59e101ac96f8430f4a",
+      "subject": "Restart the UKF after a 38 instead of from it",
+      "author": "tim@diabettech.com",
+      "authoredAt": "2026-12-12T10:03:54Z"
     },
     {
-      "sha": "dc10dc64c965e0053eb734da8a67dc2268c34332",
-      "subject": "chore(g6): bump G6SensorKit to 7b80754 (validate backfill window, reject non-glucose streams)",
-      "author": "Erik Tolboom",
-      "authoredAt": "2026-12-15T10:50:36+01:00"
+      "sha": "5fd911cf74fe88b07218e6cf4ed41e3a9630b22f",
+      "subject": "Merge branch 'dev' into fix/regenerate-stale-app-group-profiles",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-16T13:24:59-05:00"
     },
     {
-      "sha": "684545458f9b77a9669802f19ec9526a7d6db95d",
-      "subject": "fix(glucose): ignore future-dated glucose readings",
-      "author": "Erik Tolboom",
-      "authoredAt": "2026-12-15T10:39:41+01:00"
-    },
-    {
-      "sha": "45167c80a446665d5863a1c354882c53c14f75c2",
-      "subject": "refactor(glucose): drop future-dated readings in the storage layer",
-      "author": "Erik Tolboom",
-      "authoredAt": "2026-12-15T11:48:13+01:00"
-    },
-    {
-      "sha": "fd4c2a9512faeaa6f29be9a4c36e3f45cb6d6c1d",
-      "subject": "bump TandemKit",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-16T01:45:59-05:00"
-    },
-    {
-      "sha": "24bb59f4e809e77ab32d8124b6fdceea1b178d51",
-      "subject": "Merge pull request #1883 from ETolboom/fix/future-glucose-guard",
-      "author": "Magnus Reintz",
-      "authoredAt": "2026-12-16T07:53:29+01:00"
-    },
-    {
-      "sha": "6c61fd24ea4c54d1dba121342182383b93b1f158",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.137 [skip ci]",
-      "author": "github-actions[bot]",
-      "authoredAt": "2026-12-16T06:53:40Z"
-    },
-    {
-      "sha": "edd2e04b550a3ad3a1e35f0fde4236d171867cee",
-      "subject": "Bump LibreTransmitter for Libre 2 Gen 2 support",
+      "sha": "dd828b47528e8492a77c5aaf3ce5f3a02e5a8293",
+      "subject": "Update string catalog",
       "author": "t1dude",
-      "authoredAt": "2026-12-16T08:02:16+01:00"
+      "authoredAt": "2026-12-16T20:20:27+01:00"
     },
     {
-      "sha": "73cf1b2f2969cbf9f3a75b7a2e168382e4a74546",
-      "subject": "Merge pull request #1888 from nightscout/chore/libretransmitter-libre2-gen2",
-      "author": "trioneer-dev",
-      "authoredAt": "2026-12-16T13:16:04+01:00"
+      "sha": "0692943f342d7236dbb4742ec49906aa263c3b70",
+      "subject": "Merge pull request #1889 from t1dude/update-string-catalog-2026-12-16",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-16T15:14:32-05:00"
     },
     {
-      "sha": "cb7d017286619f9785df036e1e140ec0b268fb92",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.138 [skip ci]",
+      "sha": "440d82c27572063052f900b6ab1152eb02972b57",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.141 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-16T12:16:17Z"
+      "authoredAt": "2026-12-16T20:14:44Z"
     },
     {
-      "sha": "daa3695ac8e43176b596c3a022b7c69fce2e707d",
-      "subject": "Merge pull request #1887 from jwoglom/bump-tandemkit-20261216",
+      "sha": "64c08fc643849e789d79ce127242036589185e82",
+      "subject": "Merge branch 'dev' into adaptive-smoothing",
+      "author": "trioneer",
+      "authoredAt": "2026-12-17T00:08:46+01:00"
+    },
+    {
+      "sha": "73f195218d326c7c3724856409d628f894acfa64",
+      "subject": "Fix meal-reminder cancel icon (#1858)",
+      "author": "Andrew Ditmer",
+      "authoredAt": "2026-12-16T19:19:54-05:00"
+    },
+    {
+      "sha": "ddd67019985f4a53f291e0da5092e15dab4a5e03",
+      "subject": "Merge pull request #1302 from Diabettech/adaptive-smoothing",
       "author": "trioneer-dev",
-      "authoredAt": "2026-12-16T13:16:32+01:00"
+      "authoredAt": "2026-12-17T09:50:48+01:00"
     },
     {
-      "sha": "43626798916b13b18f580e85e98c39217b5d9831",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.139 [skip ci]",
+      "sha": "18913571ec6c568f4bc04eba6c1c1b5c3ee63dd1",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.142 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-16T12:16:44Z"
+      "authoredAt": "2026-12-17T08:51:02Z"
     },
     {
-      "sha": "a0eb4073ec0f647a7642f61e110e41fd29faabb9",
-      "subject": "Merge pull request #1849 from nightscout/fix/critical-alert-main-thread-hang",
+      "sha": "b97c56fa4778e178626ac5358e94dc76994fb50d",
+      "subject": "Merge pull request #1890 from aditmer/fix/meal-reminder-cancel-icon",
       "author": "trioneer-dev",
-      "authoredAt": "2026-12-16T13:17:40+01:00"
+      "authoredAt": "2026-12-17T09:51:30+01:00"
     },
     {
-      "sha": "3dd16bd457afe7f4177858078cb95c4157078434",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.140 [skip ci]",
+      "sha": "97104d8fccb09f07abddcda699fe9fa93e98c9a7",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.143 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-16T12:17:51Z"
+      "authoredAt": "2026-12-17T08:51:42Z"
     },
     {
-      "sha": "bbaa1f75ae0c09f0697d467c07f3652815317c60",
+      "sha": "54c6afeb4bc5c8a2d5790e0fef12a22a0ddb0b44",
+      "subject": "Merge pull request #1876 from MikePlante1/fix/regenerate-stale-app-group-profiles",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-17T06:44:53-05:00"
+    },
+    {
+      "sha": "3452dfcc888a558e86ca4424ae8f2415d3b37a01",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.0.2.144 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-17T11:45:08Z"
+    },
+    {
+      "sha": "71e835f68841d4e06843d61797976423475ad626",
       "subject": "Merge branch 'nightscout:dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-12-16T12:04:07-06:00"
+      "authoredAt": "2026-12-17T18:26:36-06:00"
     }
   ],
   "includedFiles": [
     {
       "status": "M",
+      "path": ".github/workflows/unit_tests.yml"
+    },
+    {
+      "status": "M",
+      "path": "ACKNOWLEDGEMENTS.md"
+    },
+    {
+      "status": "M",
       "path": "Config.xcconfig"
     },
     {
-      "status": "M",
-      "path": "G6SensorKit"
+      "status": "A",
+      "path": "GlucoseSmoothing/Package.swift"
     },
     {
-      "status": "M",
-      "path": "LibreTransmitter"
+      "status": "A",
+      "path": "GlucoseSmoothing/README.md"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Sources/GlucoseSmoothingCore/ExponentialSmoother.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Sources/GlucoseSmoothingCore/GlucoseBucketing.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Sources/GlucoseSmoothingCore/InMemoryGlucoseValue.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Sources/GlucoseSmoothingCore/UnscentedKalmanFilter.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/ExponentialSmootherTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/GlucoseBucketingTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/StepRampTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/UkfGoldenVectorTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/UkfPersistenceTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "GlucoseSmoothing/Tests/GlucoseSmoothingCoreTests/UkfReferenceOutputTests.swift"
     },
     {
       "status": "M",
@@ -400,23 +445,43 @@
     },
     {
       "status": "M",
-      "path": "TandemKit"
+      "path": "Trio.xcodeproj/project.pbxproj"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/APS/Storage/GlucoseStorage.swift"
+      "path": "Trio/Sources/APS/CGM/PluginSource.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Services/Alerts/CriticalAlertAudioPlayer.swift"
+      "path": "Trio/Sources/APS/FetchGlucoseManager.swift"
     },
     {
       "status": "M",
-      "path": "TrioTests/CoreDataTests/GlucoseStorageTests.swift"
+      "path": "Trio/Sources/Localizations/Main/Localizable.xcstrings"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/CGMSettings/View/CGMRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView+BottomControls.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/GlucoseSmoothingTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileManagerTests.swift"
     },
     {
       "status": "A",
-      "path": "TrioTests/CriticalAlertAudioPlayerTests.swift"
+      "path": "TrioTests/UkfOrderingRegressionTest.swift"
+    },
+    {
+      "status": "M",
+      "path": "fastlane/Fastfile"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "inputHash": "ac4ce17d12e4011722eee387c30406224ebc0367b7bd0cca2709e96d8efba587",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1876",
+    "title": "Handle Trio App Group missing from Apple profiles",
+    "changes": [
+      "Build tools will recreate provisioning profiles that lack the Trio App Group.",
+      "Regular app users should see no difference."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1876",
+      "commit:7606200a1013"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

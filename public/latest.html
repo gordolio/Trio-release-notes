@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build bbaa1f7</title>
+  <title>Trio Build 71e835f</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,15 +16,15 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build bbaa1f7</h1>
-    <p>Built 2026-12-16T19:03:15.000Z from <code>5ca0937..bbaa1f7</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Prevent app freeze when critical alert plays</h3><ul><li>Critical alert sounds no longer freeze the app&#39;s interface when the audio is slow.</li><li>Vibration still starts immediately and alerts can be acknowledged or stopped as before.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1849" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Ignore future-dated glucose readings</h3><ul><li>Trio now ignores glucose readings timestamped more than a few minutes in the future.</li><li>If a future-dated reading had stopped your loop, updating should let it resume without deleting data.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1883" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Alert title fix</h3><ul><li>Alert messages now display the corrected titles.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1887" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Libre 2 Gen 2 sensor support</h3><ul><li>Trio now supports FreeStyle Libre 2 Gen 2 sensors.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1888" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build 71e835f</h1>
+    <p>Built 2026-12-18T00:55:19.000Z from <code>bbaa1f7..71e835f</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Adaptive CGM smoothing replaces exponential smoother</h3><ul><li>CGM smoothing now uses Adaptive Smoothing when Smooth Glucose Value is on.</li><li>You may see a smoother CGM chart with fewer spikes and better trend responsiveness.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1302" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Czech translation updates</h3><ul><li>Updated Czech translations and other localized app text.</li><li>You may notice wording tweaks and some Czech unit labels changed from &quot;U&quot; to &quot;j&quot;.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1889" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Meal reminder cancel icon updated</h3><ul><li>Meal-time reminder banner uses the same ⊠ cancel icon and title size as other Home cancel buttons.</li><li>Tapping the icon still cancels the reminder as before.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1890" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Handle Trio App Group missing from Apple profiles</h3><ul><li>Build tools will recreate provisioning profiles that lack the Trio App Group.</li><li>Regular app users should see no difference.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1876" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/49867067466">Source workflow 49867067466</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/50192588028">Source workflow 50192588028</a></p>
   </footer>
 </body>
 </html>
