@@ -1,0 +1,23 @@
+{
+  "inputHash": "2bbd422bf759956161763ee6793f59b0f01066c8ffd9deb0db18e2b24ef89a0d",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1903",
+    "title": "Clearer App Group build error message",
+    "changes": [
+      "Build failures now show an instruction to assign the Trio App Group.",
+      "The build run summary and GitHub error annotation list the affected bundle identifiers to fix."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1903",
+      "commit:b5cd18ec49ce",
+      "diff:cbebf1495cc7"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

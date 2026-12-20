@@ -1,0 +1,22 @@
+{
+  "inputHash": "d82b36326da4abf86cd31de2e15f305da3b90ae995e0832faf4308ea9f97a7d8",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1841",
+    "title": "Prevent lost boluses after pump history outages",
+    "changes": [
+      "Pending delivered boluses are no longer removed from IOB or Nightscout after pump history read outages.",
+      "IOB and Nightscout treatments will remain correct after intermittent pump communication failures."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1841",
+      "commit:0b044627771f"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

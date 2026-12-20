@@ -1,0 +1,22 @@
+{
+  "inputHash": "43731958361a592d2e720ab52bf5b7453ccd8f95405d672a35b3a94f3cb65726",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1907",
+    "title": "Show 'Remind Me to Eat' in Settings search",
+    "changes": [
+      "The 'Remind Me to Eat' and Meal-Time Reminder option now appear in Settings search results.",
+      "Selecting a result opens Bolus Calculator and jumps to the Meal-Time Reminder section."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1907",
+      "diff:d867f7b06f8e"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

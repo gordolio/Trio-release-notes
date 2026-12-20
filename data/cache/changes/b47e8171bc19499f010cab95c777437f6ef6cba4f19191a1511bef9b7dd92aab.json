@@ -1,0 +1,22 @@
+{
+  "inputHash": "c0d7cd5325d7bca8a2467f94beb402948c19938aa82e65561909479581b7c2f5",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1901",
+    "title": "Tandem pump removal fix and label update",
+    "changes": [
+      "You can now remove the Tandem pump manager from Trio.",
+      "Tandem Mobi no longer shows a \"Beta\" label in the pump list."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1901",
+      "diff:b47e8171bc19"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

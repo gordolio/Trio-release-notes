@@ -1,0 +1,22 @@
+{
+  "inputHash": "8eb149da2e3441a341081d50eb0d01b1f9e222d3f517abade2aa2c8d7abf1190",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1880",
+    "title": "Expanded statistics export",
+    "changes": [
+      "PDF statistics exports now include a one-page summary and daily glucose profile pages.",
+      "Exports also include mean and median, a 2-week default range, page numbers, and a footer disclaimer."
+    ],
+    "category": "new-features",
+    "sourceIds": [
+      "pr:nightscout/Trio#1880",
+      "diff:e7f9deae7dc6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

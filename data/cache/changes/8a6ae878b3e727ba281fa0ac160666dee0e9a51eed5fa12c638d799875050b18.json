@@ -1,0 +1,22 @@
+{
+  "inputHash": "dde6d471bfa64d6efb4cda095d69a58d057fc08aa85974c352a4b3e969613c64",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1893",
+    "title": "Allow CI to recreate missing app profiles",
+    "changes": [
+      "Automated CI builds can now create missing app profiles.",
+      "This is an internal build fix; app behavior for users is unchanged."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1893",
+      "commit:f85ae37248a9"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

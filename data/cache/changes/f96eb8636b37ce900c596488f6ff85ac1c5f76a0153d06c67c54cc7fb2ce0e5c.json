@@ -1,0 +1,22 @@
+{
+  "inputHash": "0a62d16481ffd45b4d54aea0f196f55ac3458a0b98b9bc13431b7435e5e685c5",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1896",
+    "title": "Updated translations from Crowdin",
+    "changes": [
+      "Many app strings were updated with new or corrected translations.",
+      "German insulin unit text was adjusted from “IE” to “E”, so German wording may differ."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1896",
+      "diff:f96eb8636b37"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

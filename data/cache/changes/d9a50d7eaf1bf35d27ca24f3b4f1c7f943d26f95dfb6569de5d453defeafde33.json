@@ -1,0 +1,21 @@
+{
+  "inputHash": "1702b96737b1d315b013e7a345dd2a980f7f4eb932af8cd0090aa7db8bb4986d",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1897",
+    "title": "Code formatting update",
+    "changes": [
+      "No user-visible changes; this update only reformats source files."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1897",
+      "commit:681705e6d1d9"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

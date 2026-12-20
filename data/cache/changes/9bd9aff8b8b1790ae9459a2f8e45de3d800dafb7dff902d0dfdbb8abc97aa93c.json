@@ -1,0 +1,22 @@
+{
+  "inputHash": "26189790a1254eb9c8f59aafd2f31c01e910e0e4d8393846454fd4b756d46520",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1899",
+    "title": "Release coordination update",
+    "changes": [
+      "The project received the v1.1.0 minor release update.",
+      "No specific user-facing changes are included in the description."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1899",
+      "commit:f4760f587cc4"
+    ],
+    "confidence": "low",
+    "humanReviewRequired": true
+  }
+}

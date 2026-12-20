@@ -1,0 +1,22 @@
+{
+  "inputHash": "2029c57a518c741eff7d78c76caf66be6545f8379b85f5e3fad7797f3ff128c9",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1902",
+    "title": "Clear saved pump on deletion",
+    "changes": [
+      "Deleted pumps no longer reappear after restarting the app.",
+      "State updates from a removed pump are ignored so it cannot be saved again."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1902",
+      "commit:121977ad1abf"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

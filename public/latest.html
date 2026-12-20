@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build 71e835f</title>
+  <title>Trio Build 5ac0df9</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,15 +16,25 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build 71e835f</h1>
-    <p>Built 2026-12-18T00:55:19.000Z from <code>bbaa1f7..71e835f</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Adaptive CGM smoothing replaces exponential smoother</h3><ul><li>CGM smoothing now uses Adaptive Smoothing when Smooth Glucose Value is on.</li><li>You may see a smoother CGM chart with fewer spikes and better trend responsiveness.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1302" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Czech translation updates</h3><ul><li>Updated Czech translations and other localized app text.</li><li>You may notice wording tweaks and some Czech unit labels changed from &quot;U&quot; to &quot;j&quot;.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1889" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Meal reminder cancel icon updated</h3><ul><li>Meal-time reminder banner uses the same ⊠ cancel icon and title size as other Home cancel buttons.</li><li>Tapping the icon still cancels the reminder as before.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1890" rel="noreferrer">View source on GitHub</a></p></article></section>
-<section><h2>Internal and Build-System Changes</h2><article><h3>Handle Trio App Group missing from Apple profiles</h3><ul><li>Build tools will recreate provisioning profiles that lack the Trio App Group.</li><li>Regular app users should see no difference.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1876" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build 5ac0df9</h1>
+    <p>Built 2026-12-20T15:39:00.000Z from <code>71e835f..5ac0df9</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Prevent lost boluses after pump history outages</h3><ul><li>Pending delivered boluses are no longer removed from IOB or Nightscout after pump history read outages.</li><li>IOB and Nightscout treatments will remain correct after intermittent pump communication failures.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1841" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Expanded statistics export</h3><ul><li>PDF statistics exports now include a one-page summary and daily glucose profile pages.</li><li>Exports also include mean and median, a 2-week default range, page numbers, and a footer disclaimer.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1880" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Cap SMB low temp at max safe basal</h3><ul><li>SMB 30-minute low temp is now limited to the user&#39;s max safe basal and floored to a supported rate.</li><li>You should no longer see SMB low-temp suggestions that exceed your configured Max Basal.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1886" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Tandem pump removal fix and label update</h3><ul><li>You can now remove the Tandem pump manager from Trio.</li><li>Tandem Mobi no longer shows a &quot;Beta&quot; label in the pump list.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1901" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Clear saved pump on deletion</h3><ul><li>Deleted pumps no longer reappear after restarting the app.</li><li>State updates from a removed pump are ignored so it cannot be saved again.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1902" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>New Features</h2><article><h3>Trio v1.1.0 release</h3><ul><li>Adds Tandem Mobi pump support, direct Dexcom sensor and watch support, therapy profiles, new alarms and more.</li><li>You can export clinic-ready statistics and see the new Glycemia Risk Index.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1898" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Interface Improvements</h2><article><h3>Updated translations from Crowdin</h3><ul><li>Many app strings were updated with new or corrected translations.</li><li>German insulin unit text was adjusted from “IE” to “E”, so German wording may differ.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1896" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Clearer App Group build error message</h3><ul><li>Build failures now show an instruction to assign the Trio App Group.</li><li>The build run summary and GitHub error annotation list the affected bundle identifiers to fix.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1903" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Show &#39;Remind Me to Eat&#39; in Settings search</h3><ul><li>The &#39;Remind Me to Eat&#39; and Meal-Time Reminder option now appear in Settings search results.</li><li>Selecting a result opens Bolus Calculator and jumps to the Meal-Time Reminder section.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1907" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Allow CI to recreate missing app profiles</h3><ul><li>Automated CI builds can now create missing app profiles.</li><li>This is an internal build fix; app behavior for users is unchanged.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1893" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Code formatting update</h3><ul><li>No user-visible changes; this update only reformats source files.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1897" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Manual builds and clearer runner explanations</h3><ul><li>Trio no longer builds on a schedule; run the 4. Build Trio workflow manually for new TestFlight builds.</li><li>If GitHub had no macOS runner the workflow now explains why and gives retry guidance.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1900" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Xcode 27 build and tests fix</h3><ul><li>No user-facing changes; app behavior and features remain the same.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1904" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Release coordination update</h3><ul><li>The project received the v1.1.0 minor release update.</li><li>No specific user-facing changes are included in the description.</li></ul><p><strong>Human review recommended.</strong></p><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1899" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/50192588028">Source workflow 50192588028</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/50642494339">Source workflow 50642494339</a></p>
   </footer>
 </body>
 </html>

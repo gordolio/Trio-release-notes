@@ -1,0 +1,22 @@
+{
+  "inputHash": "9e1af71923d7a962e70cf9be8e16fe512e9c50f8817191c4143a1eff80b199c5",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1900",
+    "title": "Manual builds and clearer runner explanations",
+    "changes": [
+      "Trio no longer builds on a schedule; run the 4. Build Trio workflow manually for new TestFlight builds.",
+      "If GitHub had no macOS runner the workflow now explains why and gives retry guidance."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1900",
+      "diff:4557e796424e"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
