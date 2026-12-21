@@ -772,6 +772,11 @@
       "fullSha": "5ac0df9d4269ef49b75eacbdce21237380204a7f",
       "reportPath": "public/builds/5ac0df9.json",
       "processedAt": "2026-12-20T15:51:23.249Z"
+    },
+    "50853107621": {
+      "fullSha": "f68c7eb935172f467c8ab41a5d8b693646ff59c0",
+      "reportPath": "public/builds/f68c7eb.json",
+      "processedAt": "2026-12-21T17:40:55.979Z"
     }
   },
   "successfulBuilds": [
@@ -2030,6 +2035,14 @@
       "shortSha": "5ac0df9",
       "builtAt": "2026-12-20T15:15:09Z",
       "reportPath": "public/builds/5ac0df9.json"
+    },
+    {
+      "runId": 50853107621,
+      "branch": "dev",
+      "fullSha": "f68c7eb935172f467c8ab41a5d8b693646ff59c0",
+      "shortSha": "f68c7eb",
+      "builtAt": "2026-12-21T17:02:52Z",
+      "reportPath": "public/builds/f68c7eb.json"
     }
   ]
 }
