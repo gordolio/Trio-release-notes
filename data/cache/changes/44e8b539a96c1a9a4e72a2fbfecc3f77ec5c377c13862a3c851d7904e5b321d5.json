@@ -1,0 +1,21 @@
+{
+  "inputHash": "d162afa8d9de89aab8de109125530ee9eb68e5053c66e41596beefd8258007a4",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1917",
+    "title": "Allow 0 g carb entries through remote treatment guard",
+    "changes": [
+      "Remote commands are no longer blocked by 0 g carb entries recorded without an ID."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:nightscout/Trio#1917",
+      "commit:6865baa8c848"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,84 +1,49 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 50853107621,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/50853107621",
+    "sourceWorkflowRunId": 51240588444,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/51240588444",
     "sourceBranch": "dev",
-    "previousBuiltSha": "5ac0df9d4269ef49b75eacbdce21237380204a7f",
-    "currentBuiltSha": "f68c7eb935172f467c8ab41a5d8b693646ff59c0",
-    "shortSha": "f68c7eb",
-    "buildDate": "2026-12-21T17:28:46.000Z",
-    "generationDate": "2026-12-21T17:40:55.975Z",
+    "previousBuiltSha": "f68c7eb935172f467c8ab41a5d8b693646ff59c0",
+    "currentBuiltSha": "26c3bdb26e7725eb899152a0ffda4bf3c7bd970b",
+    "shortSha": "26c3bdb",
+    "buildDate": "2026-12-23T04:13:09.000Z",
+    "generationDate": "2026-12-23T04:24:50.969Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1906",
-      "title": "Update test goldens for floored SMB low temps",
+      "changeId": "pr:nightscout/Trio#1917",
+      "title": "Allow 0 g carb entries through remote treatment guard",
       "changes": [
-        "Updated test goldens for four scenarios to reflect small SMB low-temp rate changes.",
-        "There is no user-facing change."
+        "Remote commands are no longer blocked by 0 g carb entries recorded without an ID."
       ],
-      "category": "internal-and-build-system",
+      "category": "fixes",
       "sourceIds": [
-        "pr:nightscout/Trio#1906",
-        "commit:56ce2ffb251d"
+        "pr:nightscout/Trio#1917",
+        "commit:6865baa8c848"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1906"
+        "pr:nightscout/Trio#1917"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1906",
+          "id": "pr:nightscout/Trio#1917",
           "type": "pull-request",
-          "title": "nightscout/Trio#1906: Tests: fix the parity tests failing since #1886",
-          "url": "https://github.com/nightscout/Trio/pull/1906"
+          "title": "nightscout/Trio#1917: Let a 0 g carb entry pass the remote treatment guard",
+          "url": "https://github.com/nightscout/Trio/pull/1917"
         },
         {
-          "id": "commit:56ce2ffb251d",
+          "id": "commit:6865baa8c848",
           "type": "commit",
-          "title": "Tests: fix the parity tests failing since #1886",
-          "url": "https://github.com/gordolio/Trio/commit/56ce2ffb251dd777b2d3532fc3ea61d1c8d0b88e"
-        }
-      ]
-    },
-    {
-      "changeId": "pr:nightscout/Trio#1912",
-      "title": "Improve CI unit test reliability",
-      "changes": [
-        "CI now restarts the simulator service, adds time limits and diagnostics.",
-        "Users will not notice any change in the Trio app."
-      ],
-      "category": "internal-and-build-system",
-      "sourceIds": [
-        "pr:nightscout/Trio#1912",
-        "diff:4b9cf366618c"
-      ],
-      "confidence": "high",
-      "humanReviewRequired": false,
-      "changeIds": [
-        "pr:nightscout/Trio#1912"
-      ],
-      "highlight": true,
-      "provenance": "internal",
-      "sources": [
-        {
-          "id": "pr:nightscout/Trio#1912",
-          "type": "pull-request",
-          "title": "nightscout/Trio#1912: CI: get Run Unit Tests working again on the xcode-27 runner image (Xcode 27.2, diagnostics, time limits)",
-          "url": "https://github.com/nightscout/Trio/pull/1912"
-        },
-        {
-          "id": "diff:4b9cf366618c",
-          "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1912",
-          "url": "https://github.com/gordolio/Trio/compare/ac8a865124ca9e3bf7d342587dc8b0fa942fde5f...96f3de762663a8df9ad2e691fcac42a29120aaa7"
+          "title": "Let a 0 g carb entry without an _id pass the remote treatment guard",
+          "url": "https://github.com/gordolio/Trio/commit/6865baa8c848a1b81e45abdd4e9d139b28b6c567"
         }
       ]
     }
@@ -134,137 +99,61 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1906,
-      "title": "Tests: fix the parity tests failing since #1886",
-      "body": "The OpenAPSSwift golden parity suite fails on dev for four scenarios: autosens-resistance, dynamic-isf-sigmoid, override-active and post-meal-cob-active.\n\n#1886 caps the SMB low temp at maxSafeBasal and floors it to a rate the pump supports, as the other temp paths do. These four scenarios set that low temp, and their recorded determinations still have the unfloored rate.\n\nThis re-records those four goldens with TRIO_RECORD_GOLDENS=1. Only the rate and the reason text change:\n- autosens-resistance: 0.63 to 0.625 U/h\n- dynamic-isf-sigmoid: 0.03 to 0.025 U/h\n- override-active: 0.77 to 0.75 U/h\n- post-meal-cob-active: 0.33 to 0.325 U/h\n\nCI didn't show it because the unit-test job on #1886 ran into the 6-hour timeout.\n",
+      "number": 1917,
+      "title": "Let a 0 g carb entry pass the remote treatment guard",
+      "body": "Trio uploads only carb entries of more than 0 g to Nightscout, so a 0 g entry never gets an _id. Under a known_through_id marker the guard counted it as not uploaded and rejected every remote carb command for the 6 hour lookback with \"a carb entry of 0 g was recorded that you had not seen\". This happens after any meal with 0 g carbs, for example a remote fat or protein only meal from LoopFollow. A 0 g entry without an _id now counts as unknown only by the send-time rule; its carb equivalents are uploaded and still judged by the marker. Boluses are unaffected.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1906",
-      "mergedAt": "2026-12-20T21:42:54Z"
+      "url": "https://github.com/nightscout/Trio/pull/1917",
+      "mergedAt": "2026-12-22T08:14:39Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1906,
-      "title": "Tests: fix the parity tests failing since #1886",
-      "body": "The OpenAPSSwift golden parity suite fails on dev for four scenarios: autosens-resistance, dynamic-isf-sigmoid, override-active and post-meal-cob-active.\n\n#1886 caps the SMB low temp at maxSafeBasal and floors it to a rate the pump supports, as the other temp paths do. These four scenarios set that low temp, and their recorded determinations still have the unfloored rate.\n\nThis re-records those four goldens with TRIO_RECORD_GOLDENS=1. Only the rate and the reason text change:\n- autosens-resistance: 0.63 to 0.625 U/h\n- dynamic-isf-sigmoid: 0.03 to 0.025 U/h\n- override-active: 0.77 to 0.75 U/h\n- post-meal-cob-active: 0.33 to 0.325 U/h\n\nCI didn't show it because the unit-test job on #1886 ran into the 6-hour timeout.\n",
+      "number": 1917,
+      "title": "Let a 0 g carb entry pass the remote treatment guard",
+      "body": "Trio uploads only carb entries of more than 0 g to Nightscout, so a 0 g entry never gets an _id. Under a known_through_id marker the guard counted it as not uploaded and rejected every remote carb command for the 6 hour lookback with \"a carb entry of 0 g was recorded that you had not seen\". This happens after any meal with 0 g carbs, for example a remote fat or protein only meal from LoopFollow. A 0 g entry without an _id now counts as unknown only by the send-time rule; its carb equivalents are uploaded and still judged by the marker. Boluses are unaffected.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1906",
-      "mergedAt": "2026-12-20T21:42:54Z"
-    },
-    {
-      "repository": "gordolio/Trio",
-      "number": 1912,
-      "title": "CI: get Run Unit Tests working again on the xcode-27 runner image (Xcode 27.2, diagnostics, time limits)",
-      "body": "## Why\n\nRun Unit Tests has not passed since GitHub's runner image `xcode-27-arm64` `20261216.0451.1`, which added the Xcode 27.3 RC and CoreSimulator 1215.3. Runs stalled in Resolve Swift packages or Build for testing, failed with `Unable to find a device matching the provided destination specifier`, or lost their runner. Hung jobs kept no log.\n\n`dev` now has 89589645, which builds for a generic simulator, boots the simulator only before the tests and adds step limits. This PR is rebased on it and adds the rest.\n\n## What this changes\n\nFour commits:\n\n1. **Restart the simulator service after selecting Xcode.** CoreSimulatorService is shared by every Xcode on the image; restart it under the selected one so xcodebuild can see the simulators.\n2. **Time limits and simulator diagnostics.**\n   - **Time limits:** 20 minutes on the Algorithm Package job and 15 on Resolve Swift packages.\n   - **Runner summary:** a \"Runner diagnostics\" step logs the image, its Xcodes and the CoreSimulator version.\n   - **Failure artifact:** on failure, timeout or cancellation, a `simulator-diagnostics` artifact collects simctl's and xcodebuild's view of the devices, the CoreSimulator log and `~/Library/Logs/CoreSimulator`.\n\n   Run Unit Tests gets no job-level limit, because a job that hits it keeps no log and skips the diagnostics. Its long steps already have step limits from 89589645.\n3. **Xcode 27.2 and the iOS 27.2 simulator.** `XCODE_VERSION` and `SIM_OS` set the Xcode, the cache keys and the simulator runtime in one place.\n4. **Run the tests when the test workflows change.** The changed-files check in `upstream_automation.yml` skips `*.yml` changes. Now a change to `unit_tests.yml` or `upstream_automation.yml` counts as a code change, so a PR like this one runs the tests.\n\n## Testing\n\nBefore this rebase, with the simulator booted before the build and Xcode 27.2 (commits equivalent to 1–4, plus a destination check this version drops):\n\n- **Fork run** [50609749248](https://github.com/jwoglom/Trio/actions/runs/50609749248): Resolve took 2 minutes, a cold build 24 minutes, and 1456 tests ran.\n- **This PR's upstream run** [50679199167](https://github.com/nightscout/Trio/actions/runs/50679199167): the build took 27 minutes cold and 1456 tests ran.\n- **The only failures** in both were the 4 `ParityGoldenTests` cases that #1906 has since fixed on `dev`.\n- **Xcode 27.0 for comparison:** with the simulator booted before the build, Build for testing ran past 80 minutes ([50600540959](https://github.com/jwoglom/Trio/actions/runs/50600540959)).\n\nThis rebased version, on top of 89589645 and #1906, has not finished a run yet.\n\n## Open points\n\n- **Whether 27.2 is still needed:** with 89589645's late boot, Xcode 27.0 may work again. `dev`'s own run on fbb59be4 will show it, and if it passes, commit 3 can be dropped.\n- **Why Xcode 27.0 hangs** on this image is not established. #15553 in actions/runner-images points at booted simulators overloading the runner.\n- **Build Trio wasn't checked.** It also runs on `xcode-27`.\n- **The first run after merge is cold.** The cache keys change with the Xcode version, so the first run after merging starts with an empty DerivedData cache.\n",
-      "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1912",
-      "mergedAt": "2026-12-20T23:08:35Z"
-    },
-    {
-      "repository": "nightscout/Trio",
-      "number": 1912,
-      "title": "CI: get Run Unit Tests working again on the xcode-27 runner image (Xcode 27.2, diagnostics, time limits)",
-      "body": "## Why\n\nRun Unit Tests has not passed since GitHub's runner image `xcode-27-arm64` `20261216.0451.1`, which added the Xcode 27.3 RC and CoreSimulator 1215.3. Runs stalled in Resolve Swift packages or Build for testing, failed with `Unable to find a device matching the provided destination specifier`, or lost their runner. Hung jobs kept no log.\n\n`dev` now has 89589645, which builds for a generic simulator, boots the simulator only before the tests and adds step limits. This PR is rebased on it and adds the rest.\n\n## What this changes\n\nFour commits:\n\n1. **Restart the simulator service after selecting Xcode.** CoreSimulatorService is shared by every Xcode on the image; restart it under the selected one so xcodebuild can see the simulators.\n2. **Time limits and simulator diagnostics.**\n   - **Time limits:** 20 minutes on the Algorithm Package job and 15 on Resolve Swift packages.\n   - **Runner summary:** a \"Runner diagnostics\" step logs the image, its Xcodes and the CoreSimulator version.\n   - **Failure artifact:** on failure, timeout or cancellation, a `simulator-diagnostics` artifact collects simctl's and xcodebuild's view of the devices, the CoreSimulator log and `~/Library/Logs/CoreSimulator`.\n\n   Run Unit Tests gets no job-level limit, because a job that hits it keeps no log and skips the diagnostics. Its long steps already have step limits from 89589645.\n3. **Xcode 27.2 and the iOS 27.2 simulator.** `XCODE_VERSION` and `SIM_OS` set the Xcode, the cache keys and the simulator runtime in one place.\n4. **Run the tests when the test workflows change.** The changed-files check in `upstream_automation.yml` skips `*.yml` changes. Now a change to `unit_tests.yml` or `upstream_automation.yml` counts as a code change, so a PR like this one runs the tests.\n\n## Testing\n\nBefore this rebase, with the simulator booted before the build and Xcode 27.2 (commits equivalent to 1–4, plus a destination check this version drops):\n\n- **Fork run** [50609749248](https://github.com/jwoglom/Trio/actions/runs/50609749248): Resolve took 2 minutes, a cold build 24 minutes, and 1456 tests ran.\n- **This PR's upstream run** [50679199167](https://github.com/nightscout/Trio/actions/runs/50679199167): the build took 27 minutes cold and 1456 tests ran.\n- **The only failures** in both were the 4 `ParityGoldenTests` cases that #1906 has since fixed on `dev`.\n- **Xcode 27.0 for comparison:** with the simulator booted before the build, Build for testing ran past 80 minutes ([50600540959](https://github.com/jwoglom/Trio/actions/runs/50600540959)).\n\nThis rebased version, on top of 89589645 and #1906, has not finished a run yet.\n\n## Open points\n\n- **Whether 27.2 is still needed:** with 89589645's late boot, Xcode 27.0 may work again. `dev`'s own run on fbb59be4 will show it, and if it passes, commit 3 can be dropped.\n- **Why Xcode 27.0 hangs** on this image is not established. #15553 in actions/runner-images points at booted simulators overloading the runner.\n- **Build Trio wasn't checked.** It also runs on `xcode-27`.\n- **The first run after merge is cold.** The cache keys change with the Xcode version, so the first run after merging starts with an empty DerivedData cache.\n",
-      "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1912",
-      "mergedAt": "2026-12-20T23:08:35Z"
+      "url": "https://github.com/nightscout/Trio/pull/1917",
+      "mergedAt": "2026-12-22T08:14:39Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "89589645b84278f676ab00e7338b612e61e85ce9",
-      "subject": "CI: boot the simulator only after building for testing",
-      "author": "manu-d6s",
-      "authoredAt": "2026-12-20T15:33:05+01:00"
+      "sha": "6865baa8c848a1b81e45abdd4e9d139b28b6c567",
+      "subject": "Let a 0 g carb entry without an _id pass the remote treatment guard",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-12-21T20:02:44+01:00"
     },
     {
-      "sha": "56ce2ffb251dd777b2d3532fc3ea61d1c8d0b88e",
-      "subject": "Tests: fix the parity tests failing since #1886",
-      "author": "manu-d6s",
-      "authoredAt": "2026-12-19T22:19:33Z"
-    },
-    {
-      "sha": "fbb59be4b33d824c97b943199ef7dd67d044b15b",
-      "subject": "Merge pull request #1906 from manu-d6s/parity-goldens-floored-smb-temp",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-20T16:42:53-05:00"
-    },
-    {
-      "sha": "ac8a865124ca9e3bf7d342587dc8b0fa942fde5f",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.3 [skip ci]",
-      "author": "github-actions[bot]",
-      "authoredAt": "2026-12-20T21:43:07Z"
-    },
-    {
-      "sha": "f5f9b15c0264d9e8326b259f049b69f7902d3e20",
-      "subject": "Unit tests: restart the simulator service after selecting Xcode",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-20T16:44:22-05:00"
-    },
-    {
-      "sha": "854286c92c19de8f5153e08076d66e262695ac27",
-      "subject": "Unit tests: time limits and simulator diagnostics",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-20T16:44:32-05:00"
-    },
-    {
-      "sha": "b6a3ad352b9c6b8c7ca2d997e662dd78807afd07",
-      "subject": "Unit tests: Xcode 27.2 and the iOS 27.2 simulator, set in one place",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-20T16:44:44-05:00"
-    },
-    {
-      "sha": "2168da6fbe0978e858b928443583928eba4b67de",
-      "subject": "CI: run the unit tests when the test workflows change",
-      "author": "James Woglom",
-      "authoredAt": "2026-12-20T16:44:49-05:00"
-    },
-    {
-      "sha": "96f3de762663a8df9ad2e691fcac42a29120aaa7",
-      "subject": "Merge pull request #1912 from jwoglom/ci/unit-tests-simulator-service",
+      "sha": "644fc5c7f250d448f7ba78065dd80c35942b14b4",
+      "subject": "Merge pull request #1917 from bjorkert/fix/remote-guard-zero-carb-entry",
       "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-20T18:08:34-05:00"
+      "authoredAt": "2026-12-22T01:14:38-07:00"
     },
     {
-      "sha": "61f3f8dd353d5860bc8545fac5c1e3e1711f8dfa",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.4 [skip ci]",
+      "sha": "e1732d830b87bb9f65656f76a4385743fe9e1814",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.5 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-20T23:09:03Z"
+      "authoredAt": "2026-12-22T08:14:54Z"
     },
     {
-      "sha": "f68c7eb935172f467c8ab41a5d8b693646ff59c0",
+      "sha": "26c3bdb26e7725eb899152a0ffda4bf3c7bd970b",
       "subject": "Merge branch 'nightscout:dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-12-21T11:02:26-06:00"
+      "authoredAt": "2026-12-22T18:44:28-06:00"
     }
   ],
   "includedFiles": [
-    {
-      "status": "M",
-      "path": ".github/workflows/unit_tests.yml"
-    },
-    {
-      "status": "M",
-      "path": ".github/workflows/upstream_automation.yml"
-    },
     {
       "status": "M",
       "path": "Config.xcconfig"
     },
     {
       "status": "M",
-      "path": "TrioTests/OpenAPSSwiftTests/Parity/goldens/autosens-resistance/determination.json"
+      "path": "Trio/Sources/Services/RemoteControl/RemoteTreatmentGuard.swift"
     },
     {
       "status": "M",
-      "path": "TrioTests/OpenAPSSwiftTests/Parity/goldens/dynamic-isf-sigmoid/determination.json"
-    },
-    {
-      "status": "M",
-      "path": "TrioTests/OpenAPSSwiftTests/Parity/goldens/override-active/determination.json"
-    },
-    {
-      "status": "M",
-      "path": "TrioTests/OpenAPSSwiftTests/Parity/goldens/post-meal-cob-active/determination.json"
+      "path": "TrioTests/RemoteTreatmentGuardTests.swift"
     }
   ]
 }
