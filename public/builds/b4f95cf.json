@@ -1,0 +1,969 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 51532673379,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/51532673379",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "26c3bdb26e7725eb899152a0ffda4bf3c7bd970b",
+    "currentBuiltSha": "b4f95cf4887ffb41cb7c2914dc8504d2533779dd",
+    "shortSha": "b4f95cf",
+    "buildDate": "2026-12-24T07:29:16.000Z",
+    "generationDate": "2026-12-24T07:41:02.648Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1934",
+      "title": "Fix crash when drawing treatments forecast cone",
+      "changes": [
+        "Forecast cone drawing no longer crashes when typing a bolus quickly.",
+        "Cone-style forecasts now render reliably in Treatments; line-style forecasts were unaffected."
+      ],
+      "category": "fixes",
+      "sourceIds": [
+        "pr:nightscout/Trio#1934",
+        "diff:e188d153b27d"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1934"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1934",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1934: Fix Treatments Forecast Cone Crash",
+          "url": "https://github.com/nightscout/Trio/pull/1934"
+        },
+        {
+          "id": "diff:e188d153b27d",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1934",
+          "url": "https://github.com/gordolio/Trio/compare/0a9acca239a15b45d8c86a0601d503112fa1e4dd...241b115a85f3c3a4e2c9b25fa2c707018f16e224"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1922",
+      "title": "Bolus increment stays consistent when pumps change",
+      "changes": [
+        "Adding or removing a pump no longer causes your bolus increment value to be lost or overwritten.",
+        "You should no longer see unexpected changes to the bolus increment after attaching or removing a pump."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1922",
+        "diff:bd1aabebbfe3"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1922"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1922",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1922: Fix bolus increment sync when adding or removing a pump",
+          "url": "https://github.com/nightscout/Trio/pull/1922"
+        },
+        {
+          "id": "diff:bd1aabebbfe3",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1922",
+          "url": "https://github.com/gordolio/Trio/compare/e1732d830b87bb9f65656f76a4385743fe9e1814...6699a7414e6dc593e4c659e1f6e4d26463a17392"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1928",
+      "title": "Easier meal entry and tighter layout",
+      "changes": [
+        "Tapping any Carbs, Fat, Protein, Note, or Bolus row focuses its field and the cursor starts at the end.",
+        "VoiceOver groups nutrient rows; layout spacing is tightened so the header blur won't show before scrolling."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1928",
+        "diff:afe0328b3cb0"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1928"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1928",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1928: Treatments: easier meal entry",
+          "url": "https://github.com/nightscout/Trio/pull/1928"
+        },
+        {
+          "id": "diff:afe0328b3cb0",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1928",
+          "url": "https://github.com/gordolio/Trio/compare/eb39324218488f8760ec9f78f0915ddcf0623c91...63b48fc1f9958104d417e81f10f6d16cf382b325"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1867",
+      "title": "Stats charts now use whole-day windows",
+      "changes": [
+        "Stats charts now use whole calendar-day windows so headers, bars and labels match.",
+        "Date labels are consistent; swiping moves one window; multi-day bolus shows 'ø Total' average."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1867",
+        "diff:98dc2a928b03"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1867"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1867",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1867: Fix stats chart windows",
+          "url": "https://github.com/nightscout/Trio/pull/1867"
+        },
+        {
+          "id": "diff:98dc2a928b03",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1867",
+          "url": "https://github.com/gordolio/Trio/compare/4c22f2cfe86df30207a966e28111511806c84ff3...02faadea1f960331cf1b1ec83b27235b3ef1a1e0"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1872",
+      "title": "Treatments chart visual fixes",
+      "changes": [
+        "Forecast cone and lines now stop at the top and no longer draw over the glucose pills.",
+        "Selection dots, older readings, spacing, and pill/axis text were corrected for clearer display."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:gordolio/Trio#1872",
+        "diff:059ae38d762f"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1872"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:gordolio/Trio#1872",
+          "type": "pull-request",
+          "title": "gordolio/Trio#1872: Treatments: chart fixes",
+          "url": "https://github.com/nightscout/Trio/pull/1872"
+        },
+        {
+          "id": "diff:059ae38d762f",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1872",
+          "url": "https://github.com/gordolio/Trio/compare/eb39324218488f8760ec9f78f0915ddcf0623c91...2d58379dc4f7fa7ecdf5d9d564bc8fd335d20c6a"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1933",
+          "title": "Update minimum OS and enable newer alarm features",
+          "changes": [
+            "App requirements now state iOS 17.6, watchOS 10.6 and Xcode 26.",
+            "Meal-time reminders and critical alerts can use newer iOS alarm features on supported devices."
+          ],
+          "category": "alerting-and-safety",
+          "sourceIds": [
+            "pr:nightscout/Trio#1933",
+            "diff:b0bf66c7029c"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1933"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1933",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1933: Set minimum versions and remove old availability checks",
+              "url": "https://github.com/nightscout/Trio/pull/1933"
+            },
+            {
+              "id": "diff:b0bf66c7029c",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1933",
+              "url": "https://github.com/gordolio/Trio/compare/7ec540372f31f6a6e3a9cfb7833d19dfe23445ec...92f5b9ffbe7b2e338e1650a8bb3d8a3d95491ec6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1647",
+          "title": "Add automated code-convention checks",
+          "changes": [
+            "Adds automated code-convention linting and a CI job to run those checks.",
+            "App users will not notice any change."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1647",
+            "commit:74c04a3896a2",
+            "diff:bb502198a0d5"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1647"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1647",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1647: Add plumbing for Harmonize testing to lint code conventions",
+              "url": "https://github.com/nightscout/Trio/pull/1647"
+            },
+            {
+              "id": "commit:74c04a3896a2",
+              "type": "commit",
+              "title": "Add Harmonize lint-rule plumbing and run it in CI",
+              "url": "https://github.com/gordolio/Trio/commit/74c04a3896a2a6b1f29573b67bf13acdb9ca1073"
+            },
+            {
+              "id": "diff:bb502198a0d5",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1647",
+              "url": "https://github.com/gordolio/Trio/compare/e797b4adf1cf1e6d3a0d700ba235d712b9d840f7...f15ac8035bd38ef2f24542423fd276e593b85920"
+            }
+          ]
+        },
+        {
+          "changeId": "pr:nightscout/Trio#1924",
+          "title": "Use Xcode 27.2 for browser build",
+          "changes": [
+            "Browser build now uses Xcode 27.2.",
+            "Browser builds should display properly on iPhone Duo screens instead of stopping short."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:gordolio/Trio#1924",
+            "diff:31ea68d1bab2"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1924"
+          ],
+          "highlight": false,
+          "provenance": "internal",
+          "sources": [
+            {
+              "id": "pr:gordolio/Trio#1924",
+              "type": "pull-request",
+              "title": "gordolio/Trio#1924: Browser build: use Xcode 27.2",
+              "url": "https://github.com/nightscout/Trio/pull/1924"
+            },
+            {
+              "id": "diff:31ea68d1bab2",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1924",
+              "url": "https://github.com/gordolio/Trio/compare/e1732d830b87bb9f65656f76a4385743fe9e1814...c21f646abfa23b8b4fd2ce718c77922b49c3c8bd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1647,
+      "title": "Add plumbing for Harmonize testing to lint code conventions",
+      "body": "TrioTests/HarmonizeRules is a SwiftPM package of architectural lint rules written as XCTest cases over Trio's parsed sources. This PR adds the package, its shared scopes (TrioHarmonize), two meta checks and the CI job, and no rules about Trio's code yet: those come one per pull request on top of this.\n\n- .harmonize.yaml marks the project root and excludes the submodules, BuildTools, trio-oref, the rules package itself and AlgorithmPackage, whose Sources and OpenAPSSwiftTests symlinks would otherwise parse every algorithm file twice.\n- ScopesCoverTheProject adds the initial lint rule: every file in scope is Trio's own, the rules never lint themselves, no file is parsed twice, and each named scope finds files. Harmonize's on(folder) applies its \"Tests\" rule to paths relative to that folder, so the test scopes are carved out of testCode with excluding.\n- RulesSelfExplain fails any rule file that does not pass a Rule (description, rationale, fix hint, examples) to its assertion.\n- The harmonize job in unit_tests.yml is configured like the test job (same owner gate, naming and annotation) but runs swift test --package-path TrioTests/HarmonizeRules on Linux (swift:6.1.2-noble), since nothing here needs Xcode or the submodules. It caches .build on the manifest and lockfile and fails if the bundle executed no tests. It runs as part of the existing unit test workflow, so it is underneath the existing \"zzz do not run\" and won't run on forks. \n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1647",
+      "mergedAt": "2026-12-24T05:26:48Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1647,
+      "title": "Add plumbing for Harmonize testing to lint code conventions",
+      "body": "TrioTests/HarmonizeRules is a SwiftPM package of architectural lint rules written as XCTest cases over Trio's parsed sources. This PR adds the package, its shared scopes (TrioHarmonize), two meta checks and the CI job, and no rules about Trio's code yet: those come one per pull request on top of this.\n\n- .harmonize.yaml marks the project root and excludes the submodules, BuildTools, trio-oref, the rules package itself and AlgorithmPackage, whose Sources and OpenAPSSwiftTests symlinks would otherwise parse every algorithm file twice.\n- ScopesCoverTheProject adds the initial lint rule: every file in scope is Trio's own, the rules never lint themselves, no file is parsed twice, and each named scope finds files. Harmonize's on(folder) applies its \"Tests\" rule to paths relative to that folder, so the test scopes are carved out of testCode with excluding.\n- RulesSelfExplain fails any rule file that does not pass a Rule (description, rationale, fix hint, examples) to its assertion.\n- The harmonize job in unit_tests.yml is configured like the test job (same owner gate, naming and annotation) but runs swift test --package-path TrioTests/HarmonizeRules on Linux (swift:6.1.2-noble), since nothing here needs Xcode or the submodules. It caches .build on the manifest and lockfile and fails if the bundle executed no tests. It runs as part of the existing unit test workflow, so it is underneath the existing \"zzz do not run\" and won't run on forks. \n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1647",
+      "mergedAt": "2026-12-24T05:26:48Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1867,
+      "title": "Fix stats chart windows",
+      "body": "Stats charts worked out the visible range in different ways, so the header numbers and the date label did not always match the bars.\r\n\r\nNow all of them use one window of whole calendar days, built with `Calendar`, so DST days (23 or 25 hours, or starting at 01:00) work too.\r\n\r\n- Bolus and TDD showed 0 in Day view when opened, same cause as #1181 in Meals. Windows now start at midnight, so the #1181 workaround is removed\r\n- Bolus Total in week, month and 90 days showed only one day's total. Now it's \"ø Total\", the sum of the daily averages above\r\n- Swiping moves one window back. Before it snapped to the start of a week or month, so windows didn't line up\r\n- Date labels are now consistent across all stats charts (\"Tue, Dec 9\" or \"Dec 3 – 9\")\r\n- Removed scroll debounce timers in Bolus, TDD and Meals, dummy chart marks, unused caches and unused `ShapeModel` and `ChartData`\r\n- Added tests\r\n\r\nThis is the first of a few PRs to improve Stats. They will be smaller so they are easier to review than #1600 was.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1867",
+      "mergedAt": "2026-12-23T22:55:40Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1867,
+      "title": "Fix stats chart windows",
+      "body": "Stats charts worked out the visible range in different ways, so the header numbers and the date label did not always match the bars.\r\n\r\nNow all of them use one window of whole calendar days, built with `Calendar`, so DST days (23 or 25 hours, or starting at 01:00) work too.\r\n\r\n- Bolus and TDD showed 0 in Day view when opened, same cause as #1181 in Meals. Windows now start at midnight, so the #1181 workaround is removed\r\n- Bolus Total in week, month and 90 days showed only one day's total. Now it's \"ø Total\", the sum of the daily averages above\r\n- Swiping moves one window back. Before it snapped to the start of a week or month, so windows didn't line up\r\n- Date labels are now consistent across all stats charts (\"Tue, Dec 9\" or \"Dec 3 – 9\")\r\n- Removed scroll debounce timers in Bolus, TDD and Meals, dummy chart marks, unused caches and unused `ShapeModel` and `ChartData`\r\n- Added tests\r\n\r\nThis is the first of a few PRs to improve Stats. They will be smaller so they are easier to review than #1600 was.\r\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1867",
+      "mergedAt": "2026-12-23T22:55:40Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1872,
+      "title": "Treatments: chart fixes",
+      "body": "# Treatments: chart fixes\n\nPart 1 of the split you asked for. This PR is now limited to the chart, and the branch was rebuilt on current `dev`. Entering a meal is in #1928.\n\n## Fixed\n- Forecast lines and the forecast cone stop at the top of the chart instead of drawing over the pills.\n- Selection dots were drawn far above the chart in mmol/L, because they used the mg/dL value on a mmol/L axis.\n- The cone was converted to mmol/L twice where its minimum and maximum are the same.\n- Readings older than the chart's time window were drawn past the left edge.\n- The first card started right under the navigation bar, so the header blur was already visible before scrolling. The list now keeps its top safe area. This replaces the fixed 35 pt top margin that was added for the iPhone Duo.\n\n## Changed\n- Larger pill and axis text. The pills step down in size where they don't fit.\n- Less empty space around the chart, with fixed row insets.\n- No small squares next to the y-axis values.\n- VoiceOver reads the eventual glucose with its label and unit.\n\n## After the review\n- The new selection (press and hold, readout in place of the pills) is dropped. The existing popover stays as it is in `dev`, only its dots are fixed for mmol/L.\n- The legend for the forecast lines stays.\n- All bolus changes, including \"Update Bolus Automatically\", are removed from this PR.\n\n## Testing\n- [x] Build and run on this branch\n- [x] Forecast as lines and as cone, in mg/dL and mmol/L\n- [x] Select a reading in mmol/L\n- [x] Largest standard text size with Bold Text on a small iPhone\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1872",
+      "mergedAt": "2026-12-23T22:57:17Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1872,
+      "title": "Treatments: chart fixes",
+      "body": "# Treatments: chart fixes\n\nPart 1 of the split you asked for. This PR is now limited to the chart, and the branch was rebuilt on current `dev`. Entering a meal is in #1928.\n\n## Fixed\n- Forecast lines and the forecast cone stop at the top of the chart instead of drawing over the pills.\n- Selection dots were drawn far above the chart in mmol/L, because they used the mg/dL value on a mmol/L axis.\n- The cone was converted to mmol/L twice where its minimum and maximum are the same.\n- Readings older than the chart's time window were drawn past the left edge.\n- The first card started right under the navigation bar, so the header blur was already visible before scrolling. The list now keeps its top safe area. This replaces the fixed 35 pt top margin that was added for the iPhone Duo.\n\n## Changed\n- Larger pill and axis text. The pills step down in size where they don't fit.\n- Less empty space around the chart, with fixed row insets.\n- No small squares next to the y-axis values.\n- VoiceOver reads the eventual glucose with its label and unit.\n\n## After the review\n- The new selection (press and hold, readout in place of the pills) is dropped. The existing popover stays as it is in `dev`, only its dots are fixed for mmol/L.\n- The legend for the forecast lines stays.\n- All bolus changes, including \"Update Bolus Automatically\", are removed from this PR.\n\n## Testing\n- [x] Build and run on this branch\n- [x] Forecast as lines and as cone, in mg/dL and mmol/L\n- [x] Select a reading in mmol/L\n- [x] Largest standard text size with Bold Text on a small iPhone\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1872",
+      "mergedAt": "2026-12-23T22:57:17Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1928,
+      "title": "Treatments: easier meal entry",
+      "body": "# Treatments: easier meal entry\n\nPart 2 of the split of #1872, which now only contains the chart fixes. The two PRs are independent of each other. Both contain the same fix for the list's top spacing and the chart's row insets.\n\n## Entering a meal\n- Tapping anywhere on the Carbs, Fat, Protein or Note row focuses its field.\n- Larger nutrient amounts and units.\n- The cursor always starts at the end of the number.\n- The note keeps its own full row and is part of the keyboard's previous / next navigation.\n- Carbs, Fat and Protein are each one VoiceOver element with name, amount and unit.\n\n## Layout\n- The first card no longer starts right under the navigation bar, so the header blur isn't visible before scrolling. This replaces the fixed 35 pt top margin that was added for the iPhone Duo.\n- Less empty space above and below the chart.\n\n## Not included\n- Nothing in the bolus section is changed, so #1918 and #1919 can go ahead there. The bolus row, the checkboxes, the treatment button and the bolus progress card are the same as in `dev`.\n- The one-tap reset for a custom time is dropped as requested; the time row is the same as in `dev`.\n- Note and time in one row, the bolus tiles and \"Update Bolus Automatically\" from the first version of #1872 are dropped.\n\n## Testing\nNot built or tested yet after the split.\n- [x] Build and run on this branch\n- [x] Previous / next navigation through all fields, with and without Fat and Protein\n- [x] VoiceOver on the Carbs, Fat and Protein rows\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1928",
+      "mergedAt": "2026-12-24T03:09:31Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1928,
+      "title": "Treatments: easier meal entry",
+      "body": "# Treatments: easier meal entry\n\nPart 2 of the split of #1872, which now only contains the chart fixes. The two PRs are independent of each other. Both contain the same fix for the list's top spacing and the chart's row insets.\n\n## Entering a meal\n- Tapping anywhere on the Carbs, Fat, Protein or Note row focuses its field.\n- Larger nutrient amounts and units.\n- The cursor always starts at the end of the number.\n- The note keeps its own full row and is part of the keyboard's previous / next navigation.\n- Carbs, Fat and Protein are each one VoiceOver element with name, amount and unit.\n\n## Layout\n- The first card no longer starts right under the navigation bar, so the header blur isn't visible before scrolling. This replaces the fixed 35 pt top margin that was added for the iPhone Duo.\n- Less empty space above and below the chart.\n\n## Not included\n- Nothing in the bolus section is changed, so #1918 and #1919 can go ahead there. The bolus row, the checkboxes, the treatment button and the bolus progress card are the same as in `dev`.\n- The one-tap reset for a custom time is dropped as requested; the time row is the same as in `dev`.\n- Note and time in one row, the bolus tiles and \"Update Bolus Automatically\" from the first version of #1872 are dropped.\n\n## Testing\nNot built or tested yet after the split.\n- [x] Build and run on this branch\n- [x] Previous / next navigation through all fields, with and without Fat and Protein\n- [x] VoiceOver on the Carbs, Fat and Protein rows\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1928",
+      "mergedAt": "2026-12-24T03:09:31Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1922,
+      "title": "Fix bolus increment sync when adding or removing a pump",
+      "body": "Fixes #1921\n\n`DeviceDataManager` saved the new bolus increment directly to storage. The active settings kept the previous value, so saving the insulin curve could overwrite the new increment. Removing a pump could leave the two values out of sync in the other direction.\n\nThis change updates `settingsManager.preferences` in both places. The existing settings manager saves the change and notifies observers. The pump driver and rounding rules are unchanged.\n\n## Regression test\n\nThe first commit adds a simulator test using MockKit and in-memory preferences. It checks the active and saved values before setup, after attaching a pump with Omnipod increments, after saving the insulin curve and after removal.\n\n## Verification\n\nI ran the test on Trio v1.1.0 with Xcode 27.3 and an iOS 18.5 simulator. Both files were identical on `dev` when I prepared this PR.\n\n- Before the fix, three checks failed during setup and the curve update.\n- With only the setup change, one check failed after removal.\n- With both changes, all 42 tests in `PumpEventFinalizationTests` passed. The focused test passed again on the same simulator.\n\nI used synthetic data. No physical pump was involved.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1922",
+      "mergedAt": "2026-12-23T09:38:23Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1922,
+      "title": "Fix bolus increment sync when adding or removing a pump",
+      "body": "Fixes #1921\n\n`DeviceDataManager` saved the new bolus increment directly to storage. The active settings kept the previous value, so saving the insulin curve could overwrite the new increment. Removing a pump could leave the two values out of sync in the other direction.\n\nThis change updates `settingsManager.preferences` in both places. The existing settings manager saves the change and notifies observers. The pump driver and rounding rules are unchanged.\n\n## Regression test\n\nThe first commit adds a simulator test using MockKit and in-memory preferences. It checks the active and saved values before setup, after attaching a pump with Omnipod increments, after saving the insulin curve and after removal.\n\n## Verification\n\nI ran the test on Trio v1.1.0 with Xcode 27.3 and an iOS 18.5 simulator. Both files were identical on `dev` when I prepared this PR.\n\n- Before the fix, three checks failed during setup and the curve update.\n- With only the setup change, one check failed after removal.\n- With both changes, all 42 tests in `PumpEventFinalizationTests` passed. The focused test passed again on the same simulator.\n\nI used synthetic data. No physical pump was involved.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1922",
+      "mergedAt": "2026-12-23T09:38:23Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1924,
+      "title": "Browser build: use Xcode 27.2",
+      "body": "Apps built with the iOS 27.1 SDK or later use the full iPhone Duo display. Xcode 27.0 builds stop short of the status bar area. 27.2 matches the app unit tests.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1924",
+      "mergedAt": "2026-12-23T09:38:52Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1924,
+      "title": "Browser build: use Xcode 27.2",
+      "body": "Apps built with the iOS 27.1 SDK or later use the full iPhone Duo display. Xcode 27.0 builds stop short of the status bar area. 27.2 matches the app unit tests.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1924",
+      "mergedAt": "2026-12-23T09:38:52Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1933,
+      "title": "Set minimum versions and remove old availability checks",
+      "body": "## Summary\n\nTrio's minimum versions are now documented as iOS 17.6, watchOS 10.6 and Xcode 26. The deployment targets don't change, so no supported device loses support.\n\nWith those minimums, a number of availability checks are always true. This PR removes them, along with the fallback code that could no longer run.\n\nThe matching documentation update is nightscout/trio-docs#280.\n\n## Changes\n\nOne commit per part:\n\n- **README:** new Requirements section above the download instructions.\n- **iOS 17.0 and older:** removed the availability checks and their unreachable fallbacks.\n- **AlarmKit:** removed the `canImport(AlarmKit)` checks, since the iOS SDK in Xcode 26 always includes it. These files are only in iOS targets.\n- **Swift version:** removed the `swift(>=4.2)` and `swift(>=5.9)` checks, since Xcode 26.0 has Swift 6.2.\n\nAll checks for iOS 18 and later stay, including the iOS 26 checks and the fallbacks for older versions. No submodules are changed.\n\n## Please review closely\n\nCritical alerts and the meal-time reminder, because they use the AlarmKit code. Most of that diff is re-indentation, so it is easier to read with whitespace hidden.\n\nThis conflicts with #1909 in `MealTimeReminderWidget.swift`, over indentation only. The `compiler(>=6.4)` checks in that PR should stay.\n\n## Testing\n\nBuilt with Xcode 27.3. Unit tests pass on the iOS 18.0 and 27.3 simulators.\n\nTried by hand in the simulator, with simulated glucose:\n\n| | iOS 18.0 (fallback) | iOS 27.3 (AlarmKit) |\n|---|---|---|\n| Meal-time reminder | Works, app open | Works, phone locked: countdown and alarm |\n| Critical alert (urgent low) | Works, app open | Works, app open: alarm starts, then stops after its burst |\n\nOn iOS 27.3, alarm access had to be turned on in Settings. The simulator refuses the permission request without showing a prompt, and does the same on `dev`.\n\nNot tested:\n\n- Xcode 26\n- iOS 17.6 (Apple has no 17.6 simulator)\n- A real iPhone, including alarm sound with silent mode or a Focus on\n\nThe unit tests sometimes crash with `Unable to load persistent stores` for `DeviceLog.sqlite`. This also happens on `dev` without these changes.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1933",
+      "mergedAt": "2026-12-24T03:37:59Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1933,
+      "title": "Set minimum versions and remove old availability checks",
+      "body": "## Summary\n\nTrio's minimum versions are now documented as iOS 17.6, watchOS 10.6 and Xcode 26. The deployment targets don't change, so no supported device loses support.\n\nWith those minimums, a number of availability checks are always true. This PR removes them, along with the fallback code that could no longer run.\n\nThe matching documentation update is nightscout/trio-docs#280.\n\n## Changes\n\nOne commit per part:\n\n- **README:** new Requirements section above the download instructions.\n- **iOS 17.0 and older:** removed the availability checks and their unreachable fallbacks.\n- **AlarmKit:** removed the `canImport(AlarmKit)` checks, since the iOS SDK in Xcode 26 always includes it. These files are only in iOS targets.\n- **Swift version:** removed the `swift(>=4.2)` and `swift(>=5.9)` checks, since Xcode 26.0 has Swift 6.2.\n\nAll checks for iOS 18 and later stay, including the iOS 26 checks and the fallbacks for older versions. No submodules are changed.\n\n## Please review closely\n\nCritical alerts and the meal-time reminder, because they use the AlarmKit code. Most of that diff is re-indentation, so it is easier to read with whitespace hidden.\n\nThis conflicts with #1909 in `MealTimeReminderWidget.swift`, over indentation only. The `compiler(>=6.4)` checks in that PR should stay.\n\n## Testing\n\nBuilt with Xcode 27.3. Unit tests pass on the iOS 18.0 and 27.3 simulators.\n\nTried by hand in the simulator, with simulated glucose:\n\n| | iOS 18.0 (fallback) | iOS 27.3 (AlarmKit) |\n|---|---|---|\n| Meal-time reminder | Works, app open | Works, phone locked: countdown and alarm |\n| Critical alert (urgent low) | Works, app open | Works, app open: alarm starts, then stops after its burst |\n\nOn iOS 27.3, alarm access had to be turned on in Settings. The simulator refuses the permission request without showing a prompt, and does the same on `dev`.\n\nNot tested:\n\n- Xcode 26\n- iOS 17.6 (Apple has no 17.6 simulator)\n- A real iPhone, including alarm sound with silent mode or a Focus on\n\nThe unit tests sometimes crash with `Unable to load persistent stores` for `DeviceLog.sqlite`. This also happens on `dev` without these changes.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1933",
+      "mergedAt": "2026-12-24T03:37:59Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1934,
+      "title": "Fix Treatments Forecast Cone Crash",
+      "body": "## Summary\r\n\r\nFixes a crash in the treatments view (#1935), reported when quickly typing a bolus amount right after opening it. Regression from #1928.\r\n\r\n`drawForecastsCone()` takes `count` from the forecast arrays up front, but Charts runs the `ForEach` closure later, and that closure read `state.minForecast[index]` / `state.maxForecast[index]` live. Typing a bolus amount starts a new forecast simulation. If its result is shorter than the forecast being drawn, the index is out of range. The per-index bounds check that covered this before was dropped in #1928.\r\n\r\n## Changes\r\n\r\n- `ForecastChart`: copy `minForecast` and `maxForecast` before taking `count`, and read the copies in the closure, so count and data always match.\r\n\r\nOnly the cone display is affected; the lines display doesn't index into live state.\r\n\r\n## Testing\r\n\r\n- App builds for the iOS Simulator.\r\n- Reproduced the pattern in a small standalone Charts program: reading live state traps with \"Index out of range\", reading the copy renders.\r\n- The crash log shows a trap in Trio code called from Charts during layout, which fits. It isn't symbolicated, so the exact line is inferred.\r\n- Not run: reproduction in the app, unit tests, on-device check. To verify: set the forecast display to cone, open the treatments view, and quickly type a bolus amount.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1934",
+      "mergedAt": "2026-12-24T06:12:34Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1934,
+      "title": "Fix Treatments Forecast Cone Crash",
+      "body": "## Summary\r\n\r\nFixes a crash in the treatments view (#1935), reported when quickly typing a bolus amount right after opening it. Regression from #1928.\r\n\r\n`drawForecastsCone()` takes `count` from the forecast arrays up front, but Charts runs the `ForEach` closure later, and that closure read `state.minForecast[index]` / `state.maxForecast[index]` live. Typing a bolus amount starts a new forecast simulation. If its result is shorter than the forecast being drawn, the index is out of range. The per-index bounds check that covered this before was dropped in #1928.\r\n\r\n## Changes\r\n\r\n- `ForecastChart`: copy `minForecast` and `maxForecast` before taking `count`, and read the copies in the closure, so count and data always match.\r\n\r\nOnly the cone display is affected; the lines display doesn't index into live state.\r\n\r\n## Testing\r\n\r\n- App builds for the iOS Simulator.\r\n- Reproduced the pattern in a small standalone Charts program: reading live state traps with \"Index out of range\", reading the copy renders.\r\n- The crash log shows a trap in Trio code called from Charts during layout, which fits. It isn't symbolicated, so the exact line is inferred.\r\n- Not run: reproduction in the app, unit tests, on-device check. To verify: set the forecast display to cone, open the treatments view, and quickly type a bolus amount.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1934",
+      "mergedAt": "2026-12-24T06:12:34Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "74c04a3896a2a6b1f29573b67bf13acdb9ca1073",
+      "subject": "Add Harmonize lint-rule plumbing and run it in CI",
+      "author": "Claude",
+      "authoredAt": "2026-10-18T16:53:08Z"
+    },
+    {
+      "sha": "d32e33163990e90120572ce2be401b08422f5331",
+      "subject": "Fix stats chart windows",
+      "author": "Luka Zivkovic",
+      "authoredAt": "2026-12-09T16:43:29+01:00"
+    },
+    {
+      "sha": "261e725aaf97fba31f72220b7e1b3841872d669f",
+      "subject": "Treatments chart: forecasts and readings stay inside the chart, larger text, less empty space",
+      "author": "ejm0",
+      "authoredAt": "2026-12-19T21:04:08+01:00"
+    },
+    {
+      "sha": "0f354c604ab3375417aa66cc9fff1e45d9e80b88",
+      "subject": "Treatments: easier meal entry",
+      "author": "ejm0",
+      "authoredAt": "2026-12-19T21:04:08+01:00"
+    },
+    {
+      "sha": "f3124bef5c57d6a3ff77f90d4b14eb5bf3897515",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into fix/stats-visible-window",
+      "author": "Luka Zivkovic",
+      "authoredAt": "2026-12-20T15:56:53+01:00"
+    },
+    {
+      "sha": "f3470ad609b086d72651c90f898cdb2fef494490",
+      "subject": "Merge branch 'dev' into fix/stats-visible-window",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-22T01:17:11-07:00"
+    },
+    {
+      "sha": "523f2f2033aeba800de01a8215bb7ffe7760ca24",
+      "subject": "Test the bolus increment across Omnipod setup and removal",
+      "author": "biesbjerg",
+      "authoredAt": "2026-12-22T13:51:14+01:00"
+    },
+    {
+      "sha": "13f6211ea0159a3619c31f8031bd2ada0afba2a5",
+      "subject": "Keep the active and saved bolus increments in sync when the pump changes",
+      "author": "biesbjerg",
+      "authoredAt": "2026-12-22T13:51:16+01:00"
+    },
+    {
+      "sha": "8461c4ebbd9c4c5f71c5ea5a6eec25d19b3e0011",
+      "subject": "Browser build: use Xcode 27.2",
+      "author": "Mike Plante",
+      "authoredAt": "2026-12-22T11:45:43-05:00"
+    },
+    {
+      "sha": "6699a7414e6dc593e4c659e1f6e4d26463a17392",
+      "subject": "Merge pull request #1922 from biesbjerg/fix/sync-pump-bolus-increment",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T02:38:22-07:00"
+    },
+    {
+      "sha": "6268ef6080250997ee27db5970a8ffbd4d7dbb7b",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.6 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-23T09:38:38Z"
+    },
+    {
+      "sha": "c21f646abfa23b8b4fd2ce718c77922b49c3c8bd",
+      "subject": "Merge pull request #1924 from MikePlante1/ci/browser-build-xcode-27.2",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T02:38:51-07:00"
+    },
+    {
+      "sha": "4ae08c28c62295b228c697eae3ced8d3a9f8576f",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.7 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-23T09:39:07Z"
+    },
+    {
+      "sha": "37c43c38dcec43da6b9b67c267a478edfffc6ed6",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into feat/treatments-chart-fixes",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T15:44:26+01:00"
+    },
+    {
+      "sha": "c5258add45d54badd48fffc3432928e9972c79b4",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into feat/treatments-meal-entry",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T15:44:36+01:00"
+    },
+    {
+      "sha": "3f29a5395e60a57b8dcf319df0329e1f44ac619f",
+      "subject": "Treatments: time reset, one checkbox row, slimmer bolus progress card, tighter spacing",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T15:59:53+01:00"
+    },
+    {
+      "sha": "6c1cc2bd1a2566023655781fdb6c58151c6bc2dc",
+      "subject": "Treatments chart: selection dots in mmol/L, first card below the navigation bar",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T15:59:56+01:00"
+    },
+    {
+      "sha": "70b979b115f49858199646cbf10f7d4885b71ac4",
+      "subject": "Treatments: leave the bolus section as it is in dev",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T16:17:36+01:00"
+    },
+    {
+      "sha": "230c68b6aabb8a647f73852eb80dbd3b6186af2f",
+      "subject": "Treatments chart: apply SwiftFormat",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T16:46:39+01:00"
+    },
+    {
+      "sha": "27806fe0ac62e88055273706023c223e9dcfee4c",
+      "subject": "Treatments: drop the one-tap time reset",
+      "author": "ejm0",
+      "authoredAt": "2026-12-23T23:04:06+01:00"
+    },
+    {
+      "sha": "02faadea1f960331cf1b1ec83b27235b3ef1a1e0",
+      "subject": "Merge pull request #1867 from lolzivkovic/fix/stats-visible-window",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T15:55:39-07:00"
+    },
+    {
+      "sha": "59a9e3ec3cebe7610fc97bf79c5b519fc9f4e02b",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.8 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-23T22:56:05Z"
+    },
+    {
+      "sha": "2d58379dc4f7fa7ecdf5d9d564bc8fd335d20c6a",
+      "subject": "Merge pull request #1872 from EJM0/feat/treatmentview-fixes",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T15:57:16-07:00"
+    },
+    {
+      "sha": "7ec540372f31f6a6e3a9cfb7833d19dfe23445ec",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.9 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-23T22:57:32Z"
+    },
+    {
+      "sha": "51929ee8180985bc47d368b8e85dccbfb66530c2",
+      "subject": "docs(readme): add minimum iOS, watchOS and Xcode versions",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T00:59:22+01:00"
+    },
+    {
+      "sha": "d3a2f70cf3244a48022d78616e3b89e171a65ab4",
+      "subject": "refactor(availability): remove checks for iOS 17.0 and older",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T00:59:23+01:00"
+    },
+    {
+      "sha": "59426fef343102d596216787e84a124e1d6eb5ce",
+      "subject": "refactor(alarmkit): remove canImport(AlarmKit) checks",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T00:59:23+01:00"
+    },
+    {
+      "sha": "476f574a68032dc181e3bfe60a38718ec68de988",
+      "subject": "refactor(availability): remove redundant Swift version checks",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T01:09:09+01:00"
+    },
+    {
+      "sha": "63b48fc1f9958104d417e81f10f6d16cf382b325",
+      "subject": "Merge pull request #1928 from EJM0/feat/treatments-meal-entry",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T20:09:30-07:00"
+    },
+    {
+      "sha": "e2d288628b4b4bc19bc2e0c6f1e6b9f3cebbea4e",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.10 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T03:09:44Z"
+    },
+    {
+      "sha": "92f5b9ffbe7b2e338e1650a8bb3d8a3d95491ec6",
+      "subject": "Merge pull request #1933 from ETolboom/refactor/minimum-versions",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T20:37:58-07:00"
+    },
+    {
+      "sha": "0a9acca239a15b45d8c86a0601d503112fa1e4dd",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.11 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T03:40:16Z"
+    },
+    {
+      "sha": "7a482be3b726295b93f08f3643601de1c361d12b",
+      "subject": "Merge branch 'dev' into claude/busy-babbage-7qc8b6",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-23T23:13:39-05:00"
+    },
+    {
+      "sha": "7d4c55cc6bd232bc517b198349ea24f7096a0d30",
+      "subject": "Fix Harmonize CI after merging dev",
+      "author": "James Woglom",
+      "authoredAt": "2026-12-24T04:35:21Z"
+    },
+    {
+      "sha": "513b32c4a79665d71c34a14f2955429c6fda8a77",
+      "subject": "Fix treatments forecast cone index crash",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-23T22:25:27-07:00"
+    },
+    {
+      "sha": "f15ac8035bd38ef2f24542423fd276e593b85920",
+      "subject": "Merge pull request #1647 from jwoglom/claude/busy-babbage-7qc8b6",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T22:26:48-07:00"
+    },
+    {
+      "sha": "716886ccb44d45257c267db8bc777af90b80ae5a",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.12 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T05:27:04Z"
+    },
+    {
+      "sha": "241b115a85f3c3a4e2c9b25fa2c707018f16e224",
+      "subject": "Merge pull request #1934 from dnzxy/fix/treatments-forecast-crash",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-23T23:12:34-07:00"
+    },
+    {
+      "sha": "fe09aacad6f076ab2754649cd434f305b5eb7927",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.13 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T06:13:47Z"
+    },
+    {
+      "sha": "b4f95cf4887ffb41cb7c2914dc8504d2533779dd",
+      "subject": "Merge remote-tracking branch 'upstream/dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-24T01:03:35-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": ".github/workflows/build_trio.yml"
+    },
+    {
+      "status": "M",
+      "path": ".github/workflows/unit_tests.yml"
+    },
+    {
+      "status": "A",
+      "path": ".harmonize.yaml"
+    },
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/Package.resolved"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/Package.swift"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/README.md"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/Tests/HarmonizeRulesTests/Meta/RulesSelfExplain.swift"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/Tests/HarmonizeRulesTests/Meta/ScopesCoverTheProject.swift"
+    },
+    {
+      "status": "A",
+      "path": "HarmonizeRules/Tests/HarmonizeRulesTests/TrioHarmonize.swift"
+    },
+    {
+      "status": "M",
+      "path": "LiveActivity/LiveActivity.swift"
+    },
+    {
+      "status": "M",
+      "path": "LiveActivity/LiveActivityBundle.swift"
+    },
+    {
+      "status": "M",
+      "path": "LiveActivity/Views/MealTimeReminderWidget.swift"
+    },
+    {
+      "status": "M",
+      "path": "README.md"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch Complication/TrioWatchComplication.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/DeviceDataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Application/TrioApp.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Assemblies/ServiceAssembly.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/UIHostingController+KeyboardSafeArea.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Models/AlertEntry.swift"
+    },
+    {
+      "status": "D",
+      "path": "Trio/Sources/Models/Charts.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/CalendarEventSettings/View/CalendarEventSettingsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/LiveActivitySettings/View/LiveActivitySettingsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Settings/View/Subviews/NotificationsView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/BolusStatsSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/GlucoseStatsSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/MealStatsSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel+Setup/TDDSetup.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/StatStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/StatChartUtils.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/Modules/Stat/View/StatsTimeInterval+Chart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Glucose/GlucoseDailyDistributionChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Glucose/GlucoseDailyPercentileChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Insulin/BolusStatsView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Insulin/TotalDailyDoseChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Stat/View/ViewElements/Meal/MealStatsView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Treatments/View/ForecastChart.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Treatments/View/TreatmentsRootView.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/CriticalAlertAlarmScheduler.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Calendar/CalendarManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/LiveActivity/Data/DataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/LiveActivity/LiveActivityManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/LiveActivity/MealTimeReminderMetadata.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/MealTimeReminder/MealTimeReminderService.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Storage/Disk/Disk+UIImage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Storage/Disk/Disk+VolumeInformation.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Storage/Disk/Disk+[UIImage].swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/BaseIntentsRequest.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/LiveActivity/RestartLiveActivityIntent.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/LiveActivity/RestartLiveActivityIntentRequest.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/Override/OverridePresetsIntentRequest.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/State/ListStateIntent.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Shortcuts/Treatments/OpenTreatmentsIntent.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Views/TextFieldWithToolBar.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/ContainerResolutionTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventFinalizationTests.swift"
+    },
+    {
+      "status": "A",
+      "path": "TrioTests/StatsTimeIntervalWindowTests.swift"
+    }
+  ]
+}

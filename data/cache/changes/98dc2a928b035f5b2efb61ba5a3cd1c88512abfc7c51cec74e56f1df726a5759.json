@@ -1,0 +1,22 @@
+{
+  "inputHash": "8a50a32e9c96ffbeeb71eb02640a29851e284e0a13965c4340330c4e021669f5",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1867",
+    "title": "Stats charts now use whole-day windows",
+    "changes": [
+      "Stats charts now use whole calendar-day windows so headers, bars and labels match.",
+      "Date labels are consistent; swiping moves one window; multi-day bolus shows 'ø Total' average."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1867",
+      "diff:98dc2a928b03"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

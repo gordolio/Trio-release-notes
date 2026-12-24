@@ -1,0 +1,22 @@
+{
+  "inputHash": "c7913b7b86809546193f6b15a9c9899cb2bead8601faa2ac9a9fee634fd76fe3",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1922",
+    "title": "Bolus increment stays consistent when pumps change",
+    "changes": [
+      "Adding or removing a pump no longer causes your bolus increment value to be lost or overwritten.",
+      "You should no longer see unexpected changes to the bolus increment after attaching or removing a pump."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1922",
+      "diff:bd1aabebbfe3"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

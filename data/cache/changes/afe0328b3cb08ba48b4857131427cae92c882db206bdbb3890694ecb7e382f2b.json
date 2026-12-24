@@ -1,0 +1,22 @@
+{
+  "inputHash": "4d9b0ee1c93fb6d0240a3faa6a304736849400b9249402e848fd1540a5e3b81e",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1928",
+    "title": "Easier meal entry and tighter layout",
+    "changes": [
+      "Tapping any Carbs, Fat, Protein, Note, or Bolus row focuses its field and the cursor starts at the end.",
+      "VoiceOver groups nutrient rows; layout spacing is tightened so the header blur won't show before scrolling."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1928",
+      "diff:afe0328b3cb0"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

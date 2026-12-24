@@ -1,0 +1,23 @@
+{
+  "inputHash": "703bcf71718b2f0f2cf85285032d608aa7b04bbdf5160652fe4e14c5c948cc0b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1647",
+    "title": "Add automated code-convention checks",
+    "changes": [
+      "Adds automated code-convention linting and a CI job to run those checks.",
+      "App users will not notice any change."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1647",
+      "commit:74c04a3896a2",
+      "diff:bb502198a0d5"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

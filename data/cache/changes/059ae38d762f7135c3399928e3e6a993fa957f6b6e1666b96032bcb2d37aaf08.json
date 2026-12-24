@@ -1,0 +1,22 @@
+{
+  "inputHash": "d234e1f69c0276836707e0272bf95f839484877cd6ed0f32d2c80c7e9bc0d233",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1872",
+    "title": "Treatments chart visual fixes",
+    "changes": [
+      "Forecast cone and lines now stop at the top and no longer draw over the glucose pills.",
+      "Selection dots, older readings, spacing, and pill/axis text were corrected for clearer display."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:gordolio/Trio#1872",
+      "diff:059ae38d762f"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

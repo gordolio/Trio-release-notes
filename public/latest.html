@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build 26c3bdb</title>
+  <title>Trio Build b4f95cf</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,12 +16,19 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build 26c3bdb</h1>
-    <p>Built 2026-12-23T04:13:09.000Z from <code>f68c7eb..26c3bdb</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Allow 0 g carb entries through remote treatment guard</h3><ul><li>Remote commands are no longer blocked by 0 g carb entries recorded without an ID.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1917" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build b4f95cf</h1>
+    <p>Built 2026-12-24T07:29:16.000Z from <code>26c3bdb..b4f95cf</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Fix crash when drawing treatments forecast cone</h3><ul><li>Forecast cone drawing no longer crashes when typing a bolus quickly.</li><li>Cone-style forecasts now render reliably in Treatments; line-style forecasts were unaffected.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1934" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Bolus increment stays consistent when pumps change</h3><ul><li>Adding or removing a pump no longer causes your bolus increment value to be lost or overwritten.</li><li>You should no longer see unexpected changes to the bolus increment after attaching or removing a pump.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1922" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Easier meal entry and tighter layout</h3><ul><li>Tapping any Carbs, Fat, Protein, Note, or Bolus row focuses its field and the cursor starts at the end.</li><li>VoiceOver groups nutrient rows; layout spacing is tightened so the header blur won&#39;t show before scrolling.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1928" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Stats charts now use whole-day windows</h3><ul><li>Stats charts now use whole calendar-day windows so headers, bars and labels match.</li><li>Date labels are consistent; swiping moves one window; multi-day bolus shows &#39;ø Total&#39; average.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1867" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Treatments chart visual fixes</h3><ul><li>Forecast cone and lines now stop at the top and no longer draw over the glucose pills.</li><li>Selection dots, older readings, spacing, and pill/axis text were corrected for clearer display.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1872" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Alerting and Safety Changes</h2><article><h3>Update minimum OS and enable newer alarm features</h3><ul><li>App requirements now state iOS 17.6, watchOS 10.6 and Xcode 26.</li><li>Meal-time reminders and critical alerts can use newer iOS alarm features on supported devices.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1933" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Add automated code-convention checks</h3><ul><li>Adds automated code-convention linting and a CI job to run those checks.</li><li>App users will not notice any change.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1647" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Use Xcode 27.2 for browser build</h3><ul><li>Browser build now uses Xcode 27.2.</li><li>Browser builds should display properly on iPhone Duo screens instead of stopping short.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1924" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/51240588444">Source workflow 51240588444</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/51532673379">Source workflow 51532673379</a></p>
   </footer>
 </body>
 </html>

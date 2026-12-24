@@ -1,0 +1,22 @@
+{
+  "inputHash": "0987f7f29eb6afc584f83796c8776cf797f1ac7ae90869f9e8534df8899dc58e",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1933",
+    "title": "Update minimum OS and enable newer alarm features",
+    "changes": [
+      "App requirements now state iOS 17.6, watchOS 10.6 and Xcode 26.",
+      "Meal-time reminders and critical alerts can use newer iOS alarm features on supported devices."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1933",
+      "diff:b0bf66c7029c"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
