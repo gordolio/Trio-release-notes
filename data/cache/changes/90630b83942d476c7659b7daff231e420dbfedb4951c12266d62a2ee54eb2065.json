@@ -1,0 +1,22 @@
+{
+  "inputHash": "591c682ef09c52a701aecf9baeacf3706fca46e1770a5fb3367f8059c375ae6b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1940",
+    "title": "Stop flaky tests caused by a shared mock pump",
+    "changes": [
+      "Tests that sometimes failed because of a shared mock pump now run consistently.",
+      "You will not see any change in the app or in already paired pumps."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1940",
+      "commit:c995a40919a3"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

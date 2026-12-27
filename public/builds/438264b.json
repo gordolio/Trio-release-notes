@@ -1,0 +1,405 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 52029851833,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/52029851833",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "b4f95cf4887ffb41cb7c2914dc8504d2533779dd",
+    "currentBuiltSha": "438264b6426d9a6fe7d09a7cb6dfb51bd703f4b2",
+    "shortSha": "438264b",
+    "buildDate": "2026-12-27T00:37:34.000Z",
+    "generationDate": "2026-12-27T00:57:14.078Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1942",
+      "title": "Prevent lost watch log entries",
+      "changes": [
+        "Watch log files are stored in arrival order so no entries are skipped.",
+        "You will no longer see gaps in the watch log when multiple files arrive together."
+      ],
+      "category": "fixes",
+      "sourceIds": [
+        "pr:gordolio/Trio#1942",
+        "commit:b6f7bafd8fab"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1942"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:gordolio/Trio#1942",
+          "type": "pull-request",
+          "title": "gordolio/Trio#1942: Fix watch log entries lost when files arrive together",
+          "url": "https://github.com/nightscout/Trio/pull/1942"
+        },
+        {
+          "id": "commit:b6f7bafd8fab",
+          "type": "commit",
+          "title": "fix(watch): store received log files in the order they arrive",
+          "url": "https://github.com/gordolio/Trio/commit/b6f7bafd8fab6b8fe2b5908d44218bbcd65c8a9b"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": [
+        {
+          "changeId": "pr:nightscout/Trio#1913",
+          "title": "Run built tests and shut down simulator",
+          "changes": [
+            "CI now runs tests from the build's test manifest and shuts down the simulator.",
+            "This should make automated test runs more reliable and reduce delays."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1913",
+            "diff:99ac41edd2a3"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1913"
+          ],
+          "highlight": false,
+          "provenance": "internal",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1913",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1913: Run unit tests from the built `.xctestrun` and shut down the simulator after testing",
+              "url": "https://github.com/nightscout/Trio/pull/1913"
+            },
+            {
+              "id": "diff:99ac41edd2a3",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1913",
+              "url": "https://github.com/gordolio/Trio/compare/ac8a865124ca9e3bf7d342587dc8b0fa942fde5f...27d95223686622f98ed34e7cb9fea6fa6d50d9f5"
+            }
+          ]
+        },
+        {
+          "changeId": "pr:nightscout/Trio#1939",
+          "title": "Fix intermittent device log crash in tests",
+          "changes": [
+            "This fixes intermittent unit-test crashes caused by device log file conflicts."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1939",
+            "commit:70783cae4805",
+            "diff:24e1f3857eed"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1939"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1939",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1939: Fix intermittent device log crash in unit tests",
+              "url": "https://github.com/nightscout/Trio/pull/1939"
+            },
+            {
+              "id": "commit:70783cae4805",
+              "type": "commit",
+              "title": "test(logging): keep the device log in memory in test containers",
+              "url": "https://github.com/gordolio/Trio/commit/70783cae4805cb4c3ec934710513ec7717451e76"
+            },
+            {
+              "id": "diff:24e1f3857eed",
+              "type": "diff",
+              "title": "Diff for pr:nightscout/Trio#1939",
+              "url": "https://github.com/gordolio/Trio/compare/fe09aacad6f076ab2754649cd434f305b5eb7927...5dc119575428b69fdef77c18072c1c8d7c3451cc"
+            }
+          ]
+        },
+        {
+          "changeId": "pr:nightscout/Trio#1940",
+          "title": "Stop flaky tests caused by a shared mock pump",
+          "changes": [
+            "Tests that sometimes failed because of a shared mock pump now run consistently.",
+            "You will not see any change in the app or in already paired pumps."
+          ],
+          "category": "internal-and-build-system",
+          "sourceIds": [
+            "pr:nightscout/Trio#1940",
+            "commit:c995a40919a3"
+          ],
+          "confidence": "high",
+          "humanReviewRequired": false,
+          "changeIds": [
+            "pr:nightscout/Trio#1940"
+          ],
+          "highlight": false,
+          "provenance": "upstream",
+          "sources": [
+            {
+              "id": "pr:nightscout/Trio#1940",
+              "type": "pull-request",
+              "title": "nightscout/Trio#1940: Fix intermittent remote treatment guard test failures",
+              "url": "https://github.com/nightscout/Trio/pull/1940"
+            },
+            {
+              "id": "commit:c995a40919a3",
+              "type": "commit",
+              "title": "test(pump): give the Omnipod test its own pump state file",
+              "url": "https://github.com/gordolio/Trio/commit/c995a40919a3bd5de04ec0bee3e1bb8e28529e06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1913,
+      "title": "Run unit tests from the built `.xctestrun` and shut down the simulator after testing",
+      "body": "The test results support #1912’s switch to iOS 27.2, now merged into `dev`. Its [rebased upstream job](https://github.com/nightscout/Trio/actions/runs/50684070212/job/156396059940) passed all 1,456 tests in 32m 32s on a cold cache. This follow-up skips a second package resolution and shuts down the simulator immediately after testing.\n\nThe strongest evidence is for the iOS 27.2 simulator. All 20 earlier fork attempts on that runtime finished the suite. Fifteen passed and five hit only the four fixtures fixed in #1906. In two paired trials with Xcode 27.0 the test step took 6m 18s and 6m 17s on iOS 27.2, versus 8m 11s and 11m 16s on iOS 27.0. All 20 used `-xctestrun` and 19 used Xcode 27.0, so these trials don’t establish that the Xcode upgrade itself is necessary.\n\n## What this adds\n\n#1906 moved boot after the build. On [`xcode-27` image `20261216.0451.1`](https://github.com/actions/runner-images/issues/15553), `test-without-building` still resolves packages a second time when given a workspace and scheme. That took 37 seconds on [dev after #1906](https://github.com/nightscout/Trio/actions/runs/50683838384/job/156395335274) and 56 seconds on #1912. In [an earlier #1906 run](https://github.com/nightscout/Trio/actions/runs/50639831730/job/156257365817), `Resolve Package Graph` was the last progress message for 27 minutes until timeout. Uploading the log and writing the summary then took another 109 minutes combined.\n\n- Remove cached Trio Tests simulator manifests, then require exactly one `.xctestrun` from this build. Run it by UDID with parallel testing off and the Berlin time zone preserved for parity tests.\n- Run `simctl shutdown all` even on failure, ahead of reporting and artifact uploads. A shutdown error emits a warning. The test result still comes from `xcodebuild`.\n\nThis preserves #1912’s toolchain, runtime, diagnostics, timeouts and workflow triggers.\n\n## Validation\n\n[The upstream dispatcher](https://github.com/nightscout/Trio/actions/runs/50688896647) skipped the tests for this workflow-only change. That run predates #1912’s change to the workflow filter. The fork runs below use the same patch on the new `dev` (`61f3f8dd3`), the #1912 head (`2168da6fb`) and pre-merge `dev` (`ac8a86512`). Times are minutes and seconds, excluding queue time.\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Patch on dev after #1912](https://github.com/manu-d6s/Trio/actions/runs/50693962104/job/156427368125) | 27.2 | cold | 7:55 | 9:27 | 33:14 | Pass |\n| [Patch on #1912](https://github.com/manu-d6s/Trio/actions/runs/50687871862/job/156408011412) | 27.2 | cold | 5:24 | 7:52 | 34:36 | Pass |\n| [Patch on pre-#1912 dev](https://github.com/manu-d6s/Trio/actions/runs/50687874367/job/156408019458) | 27.0 | — | 30:26 | 42:29 | 115:18 | Cancelled during reporting |\n\nBoth iOS 27.2 runs passed all 1,456 tests in 172 suites with no package resolution in the test step. Shutdown took 7 seconds on post-merge `dev` and 14 seconds on the #1912 head. The [unpatched merge run](https://github.com/nightscout/Trio/actions/runs/50692775244/job/156423680754) also passed, in 32m 17s. The measured benefit is removing the second package resolution and shutting down promptly. Total job time still varies.\n\nOn the previous iOS 27.0 configuration, the log shows the app launched but never reached the first test. The test step failed after 30m 26s and shutdown failed after 10m 23s. GitHub recorded the job as cancelled during the benchmark summary. The manifest alone did not prevent that stall.\n\n## 25 earlier fork attempts and six upstream comparisons\n\n“Tests” measures the `Run tests` step. “Simulator” spans boot through shutdown, including waits and service changes. When Xcode boots the device, timing starts with the test step. The simulator interval ends when the shutdown step finishes, including a timeout. A dash means the interval or cache state was unavailable. Cache refers to DerivedData. Each setup links to its run.\n\n### Upstream\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Old runner image, 1,423 tests](https://github.com/nightscout/Trio/actions/runs/49948479806/job/153954149072) | 27.0 | warm | 2:33 | — | 28:34 | Pass |\n| [#1906 before merge](https://github.com/nightscout/Trio/actions/runs/50639831730/job/156257365817) | 27.0 | warm | 31:21 | — | 169:00 | Timeout |\n| [#1912 before rebase](https://github.com/nightscout/Trio/actions/runs/50679199167/job/156380773028) | 27.2 | cold | 3:29 | — | 40:36 | 4 fixtures |\n| [dev after #1906](https://github.com/nightscout/Trio/actions/runs/50683838384/job/156395335274) | 27.0 | warm | 13:29 | — | 39:38 | Pass |\n| [#1912 after rebase](https://github.com/nightscout/Trio/actions/runs/50684070212/job/156396059940) | 27.2 | cold | 7:27 | — | 32:32 | Pass |\n| [dev after merging #1912](https://github.com/nightscout/Trio/actions/runs/50692775244/job/156423680754) | 27.2 | cold | 5:21 | — | 32:17 | Pass |\n\n### Fork\n\nThese runs used a temporary `ci-sim-*` push trigger and a temporary change to the repository guard. The 25 attempts below explored variants. The three exact-patch runs are listed separately above. The default setup from the first manifest run onward uses Xcode 27.0, iPhone 17, late boot and `-xctestrun`. The Xcode 27.2 trial, #1912 and post-merge `dev` use Xcode 27.2. Some runs sampled load and processes.\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Original workflow, boot before build](https://github.com/manu-d6s/Trio/actions/runs/50626937047/job/156216862823) | 27.0 | — | — | — | 60:07 | Runner lost |\n| [Late boot, workspace, no shutdown](https://github.com/manu-d6s/Trio/actions/runs/50626937069/job/156216863334) | 27.0 | cold | 14:14 | — | 43:53 | Pass |\n| [Manifest, dyld check, no shutdown](https://github.com/manu-d6s/Trio/actions/runs/50646171985/job/156277193271) | 27.0 | warm | 31:58 | — | 144:22 | Timeout |\n| [Manifest, dyld check, shutdown](https://github.com/manu-d6s/Trio/actions/runs/50661905097/job/156326354849) | 27.0 | cold | 8:11 | 10:51 | 34:40 | Pass |\n| [Manifest, dyld check, shutdown](https://github.com/manu-d6s/Trio/actions/runs/50661905246/job/156326355333) | 27.2 | cold | 6:18 | 7:32 | 38:01 | Pass |\n| [Repeat with disk sampling](https://github.com/manu-d6s/Trio/actions/runs/50666291502/job/156340088009) | 27.0 | warm | 11:16 | 13:06 | 27:18 | Pass |\n| [Repeat with disk sampling](https://github.com/manu-d6s/Trio/actions/runs/50666291432/job/156340087766) | 27.2 | warm | 6:17 | 7:33 | 19:45 | Pass |\n| [Fresh manifest, explicit boot](https://github.com/manu-d6s/Trio/actions/runs/50670065628/job/156351857194) | 27.2 | cold | 7:30 | 8:41 | 33:03 | Pass |\n| [New device](https://github.com/manu-d6s/Trio/actions/runs/50670973250/job/156354695640) | 27.2 | cold | 11:39 | 13:28 | 38:56 | 4 fixtures |\n| [Xcode 27.2](https://github.com/manu-d6s/Trio/actions/runs/50670973696/job/156354696582) | 27.2 | cold | 10:40 | 11:47 | 40:02 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670973889/job/156354697114) | 27.2 | cold | 10:36 | 11:54 | 35:19 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670974082/job/156354697962) | 27.2 | cold | 6:20 | 7:50 | 35:29 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670974214/job/156354698127) | 27.2 | cold | 6:54 | 8:23 | 32:41 | 4 fixtures |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50671076435/job/156355015907) | 27.2 | cold | 8:44 | 8:51 | 31:28 | Pass |\n| [Fresh manifest, quoted summary paths](https://github.com/manu-d6s/Trio/actions/runs/50672537356/attempts/1) | 27.2 | warm | 7:37 | 9:06 | 20:31 | Pass |\n| [Same commit, rerun](https://github.com/manu-d6s/Trio/actions/runs/50672537356/attempts/2) | 27.2 | cold | 3:31 | 4:38 | 20:47 | Pass |\n| [Explicit boot control](https://github.com/manu-d6s/Trio/actions/runs/50676159434/job/156371083918) | 27.2 | cold | 7:08 | 8:40 | 35:10 | Pass |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50676159451/job/156371084133) | 27.2 | cold | 7:56 | 8:01 | 34:33 | Pass |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50676159463/job/156371084022) | 27.2 | cold | 9:11 | 9:15 | 33:23 | Pass |\n| [Stop services after boot](https://github.com/manu-d6s/Trio/actions/runs/50680505487/job/156384746456) | 27.2 | cold | 3:21 | 9:59 | 37:46 | Pass |\n| [Host Spotlight off](https://github.com/manu-d6s/Trio/actions/runs/50680505612/job/156384746788) | 27.2 | cold | 8:52 | 10:42 | 37:31 | Pass |\n| [Stop services and host Spotlight off](https://github.com/manu-d6s/Trio/actions/runs/50680505883/job/156384747828) | 27.2 | cold | 1:58 | 7:52 | 33:03 | Pass |\n| [Stop services in parallel at boot](https://github.com/manu-d6s/Trio/actions/runs/50685116163/job/156399316137) | 27.2 | cold | 2:55 | 10:49 | 39:51 | Pass |\n| [Stop services in parallel at boot](https://github.com/manu-d6s/Trio/actions/runs/50685116230/job/156399316481) | 27.2 | cold | 2:15 | 6:09 | 32:52 | Pass |\n| [Wait five minutes after boot](https://github.com/manu-d6s/Trio/actions/runs/50685116269/job/156399316730) | 27.2 | cold | 3:29 | 10:22 | 31:58 | Pass |\n\nThe five fork runs marked “4 fixtures” completed all 1,456 tests and failed only the four golden comparisons fixed by #1906. The earlier #1912 run hit those same four comparisons. The initial runner loss was during the build. The earlier iOS 27.0 manifest timeout happened after the app launched.\n\nRun times vary with the runner and the cache. The service experiments measure both the time spent stopping services and the time spent running tests. This patch leaves the simulator services and host Spotlight settings alone.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1913",
+      "mergedAt": "2026-12-24T11:56:15Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1913,
+      "title": "Run unit tests from the built `.xctestrun` and shut down the simulator after testing",
+      "body": "The test results support #1912’s switch to iOS 27.2, now merged into `dev`. Its [rebased upstream job](https://github.com/nightscout/Trio/actions/runs/50684070212/job/156396059940) passed all 1,456 tests in 32m 32s on a cold cache. This follow-up skips a second package resolution and shuts down the simulator immediately after testing.\n\nThe strongest evidence is for the iOS 27.2 simulator. All 20 earlier fork attempts on that runtime finished the suite. Fifteen passed and five hit only the four fixtures fixed in #1906. In two paired trials with Xcode 27.0 the test step took 6m 18s and 6m 17s on iOS 27.2, versus 8m 11s and 11m 16s on iOS 27.0. All 20 used `-xctestrun` and 19 used Xcode 27.0, so these trials don’t establish that the Xcode upgrade itself is necessary.\n\n## What this adds\n\n#1906 moved boot after the build. On [`xcode-27` image `20261216.0451.1`](https://github.com/actions/runner-images/issues/15553), `test-without-building` still resolves packages a second time when given a workspace and scheme. That took 37 seconds on [dev after #1906](https://github.com/nightscout/Trio/actions/runs/50683838384/job/156395335274) and 56 seconds on #1912. In [an earlier #1906 run](https://github.com/nightscout/Trio/actions/runs/50639831730/job/156257365817), `Resolve Package Graph` was the last progress message for 27 minutes until timeout. Uploading the log and writing the summary then took another 109 minutes combined.\n\n- Remove cached Trio Tests simulator manifests, then require exactly one `.xctestrun` from this build. Run it by UDID with parallel testing off and the Berlin time zone preserved for parity tests.\n- Run `simctl shutdown all` even on failure, ahead of reporting and artifact uploads. A shutdown error emits a warning. The test result still comes from `xcodebuild`.\n\nThis preserves #1912’s toolchain, runtime, diagnostics, timeouts and workflow triggers.\n\n## Validation\n\n[The upstream dispatcher](https://github.com/nightscout/Trio/actions/runs/50688896647) skipped the tests for this workflow-only change. That run predates #1912’s change to the workflow filter. The fork runs below use the same patch on the new `dev` (`61f3f8dd3`), the #1912 head (`2168da6fb`) and pre-merge `dev` (`ac8a86512`). Times are minutes and seconds, excluding queue time.\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Patch on dev after #1912](https://github.com/manu-d6s/Trio/actions/runs/50693962104/job/156427368125) | 27.2 | cold | 7:55 | 9:27 | 33:14 | Pass |\n| [Patch on #1912](https://github.com/manu-d6s/Trio/actions/runs/50687871862/job/156408011412) | 27.2 | cold | 5:24 | 7:52 | 34:36 | Pass |\n| [Patch on pre-#1912 dev](https://github.com/manu-d6s/Trio/actions/runs/50687874367/job/156408019458) | 27.0 | — | 30:26 | 42:29 | 115:18 | Cancelled during reporting |\n\nBoth iOS 27.2 runs passed all 1,456 tests in 172 suites with no package resolution in the test step. Shutdown took 7 seconds on post-merge `dev` and 14 seconds on the #1912 head. The [unpatched merge run](https://github.com/nightscout/Trio/actions/runs/50692775244/job/156423680754) also passed, in 32m 17s. The measured benefit is removing the second package resolution and shutting down promptly. Total job time still varies.\n\nOn the previous iOS 27.0 configuration, the log shows the app launched but never reached the first test. The test step failed after 30m 26s and shutdown failed after 10m 23s. GitHub recorded the job as cancelled during the benchmark summary. The manifest alone did not prevent that stall.\n\n## 25 earlier fork attempts and six upstream comparisons\n\n“Tests” measures the `Run tests` step. “Simulator” spans boot through shutdown, including waits and service changes. When Xcode boots the device, timing starts with the test step. The simulator interval ends when the shutdown step finishes, including a timeout. A dash means the interval or cache state was unavailable. Cache refers to DerivedData. Each setup links to its run.\n\n### Upstream\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Old runner image, 1,423 tests](https://github.com/nightscout/Trio/actions/runs/49948479806/job/153954149072) | 27.0 | warm | 2:33 | — | 28:34 | Pass |\n| [#1906 before merge](https://github.com/nightscout/Trio/actions/runs/50639831730/job/156257365817) | 27.0 | warm | 31:21 | — | 169:00 | Timeout |\n| [#1912 before rebase](https://github.com/nightscout/Trio/actions/runs/50679199167/job/156380773028) | 27.2 | cold | 3:29 | — | 40:36 | 4 fixtures |\n| [dev after #1906](https://github.com/nightscout/Trio/actions/runs/50683838384/job/156395335274) | 27.0 | warm | 13:29 | — | 39:38 | Pass |\n| [#1912 after rebase](https://github.com/nightscout/Trio/actions/runs/50684070212/job/156396059940) | 27.2 | cold | 7:27 | — | 32:32 | Pass |\n| [dev after merging #1912](https://github.com/nightscout/Trio/actions/runs/50692775244/job/156423680754) | 27.2 | cold | 5:21 | — | 32:17 | Pass |\n\n### Fork\n\nThese runs used a temporary `ci-sim-*` push trigger and a temporary change to the repository guard. The 25 attempts below explored variants. The three exact-patch runs are listed separately above. The default setup from the first manifest run onward uses Xcode 27.0, iPhone 17, late boot and `-xctestrun`. The Xcode 27.2 trial, #1912 and post-merge `dev` use Xcode 27.2. Some runs sampled load and processes.\n\n| Setup and log | iOS | Cache | Tests | Simulator | Job | Outcome |\n|---|---|---|---:|---:|---:|---|\n| [Original workflow, boot before build](https://github.com/manu-d6s/Trio/actions/runs/50626937047/job/156216862823) | 27.0 | — | — | — | 60:07 | Runner lost |\n| [Late boot, workspace, no shutdown](https://github.com/manu-d6s/Trio/actions/runs/50626937069/job/156216863334) | 27.0 | cold | 14:14 | — | 43:53 | Pass |\n| [Manifest, dyld check, no shutdown](https://github.com/manu-d6s/Trio/actions/runs/50646171985/job/156277193271) | 27.0 | warm | 31:58 | — | 144:22 | Timeout |\n| [Manifest, dyld check, shutdown](https://github.com/manu-d6s/Trio/actions/runs/50661905097/job/156326354849) | 27.0 | cold | 8:11 | 10:51 | 34:40 | Pass |\n| [Manifest, dyld check, shutdown](https://github.com/manu-d6s/Trio/actions/runs/50661905246/job/156326355333) | 27.2 | cold | 6:18 | 7:32 | 38:01 | Pass |\n| [Repeat with disk sampling](https://github.com/manu-d6s/Trio/actions/runs/50666291502/job/156340088009) | 27.0 | warm | 11:16 | 13:06 | 27:18 | Pass |\n| [Repeat with disk sampling](https://github.com/manu-d6s/Trio/actions/runs/50666291432/job/156340087766) | 27.2 | warm | 6:17 | 7:33 | 19:45 | Pass |\n| [Fresh manifest, explicit boot](https://github.com/manu-d6s/Trio/actions/runs/50670065628/job/156351857194) | 27.2 | cold | 7:30 | 8:41 | 33:03 | Pass |\n| [New device](https://github.com/manu-d6s/Trio/actions/runs/50670973250/job/156354695640) | 27.2 | cold | 11:39 | 13:28 | 38:56 | 4 fixtures |\n| [Xcode 27.2](https://github.com/manu-d6s/Trio/actions/runs/50670973696/job/156354696582) | 27.2 | cold | 10:40 | 11:47 | 40:02 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670973889/job/156354697114) | 27.2 | cold | 10:36 | 11:54 | 35:19 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670974082/job/156354697962) | 27.2 | cold | 6:20 | 7:50 | 35:29 | 4 fixtures |\n| [Existing device](https://github.com/manu-d6s/Trio/actions/runs/50670974214/job/156354698127) | 27.2 | cold | 6:54 | 8:23 | 32:41 | 4 fixtures |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50671076435/job/156355015907) | 27.2 | cold | 8:44 | 8:51 | 31:28 | Pass |\n| [Fresh manifest, quoted summary paths](https://github.com/manu-d6s/Trio/actions/runs/50672537356/attempts/1) | 27.2 | warm | 7:37 | 9:06 | 20:31 | Pass |\n| [Same commit, rerun](https://github.com/manu-d6s/Trio/actions/runs/50672537356/attempts/2) | 27.2 | cold | 3:31 | 4:38 | 20:47 | Pass |\n| [Explicit boot control](https://github.com/manu-d6s/Trio/actions/runs/50676159434/job/156371083918) | 27.2 | cold | 7:08 | 8:40 | 35:10 | Pass |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50676159451/job/156371084133) | 27.2 | cold | 7:56 | 8:01 | 34:33 | Pass |\n| [Xcode boots the device](https://github.com/manu-d6s/Trio/actions/runs/50676159463/job/156371084022) | 27.2 | cold | 9:11 | 9:15 | 33:23 | Pass |\n| [Stop services after boot](https://github.com/manu-d6s/Trio/actions/runs/50680505487/job/156384746456) | 27.2 | cold | 3:21 | 9:59 | 37:46 | Pass |\n| [Host Spotlight off](https://github.com/manu-d6s/Trio/actions/runs/50680505612/job/156384746788) | 27.2 | cold | 8:52 | 10:42 | 37:31 | Pass |\n| [Stop services and host Spotlight off](https://github.com/manu-d6s/Trio/actions/runs/50680505883/job/156384747828) | 27.2 | cold | 1:58 | 7:52 | 33:03 | Pass |\n| [Stop services in parallel at boot](https://github.com/manu-d6s/Trio/actions/runs/50685116163/job/156399316137) | 27.2 | cold | 2:55 | 10:49 | 39:51 | Pass |\n| [Stop services in parallel at boot](https://github.com/manu-d6s/Trio/actions/runs/50685116230/job/156399316481) | 27.2 | cold | 2:15 | 6:09 | 32:52 | Pass |\n| [Wait five minutes after boot](https://github.com/manu-d6s/Trio/actions/runs/50685116269/job/156399316730) | 27.2 | cold | 3:29 | 10:22 | 31:58 | Pass |\n\nThe five fork runs marked “4 fixtures” completed all 1,456 tests and failed only the four golden comparisons fixed by #1906. The earlier #1912 run hit those same four comparisons. The initial runner loss was during the build. The earlier iOS 27.0 manifest timeout happened after the app launched.\n\nRun times vary with the runner and the cache. The service experiments measure both the time spent stopping services and the time spent running tests. This patch leaves the simulator services and host Spotlight settings alone.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1913",
+      "mergedAt": "2026-12-24T11:56:15Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1939,
+      "title": "Fix intermittent device log crash in unit tests",
+      "body": "## Problem\n\nThe `Trio Tests` scheme sometimes crashes the test host with `Fatal error: Unable to load persistent stores` at `PersistentDeviceLog.swift:46`. One crash fails dozens of unrelated tests.\n\n## Cause\n\n`PumpEventFinalizationTests` registered `DeviceLogStore(preflight: { _ in false })`. That forces the preflight to fail but keeps the default storage URL, `Documents/logs/DeviceLog.sqlite`, which the host app and the other test containers also use. The store treats the file as unreadable and renames it while others have it open. A store that is between its preflight and its open then hits the `fatalError`.\n\nThe logs show `vnode renamed while in use: .../DeviceLog.sqlite.unreadable-...` before the crash.\n\n## Change\n\nTests only:\n\n- `TestAssembly` registers a `DeviceLogStore` that stays in memory. It never opens or moves a file. Every test container that uses `APSAssembly` also loads `TestAssembly` after it.\n- The override in `PumpEventFinalizationTests` is removed, because it is no longer needed.\n\n## Testing\n\nFull test runs, nothing skipped:\n\n| | Before, iOS 27.3 | Before, iOS 18.0 | After, iOS 27.3 | After, iOS 18.0 |\n|---|---|---|---|---|\n| Runs | 40 | 8 | 40 | 8 |\n| Device log file renamed | 40 | 8 | 0 | 0 |\n| Device log crash | 2 | 0 | 0 | 0 |\n| Runs with other failures | 4 | 2 | 12 | 2 |\n\nAs a control, the unmodified build with only `testOmnipodBolusIncrement` skipped had no renames and no device log crashes in 48 runs. A stress test with one such store sharing the file crashed in 4 of 5 runs, and in 0 of 5 without it.\n\n## Not fixed here\n\nThe full runs above also hit other intermittent failures. More runs hit them after this change (14 of 48, against 6 of 48 before). That may be chance, but a change in test timing is not ruled out.\n\n- `RemoteTreatmentGuardOrchestrationTests`: 6 runs before, 9 after. Fixed separately in #1940.\n- `PumpStatusStorageTests/testSuspendResumeHistory`: 0 runs before, 4 after. It also failed in 2 of the 48 control runs without this change. Fixed separately in #1941.\n- One crash on iOS 18.0 after the change, inside Core Data while `CoreDataStack` was loading its store. The crashing thread was not in device log code. The cause is not known, and it is not fixed in any of these PRs.\n\nTogether with #1940, #1941 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1939",
+      "mergedAt": "2026-12-24T16:28:50Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1939,
+      "title": "Fix intermittent device log crash in unit tests",
+      "body": "## Problem\n\nThe `Trio Tests` scheme sometimes crashes the test host with `Fatal error: Unable to load persistent stores` at `PersistentDeviceLog.swift:46`. One crash fails dozens of unrelated tests.\n\n## Cause\n\n`PumpEventFinalizationTests` registered `DeviceLogStore(preflight: { _ in false })`. That forces the preflight to fail but keeps the default storage URL, `Documents/logs/DeviceLog.sqlite`, which the host app and the other test containers also use. The store treats the file as unreadable and renames it while others have it open. A store that is between its preflight and its open then hits the `fatalError`.\n\nThe logs show `vnode renamed while in use: .../DeviceLog.sqlite.unreadable-...` before the crash.\n\n## Change\n\nTests only:\n\n- `TestAssembly` registers a `DeviceLogStore` that stays in memory. It never opens or moves a file. Every test container that uses `APSAssembly` also loads `TestAssembly` after it.\n- The override in `PumpEventFinalizationTests` is removed, because it is no longer needed.\n\n## Testing\n\nFull test runs, nothing skipped:\n\n| | Before, iOS 27.3 | Before, iOS 18.0 | After, iOS 27.3 | After, iOS 18.0 |\n|---|---|---|---|---|\n| Runs | 40 | 8 | 40 | 8 |\n| Device log file renamed | 40 | 8 | 0 | 0 |\n| Device log crash | 2 | 0 | 0 | 0 |\n| Runs with other failures | 4 | 2 | 12 | 2 |\n\nAs a control, the unmodified build with only `testOmnipodBolusIncrement` skipped had no renames and no device log crashes in 48 runs. A stress test with one such store sharing the file crashed in 4 of 5 runs, and in 0 of 5 without it.\n\n## Not fixed here\n\nThe full runs above also hit other intermittent failures. More runs hit them after this change (14 of 48, against 6 of 48 before). That may be chance, but a change in test timing is not ruled out.\n\n- `RemoteTreatmentGuardOrchestrationTests`: 6 runs before, 9 after. Fixed separately in #1940.\n- `PumpStatusStorageTests/testSuspendResumeHistory`: 0 runs before, 4 after. It also failed in 2 of the 48 control runs without this change. Fixed separately in #1941.\n- One crash on iOS 18.0 after the change, inside Core Data while `CoreDataStack` was loading its store. The crashing thread was not in device log code. The cause is not known, and it is not fixed in any of these PRs.\n\nTogether with #1940, #1941 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1939",
+      "mergedAt": "2026-12-24T16:28:50Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1940,
+      "title": "Fix intermittent remote treatment guard test failures",
+      "body": "## Problem\n\nThree `RemoteTreatmentGuardOrchestrationTests` fail now and then: `testExpiredPendingCleared`, `testMealStoresCarbsThenBolus` and `testPendingClearedByManual`.\n\n## Cause\n\nThese tests expect that no pump is set up. `testOmnipodBolusIncrement` creates a mock pump, and `BaseDeviceDataManager` saves it to `PumpManagerState.plist`, which every test container shares. A container created at that moment loads the mock pump, and can save it again after the Omnipod test has removed it. Later tests then run with a mock pump, which accepts the test bolus instead of refusing it.\n\nTo confirm this, I ran the guard suite alone on the unmodified build. With a mock pump file placed by hand it failed in 6 of 6 runs, and without the file in 0 of 6.\n\n## Change\n\n- `BaseDeviceDataManager.init` takes an optional `pumpStateKey`, the name of its saved state file. The default is still `PumpManagerState`, and the app does not pass another value, so the app's behavior and already paired pumps are not affected.\n- `testOmnipodBolusIncrement` uses its own unique file and removes it afterwards.\n\n## Testing\n\n48 full test runs before and 48 after (40 on iOS 27.3 and 8 on iOS 18.0 each), nothing skipped:\n\n| | Before | After |\n|---|---|---|\n| Runs with guard test failures | 6 | 0 |\n| Mock pump loads per run | up to 187 | 1 (the Omnipod test itself) |\n| Runs with the device log crash | 2 | 5 |\n| Runs with other failures | 0 | 5 |\n\nThe \"before\" runs ran one at a time. The \"after\" runs used two simulators at once.\n\nNot tested on a device.\n\n## Not fixed here\n\n- The device log crash (`Unable to load persistent stores`) is fixed separately in #1939.\n- `PumpStatusStorageTests/testSuspendResumeHistory` failed in 4 runs after this change. It also failed on the unmodified build, in 2 of 48 runs that skipped the Omnipod test. It is fixed separately in #1941.\n- `WatchLogIngestTests/overlappingBatches` failed in 1 run after this change. It is fixed separately in #1942.\n\nTogether with #1939, #1941 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1940",
+      "mergedAt": "2026-12-24T20:05:38Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1940,
+      "title": "Fix intermittent remote treatment guard test failures",
+      "body": "## Problem\n\nThree `RemoteTreatmentGuardOrchestrationTests` fail now and then: `testExpiredPendingCleared`, `testMealStoresCarbsThenBolus` and `testPendingClearedByManual`.\n\n## Cause\n\nThese tests expect that no pump is set up. `testOmnipodBolusIncrement` creates a mock pump, and `BaseDeviceDataManager` saves it to `PumpManagerState.plist`, which every test container shares. A container created at that moment loads the mock pump, and can save it again after the Omnipod test has removed it. Later tests then run with a mock pump, which accepts the test bolus instead of refusing it.\n\nTo confirm this, I ran the guard suite alone on the unmodified build. With a mock pump file placed by hand it failed in 6 of 6 runs, and without the file in 0 of 6.\n\n## Change\n\n- `BaseDeviceDataManager.init` takes an optional `pumpStateKey`, the name of its saved state file. The default is still `PumpManagerState`, and the app does not pass another value, so the app's behavior and already paired pumps are not affected.\n- `testOmnipodBolusIncrement` uses its own unique file and removes it afterwards.\n\n## Testing\n\n48 full test runs before and 48 after (40 on iOS 27.3 and 8 on iOS 18.0 each), nothing skipped:\n\n| | Before | After |\n|---|---|---|\n| Runs with guard test failures | 6 | 0 |\n| Mock pump loads per run | up to 187 | 1 (the Omnipod test itself) |\n| Runs with the device log crash | 2 | 5 |\n| Runs with other failures | 0 | 5 |\n\nThe \"before\" runs ran one at a time. The \"after\" runs used two simulators at once.\n\nNot tested on a device.\n\n## Not fixed here\n\n- The device log crash (`Unable to load persistent stores`) is fixed separately in #1939.\n- `PumpStatusStorageTests/testSuspendResumeHistory` failed in 4 runs after this change. It also failed on the unmodified build, in 2 of 48 runs that skipped the Omnipod test. It is fixed separately in #1941.\n- `WatchLogIngestTests/overlappingBatches` failed in 1 run after this change. It is fixed separately in #1942.\n\nTogether with #1939, #1941 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1940",
+      "mergedAt": "2026-12-24T20:05:38Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1942,
+      "title": "Fix watch log entries lost when files arrive together",
+      "body": "## Problem\n\n`WatchLogIngestTests/overlappingBatches` fails now and then with 60 messages instead of 80. The cause also affects the app: watch log entries can be lost.\n\n## Cause\n\nThe phone remembers the highest entry number it has stored for a watch and skips everything up to it. That only works if batches are stored in order.\n\n- **App:** `receive()` started a separate task for each file, and a file only got its place in the queue once its task ran. A later file could overtake an earlier one. The earlier entries were then skipped, and the phone still acknowledged them, so the watch did not send them again.\n- **Test:** it handed over three overlapping batches from concurrent tasks. When entries 21-80 were stored first, entries 1-20 were dropped.\n\nThis can happen when two files arrive almost together, for example when several were waiting while the phone app was not running. The effect is gaps in the watch part of the log. This code only handles log entries, not dosing or treatments.\n\n## Change\n\n- `WatchLogIngest`: a new `enqueue(_:)` gives a batch its place in the queue before it returns. `receive()` calls it directly instead of from inside a task. How batches are stored and acknowledged is unchanged.\n- `overlappingBatches` queues its batches in a fixed order and checks the exact messages and acks.\n- New test `receivesInOrder`: passes 50 files to `receive()` back to back and checks that every entry is stored in order.\n\n## Testing\n\n| | Old `receive()` | With this change |\n|---|---|---|\n| Temporary probe, two files back to back: entries lost | 42 of 2,000 | 0 of 2,000 |\n| `receivesInOrder` repeated 100 times: failures | 100 | 0 |\n| 48 full runs (40 on iOS 27.3, 8 on iOS 18.0): watch log test failures | not run with the new tests | 0 |\n\nAll of this ran in the simulator. It has not been tested with a real watch.\n\n## Not fixed here\n\n11 of the 48 full runs failed for other reasons, each fixed in its own PR:\n\n- The device log crash (`Unable to load persistent stores`) in 4 runs: #1939.\n- `RemoteTreatmentGuardOrchestrationTests` in 4 runs: #1940.\n- `PumpStatusStorageTests/testSuspendResumeHistory` in 3 runs: #1941.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1942",
+      "mergedAt": "2026-12-24T16:32:52Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1942,
+      "title": "Fix watch log entries lost when files arrive together",
+      "body": "## Problem\n\n`WatchLogIngestTests/overlappingBatches` fails now and then with 60 messages instead of 80. The cause also affects the app: watch log entries can be lost.\n\n## Cause\n\nThe phone remembers the highest entry number it has stored for a watch and skips everything up to it. That only works if batches are stored in order.\n\n- **App:** `receive()` started a separate task for each file, and a file only got its place in the queue once its task ran. A later file could overtake an earlier one. The earlier entries were then skipped, and the phone still acknowledged them, so the watch did not send them again.\n- **Test:** it handed over three overlapping batches from concurrent tasks. When entries 21-80 were stored first, entries 1-20 were dropped.\n\nThis can happen when two files arrive almost together, for example when several were waiting while the phone app was not running. The effect is gaps in the watch part of the log. This code only handles log entries, not dosing or treatments.\n\n## Change\n\n- `WatchLogIngest`: a new `enqueue(_:)` gives a batch its place in the queue before it returns. `receive()` calls it directly instead of from inside a task. How batches are stored and acknowledged is unchanged.\n- `overlappingBatches` queues its batches in a fixed order and checks the exact messages and acks.\n- New test `receivesInOrder`: passes 50 files to `receive()` back to back and checks that every entry is stored in order.\n\n## Testing\n\n| | Old `receive()` | With this change |\n|---|---|---|\n| Temporary probe, two files back to back: entries lost | 42 of 2,000 | 0 of 2,000 |\n| `receivesInOrder` repeated 100 times: failures | 100 | 0 |\n| 48 full runs (40 on iOS 27.3, 8 on iOS 18.0): watch log test failures | not run with the new tests | 0 |\n\nAll of this ran in the simulator. It has not been tested with a real watch.\n\n## Not fixed here\n\n11 of the 48 full runs failed for other reasons, each fixed in its own PR:\n\n- The device log crash (`Unable to load persistent stores`) in 4 runs: #1939.\n- `RemoteTreatmentGuardOrchestrationTests` in 4 runs: #1940.\n- `PumpStatusStorageTests/testSuspendResumeHistory` in 3 runs: #1941.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1942",
+      "mergedAt": "2026-12-24T16:32:52Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "0dcf6e8c7ccec57e51bcb6fba5327d70f362098d",
+      "subject": "CI: run the built test manifest and shut down the simulator after testing",
+      "author": "manu-d6s",
+      "authoredAt": "2026-12-20T22:30:18Z"
+    },
+    {
+      "sha": "8f6515671000323a7650c0d4fbeefded5bcddbd2",
+      "subject": "CI: use the test scheme’s time zone from the generated .xctestrun",
+      "author": "manu-d6s",
+      "authoredAt": "2026-12-21T07:29:03Z"
+    },
+    {
+      "sha": "70783cae4805cb4c3ec934710513ec7717451e76",
+      "subject": "test(logging): keep the device log in memory in test containers",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T12:53:03+01:00"
+    },
+    {
+      "sha": "27d95223686622f98ed34e7cb9fea6fa6d50d9f5",
+      "subject": "Merge pull request #1913 from manu-d6s/ci-xctestrun",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-24T04:56:14-07:00"
+    },
+    {
+      "sha": "646b9963a3ddb8bfe2f77216fbc81a78438b3b54",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.14 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T11:56:50Z"
+    },
+    {
+      "sha": "7822fe2ca020816a1eddc03c6dfc11f7b277dba5",
+      "subject": "Merge branch 'dev' into fix/device-log-test-isolation",
+      "author": "ETolboom",
+      "authoredAt": "2026-12-24T12:59:14+01:00"
+    },
+    {
+      "sha": "c995a40919a3bd5de04ec0bee3e1bb8e28529e06",
+      "subject": "test(pump): give the Omnipod test its own pump state file",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T13:20:03+01:00"
+    },
+    {
+      "sha": "b6f7bafd8fab6b8fe2b5908d44218bbcd65c8a9b",
+      "subject": "fix(watch): store received log files in the order they arrive",
+      "author": "Erik Tolboom",
+      "authoredAt": "2026-12-24T14:15:51+01:00"
+    },
+    {
+      "sha": "5dc119575428b69fdef77c18072c1c8d7c3451cc",
+      "subject": "Merge pull request #1939 from ETolboom/fix/device-log-test-isolation",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-24T09:28:49-07:00"
+    },
+    {
+      "sha": "4af8cf8e0307788ca5e032dfd9382d4a26711c6d",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.15 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T16:29:03Z"
+    },
+    {
+      "sha": "dcc4413f7b2cf2200910380dbd217347f97eefa2",
+      "subject": "Merge pull request #1942 from ETolboom/fix/watch-log-overlapping-batches",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-24T09:32:51-07:00"
+    },
+    {
+      "sha": "e8b89e2d26a3b7e888b53deb8a64fea23aa1bf38",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.16 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T16:33:05Z"
+    },
+    {
+      "sha": "f28c0cd6c8d84a75a790958ecf8ba7d4c2e68f3a",
+      "subject": "Merge pull request #1940 from ETolboom/fix/remote-guard-test-isolation",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-24T13:05:37-07:00"
+    },
+    {
+      "sha": "c07d35b5510325c2eaca364a17d5332edd66585e",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.17 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-24T20:05:52Z"
+    },
+    {
+      "sha": "438264b6426d9a6fe7d09a7cb6dfb51bd703f4b2",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-25T12:06:12-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": ".github/workflows/unit_tests.yml"
+    },
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/DeviceDataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Logger/Watch/WatchLogIngest.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventFinalizationTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/TestAssembly.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/Logging/WatchLogIngestTests.swift"
+    }
+  ]
+}

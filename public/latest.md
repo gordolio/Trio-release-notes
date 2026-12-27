@@ -1,52 +1,32 @@
-# Trio Build b4f95cf
+# Trio Build 438264b
 
-Built 2026-12-24T07:29:16.000Z from `26c3bdb..b4f95cf`.
+Built 2026-12-27T00:37:34.000Z from `b4f95cf..438264b`.
 
 ## Highlights
 
-- **Fix crash when drawing treatments forecast cone**
-  - Forecast cone drawing no longer crashes when typing a bolus quickly.
-  - Cone-style forecasts now render reliably in Treatments; line-style forecasts were unaffected.
-  - [View source](https://github.com/nightscout/Trio/pull/1934)
-- **Bolus increment stays consistent when pumps change**
-  - Adding or removing a pump no longer causes your bolus increment value to be lost or overwritten.
-  - You should no longer see unexpected changes to the bolus increment after attaching or removing a pump.
-  - [View source](https://github.com/nightscout/Trio/pull/1922)
-- **Easier meal entry and tighter layout**
-  - Tapping any Carbs, Fat, Protein, Note, or Bolus row focuses its field and the cursor starts at the end.
-  - VoiceOver groups nutrient rows; layout spacing is tightened so the header blur won't show before scrolling.
-  - [View source](https://github.com/nightscout/Trio/pull/1928)
-- **Stats charts now use whole-day windows**
-  - Stats charts now use whole calendar-day windows so headers, bars and labels match.
-  - Date labels are consistent; swiping moves one window; multi-day bolus shows 'ø Total' average.
-  - [View source](https://github.com/nightscout/Trio/pull/1867)
-- **Treatments chart visual fixes**
-  - Forecast cone and lines now stop at the top and no longer draw over the glucose pills.
-  - Selection dots, older readings, spacing, and pill/axis text were corrected for clearer display.
-  - [View source](https://github.com/nightscout/Trio/pull/1872)
-
-## Alerting and Safety Changes
-
-- **Update minimum OS and enable newer alarm features**
-  - App requirements now state iOS 17.6, watchOS 10.6 and Xcode 26.
-  - Meal-time reminders and critical alerts can use newer iOS alarm features on supported devices.
-  - [View source](https://github.com/nightscout/Trio/pull/1933)
+- **Prevent lost watch log entries**
+  - Watch log files are stored in arrival order so no entries are skipped.
+  - You will no longer see gaps in the watch log when multiple files arrive together.
+  - [View source](https://github.com/nightscout/Trio/pull/1942)
 
 ## Internal and Build-System Changes
 
-- **Add automated code-convention checks**
-  - Adds automated code-convention linting and a CI job to run those checks.
-  - App users will not notice any change.
-  - [View source](https://github.com/nightscout/Trio/pull/1647)
-- **Use Xcode 27.2 for browser build**
-  - Browser build now uses Xcode 27.2.
-  - Browser builds should display properly on iPhone Duo screens instead of stopping short.
-  - [View source](https://github.com/nightscout/Trio/pull/1924)
+- **Run built tests and shut down simulator**
+  - CI now runs tests from the build's test manifest and shuts down the simulator.
+  - This should make automated test runs more reliable and reduce delays.
+  - [View source](https://github.com/nightscout/Trio/pull/1913)
+- **Fix intermittent device log crash in tests**
+  - This fixes intermittent unit-test crashes caused by device log file conflicts.
+  - [View source](https://github.com/nightscout/Trio/pull/1939)
+- **Stop flaky tests caused by a shared mock pump**
+  - Tests that sometimes failed because of a shared mock pump now run consistently.
+  - You will not see any change in the app or in already paired pumps.
+  - [View source](https://github.com/nightscout/Trio/pull/1940)
 
 ## Build Metadata
 
-- Source workflow: [51532673379](https://github.com/gordolio/Trio/actions/runs/51532673379)
-- Previous built commit: [`26c3bdb26e7725eb899152a0ffda4bf3c7bd970b`](https://github.com/gordolio/Trio/commit/26c3bdb26e7725eb899152a0ffda4bf3c7bd970b)
-- Current built commit: [`b4f95cf4887ffb41cb7c2914dc8504d2533779dd`](https://github.com/gordolio/Trio/commit/b4f95cf4887ffb41cb7c2914dc8504d2533779dd)
+- Source workflow: [52029851833](https://github.com/gordolio/Trio/actions/runs/52029851833)
+- Previous built commit: [`b4f95cf4887ffb41cb7c2914dc8504d2533779dd`](https://github.com/gordolio/Trio/commit/b4f95cf4887ffb41cb7c2914dc8504d2533779dd)
+- Current built commit: [`438264b6426d9a6fe7d09a7cb6dfb51bd703f4b2`](https://github.com/gordolio/Trio/commit/438264b6426d9a6fe7d09a7cb6dfb51bd703f4b2)
 - Provenance model: `openai/gpt-5-mini`
 - Generator: `0.3.1`, prompt `7`

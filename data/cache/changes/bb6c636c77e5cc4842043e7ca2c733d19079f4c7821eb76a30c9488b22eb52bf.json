@@ -1,0 +1,22 @@
+{
+  "inputHash": "c6b58299b3efc8a93f4b3a7982d998d4557a5891ee9d23087d28454cfa2f04e6",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1942",
+    "title": "Prevent lost watch log entries",
+    "changes": [
+      "Watch log files are stored in arrival order so no entries are skipped.",
+      "You will no longer see gaps in the watch log when multiple files arrive together."
+    ],
+    "category": "fixes",
+    "sourceIds": [
+      "pr:gordolio/Trio#1942",
+      "commit:b6f7bafd8fab"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

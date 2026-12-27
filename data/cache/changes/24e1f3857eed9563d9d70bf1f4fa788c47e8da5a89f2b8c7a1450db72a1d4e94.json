@@ -1,0 +1,22 @@
+{
+  "inputHash": "2147c02826261b8ec7601f2b631e952aa0692efd88811d6f6d4401413cc5d0f6",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1939",
+    "title": "Fix intermittent device log crash in tests",
+    "changes": [
+      "This fixes intermittent unit-test crashes caused by device log file conflicts."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1939",
+      "commit:70783cae4805",
+      "diff:24e1f3857eed"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

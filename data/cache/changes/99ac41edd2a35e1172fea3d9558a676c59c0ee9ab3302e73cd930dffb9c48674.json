@@ -1,0 +1,22 @@
+{
+  "inputHash": "8d7f8648ca15bb047a35db91975dfacbbabf4cf63d3ce23b5f87b42ba27d8f6f",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1913",
+    "title": "Run built tests and shut down simulator",
+    "changes": [
+      "CI now runs tests from the build's test manifest and shuts down the simulator.",
+      "This should make automated test runs more reliable and reduce delays."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1913",
+      "diff:99ac41edd2a3"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
