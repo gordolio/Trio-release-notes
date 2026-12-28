@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trio Build 438264b</title>
+  <title>Trio Build 135d380</title>
   <style>
     :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
     body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
@@ -16,15 +16,13 @@
 </head>
 <body>
   <main>
-    <h1>Trio Build 438264b</h1>
-    <p>Built 2026-12-27T00:37:34.000Z from <code>b4f95cf..438264b</code>.</p>
-    <section><h2>Highlights</h2><article><h3>Prevent lost watch log entries</h3><ul><li>Watch log files are stored in arrival order so no entries are skipped.</li><li>You will no longer see gaps in the watch log when multiple files arrive together.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1942" rel="noreferrer">View source on GitHub</a></p></article></section>
-<section><h2>Internal and Build-System Changes</h2><article><h3>Run built tests and shut down simulator</h3><ul><li>CI now runs tests from the build&#39;s test manifest and shuts down the simulator.</li><li>This should make automated test runs more reliable and reduce delays.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1913" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Fix intermittent device log crash in tests</h3><ul><li>This fixes intermittent unit-test crashes caused by device log file conflicts.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1939" rel="noreferrer">View source on GitHub</a></p></article>
-<article><h3>Stop flaky tests caused by a shared mock pump</h3><ul><li>Tests that sometimes failed because of a shared mock pump now run consistently.</li><li>You will not see any change in the app or in already paired pumps.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1940" rel="noreferrer">View source on GitHub</a></p></article></section>
+    <h1>Trio Build 135d380</h1>
+    <p>Built 2026-12-28T04:43:50.000Z from <code>438264b..135d380</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Upload sensor changes only once</h3><ul><li>Sensor changes are now saved and uploaded to Nightscout only once. Old sensor changes are kept for 90 days.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1931" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Keep Dynamic Island compact for meal reminders</h3><ul><li>Meal-time reminder countdown no longer expands the Dynamic Island.</li><li>On iOS 27 when the island is narrow the countdown is shown as a small circular ring instead of long text.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1909" rel="noreferrer">View source on GitHub</a></p></article></section>
   </main>
   <footer>
-    <p><a href="https://github.com/gordolio/Trio/actions/runs/52029851833">Source workflow 52029851833</a></p>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/52223231070">Source workflow 52223231070</a></p>
   </footer>
 </body>
 </html>

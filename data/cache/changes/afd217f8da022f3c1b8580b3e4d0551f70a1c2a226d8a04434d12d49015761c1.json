@@ -1,0 +1,21 @@
+{
+  "inputHash": "aa5697e186778fffae9b55939029d4463363a0bf44e90abdb947bf153cffce68",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1931",
+    "title": "Upload sensor changes only once",
+    "changes": [
+      "Sensor changes are now saved and uploaded to Nightscout only once. Old sensor changes are kept for 90 days."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1931",
+      "diff:afd217f8da02"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

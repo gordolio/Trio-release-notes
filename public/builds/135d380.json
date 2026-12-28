@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 52223231070,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/52223231070",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "438264b6426d9a6fe7d09a7cb6dfb51bd703f4b2",
+    "currentBuiltSha": "135d380bed8f59c2c2f3452d560f8722abc2047d",
+    "shortSha": "135d380",
+    "buildDate": "2026-12-28T04:43:50.000Z",
+    "generationDate": "2026-12-28T05:00:20.918Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1931",
+      "title": "Upload sensor changes only once",
+      "changes": [
+        "Sensor changes are now saved and uploaded to Nightscout only once. Old sensor changes are kept for 90 days."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1931",
+        "diff:afd217f8da02"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1931"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1931",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1931: Store sensor changes in Core Data and upload them once",
+          "url": "https://github.com/nightscout/Trio/pull/1931"
+        },
+        {
+          "id": "diff:afd217f8da02",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1931",
+          "url": "https://github.com/gordolio/Trio/compare/4ae08c28c62295b228c697eae3ced8d3a9f8576f...d3fc15d8546ed5b9e3e170acbc0e80992f313351"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1909",
+      "title": "Keep Dynamic Island compact for meal reminders",
+      "changes": [
+        "Meal-time reminder countdown no longer expands the Dynamic Island.",
+        "On iOS 27 when the island is narrow the countdown is shown as a small circular ring instead of long text."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1909",
+        "diff:2f571287ac34"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1909"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1909",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1909: Cap the meal-time reminder countdown width so the compact Dynamic Island keeps its normal size",
+          "url": "https://github.com/nightscout/Trio/pull/1909"
+        },
+        {
+          "id": "diff:2f571287ac34",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1909",
+          "url": "https://github.com/gordolio/Trio/compare/fe09aacad6f076ab2754649cd434f305b5eb7927...9aca82e2bf63b394b812e51f81b444682949132c"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1931,
+      "title": "Store sensor changes in Core Data and upload them once",
+      "body": "Sensor changes are now stored in Core Data with an upload flag, the same way as the pump status. They are kept for 90 days, and each one is posted to Nightscout once. A failed upload is retried with the next glucose upload. Until now every sensor change from the last 30 days was posted again with each glucose upload.\n\nAn existing monitor/cgm-state.json is migrated at startup and then removed together with upload/uploaded-cgm-state.json. Migrated sensor changes are posted one last time after the update. As with other uploaded data, sensor changes that are already uploaded are not sent again if the user switches to another Nightscout site.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1931",
+      "mergedAt": "2026-12-27T05:00:43Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1931,
+      "title": "Store sensor changes in Core Data and upload them once",
+      "body": "Sensor changes are now stored in Core Data with an upload flag, the same way as the pump status. They are kept for 90 days, and each one is posted to Nightscout once. A failed upload is retried with the next glucose upload. Until now every sensor change from the last 30 days was posted again with each glucose upload.\n\nAn existing monitor/cgm-state.json is migrated at startup and then removed together with upload/uploaded-cgm-state.json. Migrated sensor changes are posted one last time after the update. As with other uploaded data, sensor changes that are already uploaded are not sent again if the user switches to another Nightscout site.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1931",
+      "mergedAt": "2026-12-27T05:00:43Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1909,
+      "title": "Cap the meal-time reminder countdown width so the compact Dynamic Island keeps its normal size",
+      "body": "closes #1895\n\nchanges in:\n- meal-time reminder Live Activity: `MealTimeReminderWidget.swift`, the compact trailing view of the Dynamic Island\n\nthe reminder countdown makes the compact Dynamic Island span the full width (@julesjwoods reported).\n\ncause: the compact trailing view shows `Text(timerInterval:)`, which takes all the width it gets. the compact island grows to the full width and hides the clock and the status icons.\n\nchange: cap the countdown at 44 pt with `.frame(maxWidth: 44)`, like the countdown in Apple's AlarmKit sample app, and add `.lineLimit(1)` and `.minimumScaleFactor(0.5)` like the compact glucose views in `LiveActivityView.swift`, so a longer value shrinks instead of being cut. the expanded and lock screen views are not changed.\n\non iOS 27 the island can be narrow (landscape, or next to a 2nd Live Activity; `isDynamicIslandLimitedInWidth`). there the compact trailing view shows a 24 pt countdown ring (`ProgressView(timerInterval:countsDown:)`, `.circular`) instead of the text. the ring code is behind `#if compiler(>=6.4)` and `if #available(iOS 27.0, *)`, so iOS 26 and Xcode 26 builds show the capped text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), 15 min reminder, app in the background:\n- before: the compact island spans the full width; the clock and the status icons are hidden\n- after: the compact island keeps its normal width; the countdown shows on the right\n\ntested in the simulator (iPhone 18 Pro Max, iOS 27.0): in landscape with Safari open the ring shows and empties over time; in portrait the text shows.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/68957227-e73d-43f7-84b1-51163257729b\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/add4885a-e6b1-4247-a2b8-8913f9d156f8\" /> |\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1909",
+      "mergedAt": "2026-12-27T22:01:42Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1909,
+      "title": "Cap the meal-time reminder countdown width so the compact Dynamic Island keeps its normal size",
+      "body": "closes #1895\n\nchanges in:\n- meal-time reminder Live Activity: `MealTimeReminderWidget.swift`, the compact trailing view of the Dynamic Island\n\nthe reminder countdown makes the compact Dynamic Island span the full width (@julesjwoods reported).\n\ncause: the compact trailing view shows `Text(timerInterval:)`, which takes all the width it gets. the compact island grows to the full width and hides the clock and the status icons.\n\nchange: cap the countdown at 44 pt with `.frame(maxWidth: 44)`, like the countdown in Apple's AlarmKit sample app, and add `.lineLimit(1)` and `.minimumScaleFactor(0.5)` like the compact glucose views in `LiveActivityView.swift`, so a longer value shrinks instead of being cut. the expanded and lock screen views are not changed.\n\non iOS 27 the island can be narrow (landscape, or next to a 2nd Live Activity; `isDynamicIslandLimitedInWidth`). there the compact trailing view shows a 24 pt countdown ring (`ProgressView(timerInterval:countsDown:)`, `.circular`) instead of the text. the ring code is behind `#if compiler(>=6.4)` and `if #available(iOS 27.0, *)`, so iOS 26 and Xcode 26 builds show the capped text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), 15 min reminder, app in the background:\n- before: the compact island spans the full width; the clock and the status icons are hidden\n- after: the compact island keeps its normal width; the countdown shows on the right\n\ntested in the simulator (iPhone 18 Pro Max, iOS 27.0): in landscape with Safari open the ring shows and empties over time; in portrait the text shows.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/68957227-e73d-43f7-84b1-51163257729b\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/add4885a-e6b1-4247-a2b8-8913f9d156f8\" /> |\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1909",
+      "mergedAt": "2026-12-27T22:01:42Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "a4b1f1054a6c737dfef3e2676f60380ea69dcf65",
+      "subject": "Remember which sensor changes have been uploaded to Nightscout",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-12-23T17:23:48+01:00"
+    },
+    {
+      "sha": "8f425d03ed1487f45c64c2d8adeec1e6bb642907",
+      "subject": "Store sensor changes in Core Data and migrate the JSON file",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-12-23T22:51:54+01:00"
+    },
+    {
+      "sha": "07ccf74c68910957b33afd82e085976b4abf206f",
+      "subject": "Cap the meal-time reminder countdown width so the compact Dynamic Island keeps its normal size",
+      "author": "Lamercho",
+      "authoredAt": "2026-12-20T01:33:54+02:00"
+    },
+    {
+      "sha": "1d7ba80491da81aae612aa181c65acf5a08b2caa",
+      "subject": "Show a countdown ring when the iOS 27 Dynamic Island is limited in width so the meal reminder countdown is not cut",
+      "author": "Lamercho",
+      "authoredAt": "2026-12-20T12:06:48+02:00"
+    },
+    {
+      "sha": "12e878b44d47b710210572857eb417004559ac82",
+      "subject": "Migrate the sensor change file once the persistent stores are loaded",
+      "author": "Jonas Björkert",
+      "authoredAt": "2026-12-24T11:51:45+01:00"
+    },
+    {
+      "sha": "d3fc15d8546ed5b9e3e170acbc0e80992f313351",
+      "subject": "Merge pull request #1931 from bjorkert/fix/save-uploaded-cgm-state",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-26T22:00:42-07:00"
+    },
+    {
+      "sha": "acacc2ee07ff9a883977c56600a2e75555f00bf5",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.18 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-27T05:02:24Z"
+    },
+    {
+      "sha": "9aca82e2bf63b394b812e51f81b444682949132c",
+      "subject": "Merge pull request #1909 from Lamercho/fix/meal-reminder-island-width",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-27T15:01:41-07:00"
+    },
+    {
+      "sha": "e9ebfb3e7d762fafd9745203d54e7197a2790f7d",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.19 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-27T22:02:14Z"
+    },
+    {
+      "sha": "135d380bed8f59c2c2f3452d560f8722abc2047d",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-27T22:18:34-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "LiveActivity/Views/MealTimeReminderWidget.swift"
+    },
+    {
+      "status": "A",
+      "path": "Model/Classes+Properties/SensorChangeStored+CoreDataClass.swift"
+    },
+    {
+      "status": "A",
+      "path": "Model/Classes+Properties/SensorChangeStored+CoreDataProperties.swift"
+    },
+    {
+      "status": "A",
+      "path": "Model/Helper/SensorChangeStored+helper.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/TrioCoreDataPersistentContainer.xcdatamodeld/TrioCoreDataPersistentContainer.xcdatamodel/contents"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/OpenAPS/Constants.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Storage/GlucoseStorage.swift"
+    },
+    {
+      "status": "A",
+      "path": "Trio/Sources/APS/Storage/SensorChangeStorage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Application/TrioApp.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Assemblies/StorageAssembly.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Network/Nightscout/NightscoutManager.swift"
+    },
+    {
+      "status": "A",
+      "path": "TrioTests/CoreDataTests/SensorChangeStorageTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/TestAssembly.swift"
+    }
+  ]
+}

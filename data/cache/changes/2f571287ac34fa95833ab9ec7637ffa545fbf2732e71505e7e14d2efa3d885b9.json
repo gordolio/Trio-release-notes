@@ -1,0 +1,22 @@
+{
+  "inputHash": "07b1f5d986831cf57e12b5b6b573a7dbc01810668ddc7797154aed55391edb11",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1909",
+    "title": "Keep Dynamic Island compact for meal reminders",
+    "changes": [
+      "Meal-time reminder countdown no longer expands the Dynamic Island.",
+      "On iOS 27 when the island is narrow the countdown is shown as a small circular ring instead of long text."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1909",
+      "diff:2f571287ac34"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
