@@ -1,0 +1,22 @@
+{
+  "inputHash": "bff75acb081d705de234f3c849abf75d3a17e3ec99259419626ab154c402955a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "commit:6cd8e1fc6a356dfaafab257a546c732288f4fa19",
+    "title": "Manual build runner choice: Mac mini or GitHub-hosted",
+    "changes": [
+      "You can choose to run manual builds on the project’s Mac mini or on GitHub-hosted runners.",
+      "Mac mini builds are restricted to the repository owner’s manual branch triggers."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "commit:6cd8e1fc6a35",
+      "diff:c70786ecac84"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

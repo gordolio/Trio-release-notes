@@ -1,0 +1,22 @@
+{
+  "inputHash": "c0bc940ea1989a8dd5cdbaaefd8797a3b833a0c46112bac07213d802b46d50b1",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "commit:7317d3167a3a43f6e0712bb5957e31b98685bd93",
+    "title": "Update Mac mini Xcode setting for CI",
+    "changes": [
+      "The project's GitHub build setup now targets the Mac mini's Xcode installation.",
+      "End users will not see any change to the app."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "commit:7317d3167a3a",
+      "diff:e31561d3c33f"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

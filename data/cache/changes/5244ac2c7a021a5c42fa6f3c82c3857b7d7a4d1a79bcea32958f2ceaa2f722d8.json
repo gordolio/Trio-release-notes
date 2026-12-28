@@ -1,0 +1,22 @@
+{
+  "inputHash": "5184da733ac0878a543f720ab4ef7b263824f5637634dd63c82c80c0e5982873",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1873",
+    "title": "Redesign App Icon picker with selectable styles",
+    "changes": [
+      "The icon picker now shows each design on a swipeable page and you tap a style to set it.",
+      "The selected style is marked (ring and check) and VoiceOver reads readable design and style names."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1873",
+      "diff:5244ac2c7a02"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

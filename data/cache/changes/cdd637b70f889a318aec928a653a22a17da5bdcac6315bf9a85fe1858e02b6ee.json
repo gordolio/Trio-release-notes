@@ -1,0 +1,21 @@
+{
+  "inputHash": "485f98d99af5ca523138d5c75787acf9d6cf2ad9342baaec95995dcfdb9a3eee",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1914",
+    "title": "Support building Trio on Xcode Cloud",
+    "changes": [
+      "Trio can now be built and uploaded from Xcode Cloud."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:nightscout/Trio#1914",
+      "commit:94e63da5d1cd"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
