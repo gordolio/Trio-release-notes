@@ -1,50 +1,84 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 52388264506,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/52388264506",
+    "sourceWorkflowRunId": 52644481445,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/52644481445",
     "sourceBranch": "dev",
-    "previousBuiltSha": "135d380bed8f59c2c2f3452d560f8722abc2047d",
-    "currentBuiltSha": "7317d3167a3a43f6e0712bb5957e31b98685bd93",
-    "shortSha": "7317d31",
-    "buildDate": "2026-12-28T21:34:21.000Z",
-    "generationDate": "2026-12-28T21:45:04.804Z",
+    "previousBuiltSha": "7317d3167a3a43f6e0712bb5957e31b98685bd93",
+    "currentBuiltSha": "4f60a5d429f3e53aa10d29aa2f20164f7744572b",
+    "shortSha": "4f60a5d",
+    "buildDate": "2026-12-30T00:27:07.000Z",
+    "generationDate": "2026-12-30T00:38:31.281Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1873",
-      "title": "Redesign App Icon picker with selectable styles",
+      "changeId": "pr:nightscout/Trio#1958",
+      "title": "Prevent chart readout from widening home screen",
       "changes": [
-        "The icon picker now shows each design on a swipeable page and you tap a style to set it.",
-        "The selected style is marked (ring and check) and VoiceOver reads readable design and style names."
+        "Hidden chart readout no longer makes the home screen wider.",
+        "Long‑pressing the chart no longer cuts off items on the right side."
       ],
       "category": "interface-improvements",
       "sourceIds": [
-        "pr:nightscout/Trio#1873",
-        "diff:5244ac2c7a02"
+        "pr:nightscout/Trio#1958",
+        "diff:4e5c981857bb"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1873"
+        "pr:nightscout/Trio#1958"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1873",
+          "id": "pr:nightscout/Trio#1958",
           "type": "pull-request",
-          "title": "nightscout/Trio#1873: Modernize App Icon Picker and add Multiple Icon Variants",
-          "url": "https://github.com/nightscout/Trio/pull/1873"
+          "title": "nightscout/Trio#1958: Keep the hidden chart readout from widening the home screen",
+          "url": "https://github.com/nightscout/Trio/pull/1958"
         },
         {
-          "id": "diff:5244ac2c7a02",
+          "id": "diff:4e5c981857bb",
           "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1873",
-          "url": "https://github.com/gordolio/Trio/compare/fe96304298e1de255cab3d0d28e67283b640c154...638bb6926f135a3e12a3b626ed85471f9771ccd9"
+          "title": "Diff for pr:nightscout/Trio#1958",
+          "url": "https://github.com/gordolio/Trio/compare/fec2b9613b2b44bb1275c158c6ef6f7f6233a7cb...5edd206bb87b7cc65648024087b172c794e8c8cf"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1927",
+      "title": "Link doses to their determinations",
+      "changes": [
+        "Temp basals and SMBs started by Trio are now linked to the determination that created them.",
+        "Doses started on the pump or from before this update may not show a linked determination."
+      ],
+      "category": "algorithm-and-dosing",
+      "sourceIds": [
+        "pr:nightscout/Trio#1927",
+        "commit:8a4392405fe7"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1927"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1927",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1927: Move to Async Device Delegates and Link Doses to Their Determination",
+          "url": "https://github.com/nightscout/Trio/pull/1927"
+        },
+        {
+          "id": "commit:8a4392405fe7",
+          "type": "commit",
+          "title": "Move to Async Device Delegates and Link Doses to Their Determination (#1927)",
+          "url": "https://github.com/gordolio/Trio/commit/8a4392405fe793ede2ba237282b7278dc848a4d2"
         }
       ]
     }
@@ -88,109 +122,7 @@
     {
       "category": "internal-and-build-system",
       "title": "Internal and Build-System Changes",
-      "items": [
-        {
-          "changeId": "pr:nightscout/Trio#1914",
-          "title": "Support building Trio on Xcode Cloud",
-          "changes": [
-            "Trio can now be built and uploaded from Xcode Cloud."
-          ],
-          "category": "internal-and-build-system",
-          "sourceIds": [
-            "pr:nightscout/Trio#1914",
-            "commit:94e63da5d1cd"
-          ],
-          "confidence": "high",
-          "humanReviewRequired": false,
-          "changeIds": [
-            "pr:nightscout/Trio#1914"
-          ],
-          "highlight": false,
-          "provenance": "upstream",
-          "sources": [
-            {
-              "id": "pr:nightscout/Trio#1914",
-              "type": "pull-request",
-              "title": "nightscout/Trio#1914: Prepare Trio for Xcode Cloud Builds",
-              "url": "https://github.com/nightscout/Trio/pull/1914"
-            },
-            {
-              "id": "commit:94e63da5d1cd",
-              "type": "commit",
-              "title": "Prepare Trio for Xcode Cloud Builds (#1914)",
-              "url": "https://github.com/gordolio/Trio/commit/94e63da5d1cda24193c604043d588fa6b6ea9490"
-            }
-          ]
-        },
-        {
-          "changeId": "commit:6cd8e1fc6a356dfaafab257a546c732288f4fa19",
-          "title": "Manual build runner choice: Mac mini or GitHub-hosted",
-          "changes": [
-            "You can choose to run manual builds on the project’s Mac mini or on GitHub-hosted runners.",
-            "Mac mini builds are restricted to the repository owner’s manual branch triggers."
-          ],
-          "category": "internal-and-build-system",
-          "sourceIds": [
-            "commit:6cd8e1fc6a35",
-            "diff:c70786ecac84"
-          ],
-          "confidence": "high",
-          "humanReviewRequired": false,
-          "changeIds": [
-            "commit:6cd8e1fc6a356dfaafab257a546c732288f4fa19"
-          ],
-          "highlight": false,
-          "provenance": "internal",
-          "sources": [
-            {
-              "id": "commit:6cd8e1fc6a35",
-              "type": "commit",
-              "title": "Default manual Trio builds to the Mac mini with a GitHub-hosted option",
-              "url": "https://github.com/gordolio/Trio/commit/6cd8e1fc6a356dfaafab257a546c732288f4fa19"
-            },
-            {
-              "id": "diff:c70786ecac84",
-              "type": "diff",
-              "title": "Diff for commit:6cd8e1fc6a356dfaafab257a546c732288f4fa19",
-              "url": "https://github.com/gordolio/Trio/compare/15beb81ee57eca0a0fd71888715e69d9937445e4...6cd8e1fc6a356dfaafab257a546c732288f4fa19"
-            }
-          ]
-        },
-        {
-          "changeId": "commit:7317d3167a3a43f6e0712bb5957e31b98685bd93",
-          "title": "Update Mac mini Xcode setting for CI",
-          "changes": [
-            "The project's GitHub build setup now targets the Mac mini's Xcode installation.",
-            "End users will not see any change to the app."
-          ],
-          "category": "internal-and-build-system",
-          "sourceIds": [
-            "commit:7317d3167a3a",
-            "diff:e31561d3c33f"
-          ],
-          "confidence": "high",
-          "humanReviewRequired": false,
-          "changeIds": [
-            "commit:7317d3167a3a43f6e0712bb5957e31b98685bd93"
-          ],
-          "highlight": false,
-          "provenance": "internal",
-          "sources": [
-            {
-              "id": "commit:7317d3167a3a",
-              "type": "commit",
-              "title": "Match the Mac mini Xcode path to GitHub-hosted Trio builds",
-              "url": "https://github.com/gordolio/Trio/commit/7317d3167a3a43f6e0712bb5957e31b98685bd93"
-            },
-            {
-              "id": "diff:e31561d3c33f",
-              "type": "diff",
-              "title": "Diff for commit:7317d3167a3a43f6e0712bb5957e31b98685bd93",
-              "url": "https://github.com/gordolio/Trio/compare/6cd8e1fc6a356dfaafab257a546c732288f4fa19...7317d3167a3a43f6e0712bb5957e31b98685bd93"
-            }
-          ]
-        }
-      ]
+      "items": []
     },
     {
       "category": "known-concerns",
@@ -202,89 +134,81 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1914,
-      "title": "Prepare Trio for Xcode Cloud Builds",
-      "body": "## Summary\n\nGitHub's Mac runners can queue for hours, so this lets Trio build on Xcode Cloud too, side by side with the GitHub build. Nothing changes for anyone who only builds on GitHub or on a Mac.\n\nXcode Cloud clones the fork and builds it as it is. It does not run Fastlane and does not know Trio's submodules, team ID, patches or build numbers, so the build scripts and docs here fill those gaps.\n\n## Changes\n\n- `ci_scripts/ci_post_clone.sh` (Xcode Cloud runs it after cloning):\n  - writes the team ID Xcode Cloud provides (`CI_TEAM_ID`) into the git-ignored `ConfigOverride.xcconfig`, as on a Mac. Nobody has to enter a team ID or set an environment variable\n  - puts the branch name back on the checkout, so the app shows its branch and not \"detached\"\n  - fetches the submodules\n  - applies the patches in `patches/`, as \"Customize Trio\" does on GitHub. A patch that does not apply stops the build\n  - optional workflow variable `DEV_BRANCH_WARNING_DISABLED` = `true`, as the GitHub variable of the same name\n- `ci_scripts/ci_post_xcodebuild.sh`: writes the branch, dev version and commit into TestFlight's \"What to Test\", as the GitHub build does.\n- `scripts/swiftformat.sh` and the Crashlytics dSYM build phase: Xcode Cloud sets `CI=TRUE`, not `CI=true`. Both now skip on either.\n- Watch app and complication versions (`project.pbxproj`): they had a fixed 1.0 (1), while the phone app takes its version and build number from `Config.xcconfig`. Now all three take them from `Config.xcconfig`.\n- `fastlane/Fastfile`: the GitHub build takes the next whole number after the highest upload (failed uploads included), not after the newest. That keeps GitHub builds working after Xcode Cloud has uploaded, and `main` can still count on from it.\n- `fastlane/testflight.md`: new section \"Building with Xcode Cloud instead\" with\n  - setup without a Mac, which links the guide at https://loopkit.github.io/xcode-cloud-setup/trio/\n  - workflow setup in Xcode on a Mac\n  - build numbers when both build systems are used\n\n## Setup on Xcode Cloud\n\n- The workflow archives the `Trio` scheme for TestFlight. No environment variable is needed.\n- Without a Mac: the guide linked above connects the fork, creates the workflow and sets the Next Build Number from an iPhone or a computer. It uses the App Store Connect calls @EJM0 worked out in this thread.\n- With a Mac: create the workflow in Xcode as described in `fastlane/testflight.md`.\n- Xcode Cloud counts its own build numbers. Its Next Build Number has to be above the highest TestFlight build before the first build, and again after GitHub builds.\n\n## Testing\n\n- An earlier state of this branch, with the team ID taken from a `TRIO_TEAM_ID` workflow variable, was built over several weeks by several testers on Xcode Cloud and on GitHub side by side. On an Xcode Cloud build the branch shows in Settings, no longer \"detached\".\n- `ci_post_clone.sh` as it is now, dry run in a throwaway repository: writes the team ID from `CI_TEAM_ID`, restores the branch name, stops without `CI_TEAM_ID`, and stops on a patch that does not apply.\n- Not run yet: an Xcode Cloud build of Trio since the team ID comes from `CI_TEAM_ID` only. Loop's build script signs the same way and its builds reached TestFlight (LoopKit/LoopWorkspace#638).\n- Not run yet: the linked no-Mac guide for Trio on a real account. Its page says the same.\n\n## Not changed / Follow-ups\n\n- The GitHub build and its secrets are unchanged, apart from how it picks the next build number.\n- A workflow that still sets `TRIO_TEAM_ID` keeps working. The variable is ignored.\n- Trio Docs need the Xcode Cloud setup too, as asked for in review.\n- Proposed in this thread as a follow-up PR: an optional \"Sync fork\" workflow that updates the fork without a Mac runner, so that a branch change can start the Xcode Cloud build.\n",
+      "number": 1958,
+      "title": "Keep the hidden chart readout from widening the home screen",
+      "body": "closes #1948\n\nchanges in:\n- home screen, chart readout: `mealPanel` in `HomeRootView+MealPanel.swift` and `ChartSelectionRow.swift`\n\nas @kab2000 reported, the right side of the home screen gets cut off, and it stays cut off until Trio is restarted. it happens after a long press on the chart.\n\ncause: the readout (`ChartSelectionRow`) sits in a `ZStack` with the IOB and COB row. its items have a fixed size, so with large text the row can be wider than the screen, and it then makes the whole home screen wider. after the press the readout is only hidden with `.opacity(0)`, so its width still counts.\n\nchange:\n- `.frame(minWidth: 0, maxWidth: .infinity)` on the readout in `mealPanel`, so it takes the width of the screen and never more.\n- 2 more, smaller steps in its `ViewThatFits`, with a fixed `.dynamicTypeSize` like in `ForecastChart.swift`, so the values still fit with large text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), mg/dL, Smooth Glucose on, 12 h clock, text size extra-extra-large, one long press on the chart:\n- before: the loop status, the bell, the y axis labels and the cards are cut off on the right, also after the press\n- after: nothing is cut off, during and after the press\n\nalso tested on smaller phones (iPhone SE 3rd generation, iPhone 17e): nothing is cut off.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/a0f216f0-c443-4fef-9f97-9ca0b1c676ff\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/21e4acf5-f76c-4d67-ba1f-55c60ca92609\" /> |\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1914",
-      "mergedAt": "2026-12-28T07:24:45Z"
+      "url": "https://github.com/nightscout/Trio/pull/1958",
+      "mergedAt": "2026-12-29T21:23:25Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1914,
-      "title": "Prepare Trio for Xcode Cloud Builds",
-      "body": "## Summary\n\nGitHub's Mac runners can queue for hours, so this lets Trio build on Xcode Cloud too, side by side with the GitHub build. Nothing changes for anyone who only builds on GitHub or on a Mac.\n\nXcode Cloud clones the fork and builds it as it is. It does not run Fastlane and does not know Trio's submodules, team ID, patches or build numbers, so the build scripts and docs here fill those gaps.\n\n## Changes\n\n- `ci_scripts/ci_post_clone.sh` (Xcode Cloud runs it after cloning):\n  - writes the team ID Xcode Cloud provides (`CI_TEAM_ID`) into the git-ignored `ConfigOverride.xcconfig`, as on a Mac. Nobody has to enter a team ID or set an environment variable\n  - puts the branch name back on the checkout, so the app shows its branch and not \"detached\"\n  - fetches the submodules\n  - applies the patches in `patches/`, as \"Customize Trio\" does on GitHub. A patch that does not apply stops the build\n  - optional workflow variable `DEV_BRANCH_WARNING_DISABLED` = `true`, as the GitHub variable of the same name\n- `ci_scripts/ci_post_xcodebuild.sh`: writes the branch, dev version and commit into TestFlight's \"What to Test\", as the GitHub build does.\n- `scripts/swiftformat.sh` and the Crashlytics dSYM build phase: Xcode Cloud sets `CI=TRUE`, not `CI=true`. Both now skip on either.\n- Watch app and complication versions (`project.pbxproj`): they had a fixed 1.0 (1), while the phone app takes its version and build number from `Config.xcconfig`. Now all three take them from `Config.xcconfig`.\n- `fastlane/Fastfile`: the GitHub build takes the next whole number after the highest upload (failed uploads included), not after the newest. That keeps GitHub builds working after Xcode Cloud has uploaded, and `main` can still count on from it.\n- `fastlane/testflight.md`: new section \"Building with Xcode Cloud instead\" with\n  - setup without a Mac, which links the guide at https://loopkit.github.io/xcode-cloud-setup/trio/\n  - workflow setup in Xcode on a Mac\n  - build numbers when both build systems are used\n\n## Setup on Xcode Cloud\n\n- The workflow archives the `Trio` scheme for TestFlight. No environment variable is needed.\n- Without a Mac: the guide linked above connects the fork, creates the workflow and sets the Next Build Number from an iPhone or a computer. It uses the App Store Connect calls @EJM0 worked out in this thread.\n- With a Mac: create the workflow in Xcode as described in `fastlane/testflight.md`.\n- Xcode Cloud counts its own build numbers. Its Next Build Number has to be above the highest TestFlight build before the first build, and again after GitHub builds.\n\n## Testing\n\n- An earlier state of this branch, with the team ID taken from a `TRIO_TEAM_ID` workflow variable, was built over several weeks by several testers on Xcode Cloud and on GitHub side by side. On an Xcode Cloud build the branch shows in Settings, no longer \"detached\".\n- `ci_post_clone.sh` as it is now, dry run in a throwaway repository: writes the team ID from `CI_TEAM_ID`, restores the branch name, stops without `CI_TEAM_ID`, and stops on a patch that does not apply.\n- Not run yet: an Xcode Cloud build of Trio since the team ID comes from `CI_TEAM_ID` only. Loop's build script signs the same way and its builds reached TestFlight (LoopKit/LoopWorkspace#638).\n- Not run yet: the linked no-Mac guide for Trio on a real account. Its page says the same.\n\n## Not changed / Follow-ups\n\n- The GitHub build and its secrets are unchanged, apart from how it picks the next build number.\n- A workflow that still sets `TRIO_TEAM_ID` keeps working. The variable is ignored.\n- Trio Docs need the Xcode Cloud setup too, as asked for in review.\n- Proposed in this thread as a follow-up PR: an optional \"Sync fork\" workflow that updates the fork without a Mac runner, so that a branch change can start the Xcode Cloud build.\n",
+      "number": 1958,
+      "title": "Keep the hidden chart readout from widening the home screen",
+      "body": "closes #1948\n\nchanges in:\n- home screen, chart readout: `mealPanel` in `HomeRootView+MealPanel.swift` and `ChartSelectionRow.swift`\n\nas @kab2000 reported, the right side of the home screen gets cut off, and it stays cut off until Trio is restarted. it happens after a long press on the chart.\n\ncause: the readout (`ChartSelectionRow`) sits in a `ZStack` with the IOB and COB row. its items have a fixed size, so with large text the row can be wider than the screen, and it then makes the whole home screen wider. after the press the readout is only hidden with `.opacity(0)`, so its width still counts.\n\nchange:\n- `.frame(minWidth: 0, maxWidth: .infinity)` on the readout in `mealPanel`, so it takes the width of the screen and never more.\n- 2 more, smaller steps in its `ViewThatFits`, with a fixed `.dynamicTypeSize` like in `ForecastChart.swift`, so the values still fit with large text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), mg/dL, Smooth Glucose on, 12 h clock, text size extra-extra-large, one long press on the chart:\n- before: the loop status, the bell, the y axis labels and the cards are cut off on the right, also after the press\n- after: nothing is cut off, during and after the press\n\nalso tested on smaller phones (iPhone SE 3rd generation, iPhone 17e): nothing is cut off.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/a0f216f0-c443-4fef-9f97-9ca0b1c676ff\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/21e4acf5-f76c-4d67-ba1f-55c60ca92609\" /> |\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1914",
-      "mergedAt": "2026-12-28T07:24:45Z"
+      "url": "https://github.com/nightscout/Trio/pull/1958",
+      "mergedAt": "2026-12-29T21:23:25Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1873,
-      "title": "Modernize App Icon Picker and add Multiple Icon Variants",
-      "body": "## App icon picker: swipe between designs, tap a style\n\nThe old picker showed all icons in one grid without names. This one follows dnzxy's carousel draft from the comments: one page for each design, with its styles below.\n\n### How it works\n- **Designs:** swipe the big icon between Trio, Cat with Pod and Diabeetus. The neighbors peek in at the sides, and a soft glow behind the icon takes its colors.\n- **Styles:** the row below shows the styles of the design you are looking at, as small real icons with names.\n- **Setting the icon:** tap a style and it becomes the app icon. The current one has a ring and a checkmark. Swiping alone changes nothing.\n- **More styles on the right:** while there are more, the row fades out there behind an arrow.\n- The picker opens on the current icon. The style you tapped stays while you swipe, where the design has it.\n- VoiceOver reads the design and style names instead of the internal file names.\n\n### Different from the draft\n- There is no \"Use This Icon\" button, because a tap on a style already sets the icon.\n- Shadow, Circle and 3D are still there as Trio styles, because these icons are already in `dev`.\n- Only existing icons are shown, so Cat with Pod has two styles and Diabeetus has one.\n\n### Not changed\n- No new icons: Liquid Glass Rainbow and Gummy Clusters are no longer part of this PR.\n- The default icon and the code that switches icons.\n\n### Notes\n- `IconDesignTests` checks that the picker shows every icon exactly once.\n- The new texts still need to be translated.\n- New screenshots will follow.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "number": 1927,
+      "title": "Move to Async Device Delegates and Link Doses to Their Determination",
+      "body": "LoopKit dropped `delegateQueue` and replaced `decisionId` with a required `doseId`. This moves Trio and its kits over, and uses the id to link each temp basal and SMB to the determination that drove it.\n\n## Changes\n\n- `DeviceDataManager`, `PluginSource`, `WatchCGMHost`: async delegate methods, no delegate queue\n- `OrefDetermination`: `tempBasalDoseId` and `smbDoseId`, separate because one determination can drive both. `PumpEventStored`: `doseId`, as reported back by the pump (lightweight migration)\n- `PumpEventStored.drivingDetermination()` finds the determination for a dose, also when the pump reports it late\n- Remove `pumpManagerRecommendsLoop` and `performOnCGMManagerQueue`, both unused now\n- Kits track `trio` instead of `trio-next-dev`, merged with their upstream `dev`. The old pins stay reachable; LoopKit's previous `trio` is tagged `trio-legacy`\n- TandemKit is pinned to a new `trio` branch in jwoglom/TandemKit: `loop-dev` merged with `dev`\n- SyaiKit URL points to `ETolboom/SyaiKit`. `CODEOWNERS` files that came in with the upstream sync are removed from the kit `trio` branches\n- G6SensorKit is pinned to `main`, which also ignores implausible battery readings, confirms a low battery with a second reading, shows temporary sensor issues and failed sensors, and keeps the entered sensor code when a sensor starts\n- LibreTransmitter includes LoopKit/LibreTransmitter#74: Libre 2 sensor status, alerts and new settings screens\n- SyaiKit adds V1.5 sensors and regional uploads\n\nManual, remote, watch and shortcut boluses get an id but no determination. Doses from before this change and doses started on the pump have no link.\n\n> [!IMPORTANT]\n> - Do not delete `trio-next-dev` before this is merged.\n\n## Testing\n\n- TrioTests: 1476 tests in 174 suites pass. \"Can parse mmol/L settings to mg/dL\" failed in one run and passed in four reruns\n- Opening an old Core Data store with the new model keeps its rows\n- Kit suites pass for LoopKit, Omnipod, Tandem, Dana, Medtrum, Syai, G6 core, LibreTransmitter, LibreLoop, Eversense, AccuChek and TidepoolService\n- G7SensorKit: all 218 tests pass. Two tests expected a new sensor to replace the current one at once; with our next-sensor feature (LoopKit/G7SensorKit#152) that only happens once the current one has ended, so they now use an expired sensor. `testDiscoveringASensorSchedulesTheSessionTimedAlerts` failed in one run and passed in 20 repeats\n- Not run: MinimedKit and RileyLinkKit suites, and any pump or CGM on a device\n\n## Dosing\n\nTrio's own dose calculation is unchanged. The enactment and pump event paths are touched, and the new kit pins change some dose amounts and records:\n\n- DanaKit (bastiaanv/DanaKit#62): basal rates and boluses are rounded to 0.01 U instead of truncated, so some are 0.01 U higher than before\n- OmnipodKit (loopandlearn/OmnipodKit#236): a dose that would end before its start is recorded as more insulin delivered, not less\n- OmnipodKit (loopandlearn/OmnipodKit#237): a pod fault no longer ends delivery before the pod's last answer. IOB could read too high after a fault, so it can now be lower than before\n\n- DanaKit (bastiaanv/DanaKit#79, bastiaanv/DanaKit#84): suspends and boluses read from the pump's history get corrected dates. An extended bolus read both before and after the update could be stored twice, so IOB would be too high. Upstream calls this unlikely; not tested\n\nSome kits also change the glucose values Trio doses on:\n\n- LibreTransmitter (LoopKit/LibreTransmitter#74), for everyone who never changed these settings:\n  - The sensor-age adjustment is on by default, to match the manufacturer's algorithm. It raises readings on a new sensor, lows most of all: 4 hours after start, 54 mg/dL shows as 81 mg/dL. This can delay low alerts and increase dosing. It can be turned off in the CGM settings\n  - Smoothing defaults to temperature smoothing instead of 5-point averaging\n  - Both need to be in the release notes\n- SyaiKit (ETolboom/SyaiKit#16): a single false spike is replaced by a nearby reading, as in the official app\n\nThis list may not be complete. All of it needs in-vitro testing before merge.\n\n## Follow-ups\n\n- Trio ignores LoopKit's new `pumpRemoved` / `pumpAdded` events. A pump removed while suspended may leave the suspend open in IOB (see LoopKit/LoopKit#729). Not reproduced yet\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1873",
-      "mergedAt": "2026-12-28T08:12:57Z"
+      "url": "https://github.com/nightscout/Trio/pull/1927",
+      "mergedAt": "2026-12-29T21:24:25Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1873,
-      "title": "Modernize App Icon Picker and add Multiple Icon Variants",
-      "body": "## App icon picker: swipe between designs, tap a style\n\nThe old picker showed all icons in one grid without names. This one follows dnzxy's carousel draft from the comments: one page for each design, with its styles below.\n\n### How it works\n- **Designs:** swipe the big icon between Trio, Cat with Pod and Diabeetus. The neighbors peek in at the sides, and a soft glow behind the icon takes its colors.\n- **Styles:** the row below shows the styles of the design you are looking at, as small real icons with names.\n- **Setting the icon:** tap a style and it becomes the app icon. The current one has a ring and a checkmark. Swiping alone changes nothing.\n- **More styles on the right:** while there are more, the row fades out there behind an arrow.\n- The picker opens on the current icon. The style you tapped stays while you swipe, where the design has it.\n- VoiceOver reads the design and style names instead of the internal file names.\n\n### Different from the draft\n- There is no \"Use This Icon\" button, because a tap on a style already sets the icon.\n- Shadow, Circle and 3D are still there as Trio styles, because these icons are already in `dev`.\n- Only existing icons are shown, so Cat with Pod has two styles and Diabeetus has one.\n\n### Not changed\n- No new icons: Liquid Glass Rainbow and Gummy Clusters are no longer part of this PR.\n- The default icon and the code that switches icons.\n\n### Notes\n- `IconDesignTests` checks that the picker shows every icon exactly once.\n- The new texts still need to be translated.\n- New screenshots will follow.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "number": 1927,
+      "title": "Move to Async Device Delegates and Link Doses to Their Determination",
+      "body": "LoopKit dropped `delegateQueue` and replaced `decisionId` with a required `doseId`. This moves Trio and its kits over, and uses the id to link each temp basal and SMB to the determination that drove it.\n\n## Changes\n\n- `DeviceDataManager`, `PluginSource`, `WatchCGMHost`: async delegate methods, no delegate queue\n- `OrefDetermination`: `tempBasalDoseId` and `smbDoseId`, separate because one determination can drive both. `PumpEventStored`: `doseId`, as reported back by the pump (lightweight migration)\n- `PumpEventStored.drivingDetermination()` finds the determination for a dose, also when the pump reports it late\n- Remove `pumpManagerRecommendsLoop` and `performOnCGMManagerQueue`, both unused now\n- Kits track `trio` instead of `trio-next-dev`, merged with their upstream `dev`. The old pins stay reachable; LoopKit's previous `trio` is tagged `trio-legacy`\n- TandemKit is pinned to a new `trio` branch in jwoglom/TandemKit: `loop-dev` merged with `dev`\n- SyaiKit URL points to `ETolboom/SyaiKit`. `CODEOWNERS` files that came in with the upstream sync are removed from the kit `trio` branches\n- G6SensorKit is pinned to `main`, which also ignores implausible battery readings, confirms a low battery with a second reading, shows temporary sensor issues and failed sensors, and keeps the entered sensor code when a sensor starts\n- LibreTransmitter includes LoopKit/LibreTransmitter#74: Libre 2 sensor status, alerts and new settings screens\n- SyaiKit adds V1.5 sensors and regional uploads\n\nManual, remote, watch and shortcut boluses get an id but no determination. Doses from before this change and doses started on the pump have no link.\n\n> [!IMPORTANT]\n> - Do not delete `trio-next-dev` before this is merged.\n\n## Testing\n\n- TrioTests: 1476 tests in 174 suites pass. \"Can parse mmol/L settings to mg/dL\" failed in one run and passed in four reruns\n- Opening an old Core Data store with the new model keeps its rows\n- Kit suites pass for LoopKit, Omnipod, Tandem, Dana, Medtrum, Syai, G6 core, LibreTransmitter, LibreLoop, Eversense, AccuChek and TidepoolService\n- G7SensorKit: all 218 tests pass. Two tests expected a new sensor to replace the current one at once; with our next-sensor feature (LoopKit/G7SensorKit#152) that only happens once the current one has ended, so they now use an expired sensor. `testDiscoveringASensorSchedulesTheSessionTimedAlerts` failed in one run and passed in 20 repeats\n- Not run: MinimedKit and RileyLinkKit suites, and any pump or CGM on a device\n\n## Dosing\n\nTrio's own dose calculation is unchanged. The enactment and pump event paths are touched, and the new kit pins change some dose amounts and records:\n\n- DanaKit (bastiaanv/DanaKit#62): basal rates and boluses are rounded to 0.01 U instead of truncated, so some are 0.01 U higher than before\n- OmnipodKit (loopandlearn/OmnipodKit#236): a dose that would end before its start is recorded as more insulin delivered, not less\n- OmnipodKit (loopandlearn/OmnipodKit#237): a pod fault no longer ends delivery before the pod's last answer. IOB could read too high after a fault, so it can now be lower than before\n\n- DanaKit (bastiaanv/DanaKit#79, bastiaanv/DanaKit#84): suspends and boluses read from the pump's history get corrected dates. An extended bolus read both before and after the update could be stored twice, so IOB would be too high. Upstream calls this unlikely; not tested\n\nSome kits also change the glucose values Trio doses on:\n\n- LibreTransmitter (LoopKit/LibreTransmitter#74), for everyone who never changed these settings:\n  - The sensor-age adjustment is on by default, to match the manufacturer's algorithm. It raises readings on a new sensor, lows most of all: 4 hours after start, 54 mg/dL shows as 81 mg/dL. This can delay low alerts and increase dosing. It can be turned off in the CGM settings\n  - Smoothing defaults to temperature smoothing instead of 5-point averaging\n  - Both need to be in the release notes\n- SyaiKit (ETolboom/SyaiKit#16): a single false spike is replaced by a nearby reading, as in the official app\n\nThis list may not be complete. All of it needs in-vitro testing before merge.\n\n## Follow-ups\n\n- Trio ignores LoopKit's new `pumpRemoved` / `pumpAdded` events. A pump removed while suspended may leave the suspend open in IOB (see LoopKit/LoopKit#729). Not reproduced yet\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1873",
-      "mergedAt": "2026-12-28T08:12:57Z"
+      "url": "https://github.com/nightscout/Trio/pull/1927",
+      "mergedAt": "2026-12-29T21:24:25Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "94e63da5d1cda24193c604043d588fa6b6ea9490",
-      "subject": "Prepare Trio for Xcode Cloud Builds (#1914)",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-28T01:24:44-06:00"
+      "sha": "5edd206bb87b7cc65648024087b172c794e8c8cf",
+      "subject": "Keep the hidden chart readout from widening the home screen (#1958)",
+      "author": "/dev/null",
+      "authoredAt": "2026-12-29T23:23:24+02:00"
     },
     {
-      "sha": "fe96304298e1de255cab3d0d28e67283b640c154",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.20 [skip ci]",
+      "sha": "ccbbd97fbc8755a04c79a42c8bb0df97dd6e5611",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.22 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-28T07:24:59Z"
+      "authoredAt": "2026-12-29T21:23:38Z"
     },
     {
-      "sha": "638bb6926f135a3e12a3b626ed85471f9771ccd9",
-      "subject": "Modernize App Icon Picker and add Multiple Icon Variants (#1873)",
-      "author": "Elias",
-      "authoredAt": "2026-12-28T09:12:56+01:00"
+      "sha": "8a4392405fe793ede2ba237282b7278dc848a4d2",
+      "subject": "Move to Async Device Delegates and Link Doses to Their Determination (#1927)",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-29T14:24:25-07:00"
     },
     {
-      "sha": "fec2b9613b2b44bb1275c158c6ef6f7f6233a7cb",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.21 [skip ci]",
+      "sha": "2bf8e9bc31fb5d15d89a8d4fb964a9dce6314821",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.23 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-28T08:13:13Z"
+      "authoredAt": "2026-12-29T21:24:40Z"
     },
     {
-      "sha": "15beb81ee57eca0a0fd71888715e69d9937445e4",
+      "sha": "4f60a5d429f3e53aa10d29aa2f20164f7744572b",
       "subject": "Merge branch 'nightscout:dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-12-28T13:43:21-06:00"
-    },
-    {
-      "sha": "6cd8e1fc6a356dfaafab257a546c732288f4fa19",
-      "subject": "Default manual Trio builds to the Mac mini with a GitHub-hosted option",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-28T15:10:01-06:00"
-    },
-    {
-      "sha": "7317d3167a3a43f6e0712bb5957e31b98685bd93",
-      "subject": "Match the Mac mini Xcode path to GitHub-hosted Trio builds",
-      "author": "Gordon Child",
-      "authoredAt": "2026-12-28T15:20:01-06:00"
+      "authoredAt": "2026-12-29T18:09:47-06:00"
     }
   ],
   "includedFiles": [
     {
       "status": "M",
-      "path": ".github/workflows/build_trio.yml"
+      "path": ".gitmodules"
+    },
+    {
+      "status": "M",
+      "path": "AccuChekKit"
     },
     {
       "status": "M",
@@ -292,43 +216,171 @@
     },
     {
       "status": "M",
-      "path": "Trio.xcodeproj/project.pbxproj"
+      "path": "DanaKit"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Models/Icons.swift"
-    },
-    {
-      "status": "D",
-      "path": "Trio/Sources/Modules/IconConfig/View/IconImage.swift"
+      "path": "EversenseKit"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Modules/IconConfig/View/IconSelection.swift"
-    },
-    {
-      "status": "A",
-      "path": "TrioTests/IconDesignTests.swift"
-    },
-    {
-      "status": "A",
-      "path": "ci_scripts/ci_post_clone.sh"
-    },
-    {
-      "status": "A",
-      "path": "ci_scripts/ci_post_xcodebuild.sh"
+      "path": "G6SensorKit"
     },
     {
       "status": "M",
-      "path": "fastlane/Fastfile"
+      "path": "G7SensorKit"
     },
     {
       "status": "M",
-      "path": "fastlane/testflight.md"
+      "path": "LibreLoop"
     },
     {
       "status": "M",
-      "path": "scripts/swiftformat.sh"
+      "path": "LibreTransmitter"
+    },
+    {
+      "status": "M",
+      "path": "LoopKit"
+    },
+    {
+      "status": "M",
+      "path": "MedtrumKit"
+    },
+    {
+      "status": "M",
+      "path": "MinimedKit"
+    },
+    {
+      "status": "M",
+      "path": "Model/Classes+Properties/OrefDetermination+CoreDataProperties.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/Classes+Properties/PumpEventStored+CoreDataProperties.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/Helper/PumpEvent+helper.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/TrioCoreDataPersistentContainer.xcdatamodeld/TrioCoreDataPersistentContainer.xcdatamodel/contents"
+    },
+    {
+      "status": "M",
+      "path": "OmnipodKit"
+    },
+    {
+      "status": "M",
+      "path": "RileyLinkKit"
+    },
+    {
+      "status": "M",
+      "path": "SyaiKit"
+    },
+    {
+      "status": "M",
+      "path": "TandemKit"
+    },
+    {
+      "status": "M",
+      "path": "TidepoolService"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Devices/WatchCGMHost.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Devices/WatchDeviceManagers.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/APSManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/CGM/PluginSource.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/DeviceDataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/FetchGlucoseManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/OpenAPS/OpenAPS.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Storage/PumpHistoryStorage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/DispatchQueue+Extensions.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/HomeStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/Chart/ChartElements/ChartSelectionRow.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView+MealPanel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/WatchConfig/WatchConfigStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Network/TidepoolManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/WatchManager/AppleWatchManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventFinalizationTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventPredicateTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpHistoryStorageTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpStatusStorageTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/G6SensorKitTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileTestSupport.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TidepoolTherapySettingsTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "dexcom-share-client-swift"
+    },
+    {
+      "status": "M",
+      "path": "scripts/define_common_trio.sh"
     }
   ]
 }

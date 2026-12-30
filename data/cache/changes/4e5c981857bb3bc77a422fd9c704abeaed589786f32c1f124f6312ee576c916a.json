@@ -1,0 +1,22 @@
+{
+  "inputHash": "f759d7ee6b3e1a4e0b1119c69fbe19a828b5665aca3ce4a281681e42f8c155e8",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1958",
+    "title": "Prevent chart readout from widening home screen",
+    "changes": [
+      "Hidden chart readout no longer makes the home screen wider.",
+      "Long‑pressing the chart no longer cuts off items on the right side."
+    ],
+    "category": "interface-improvements",
+    "sourceIds": [
+      "pr:nightscout/Trio#1958",
+      "diff:4e5c981857bb"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

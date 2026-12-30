@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 52644481445,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/52644481445",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "7317d3167a3a43f6e0712bb5957e31b98685bd93",
+    "currentBuiltSha": "4f60a5d429f3e53aa10d29aa2f20164f7744572b",
+    "shortSha": "4f60a5d",
+    "buildDate": "2026-12-30T00:27:07.000Z",
+    "generationDate": "2026-12-30T00:38:31.281Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1958",
+      "title": "Prevent chart readout from widening home screen",
+      "changes": [
+        "Hidden chart readout no longer makes the home screen wider.",
+        "Long‑pressing the chart no longer cuts off items on the right side."
+      ],
+      "category": "interface-improvements",
+      "sourceIds": [
+        "pr:nightscout/Trio#1958",
+        "diff:4e5c981857bb"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1958"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1958",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1958: Keep the hidden chart readout from widening the home screen",
+          "url": "https://github.com/nightscout/Trio/pull/1958"
+        },
+        {
+          "id": "diff:4e5c981857bb",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1958",
+          "url": "https://github.com/gordolio/Trio/compare/fec2b9613b2b44bb1275c158c6ef6f7f6233a7cb...5edd206bb87b7cc65648024087b172c794e8c8cf"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1927",
+      "title": "Link doses to their determinations",
+      "changes": [
+        "Temp basals and SMBs started by Trio are now linked to the determination that created them.",
+        "Doses started on the pump or from before this update may not show a linked determination."
+      ],
+      "category": "algorithm-and-dosing",
+      "sourceIds": [
+        "pr:nightscout/Trio#1927",
+        "commit:8a4392405fe7"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1927"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1927",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1927: Move to Async Device Delegates and Link Doses to Their Determination",
+          "url": "https://github.com/nightscout/Trio/pull/1927"
+        },
+        {
+          "id": "commit:8a4392405fe7",
+          "type": "commit",
+          "title": "Move to Async Device Delegates and Link Doses to Their Determination (#1927)",
+          "url": "https://github.com/gordolio/Trio/commit/8a4392405fe793ede2ba237282b7278dc848a4d2"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1958,
+      "title": "Keep the hidden chart readout from widening the home screen",
+      "body": "closes #1948\n\nchanges in:\n- home screen, chart readout: `mealPanel` in `HomeRootView+MealPanel.swift` and `ChartSelectionRow.swift`\n\nas @kab2000 reported, the right side of the home screen gets cut off, and it stays cut off until Trio is restarted. it happens after a long press on the chart.\n\ncause: the readout (`ChartSelectionRow`) sits in a `ZStack` with the IOB and COB row. its items have a fixed size, so with large text the row can be wider than the screen, and it then makes the whole home screen wider. after the press the readout is only hidden with `.opacity(0)`, so its width still counts.\n\nchange:\n- `.frame(minWidth: 0, maxWidth: .infinity)` on the readout in `mealPanel`, so it takes the width of the screen and never more.\n- 2 more, smaller steps in its `ViewThatFits`, with a fixed `.dynamicTypeSize` like in `ForecastChart.swift`, so the values still fit with large text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), mg/dL, Smooth Glucose on, 12 h clock, text size extra-extra-large, one long press on the chart:\n- before: the loop status, the bell, the y axis labels and the cards are cut off on the right, also after the press\n- after: nothing is cut off, during and after the press\n\nalso tested on smaller phones (iPhone SE 3rd generation, iPhone 17e): nothing is cut off.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/a0f216f0-c443-4fef-9f97-9ca0b1c676ff\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/21e4acf5-f76c-4d67-ba1f-55c60ca92609\" /> |\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1958",
+      "mergedAt": "2026-12-29T21:23:25Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1958,
+      "title": "Keep the hidden chart readout from widening the home screen",
+      "body": "closes #1948\n\nchanges in:\n- home screen, chart readout: `mealPanel` in `HomeRootView+MealPanel.swift` and `ChartSelectionRow.swift`\n\nas @kab2000 reported, the right side of the home screen gets cut off, and it stays cut off until Trio is restarted. it happens after a long press on the chart.\n\ncause: the readout (`ChartSelectionRow`) sits in a `ZStack` with the IOB and COB row. its items have a fixed size, so with large text the row can be wider than the screen, and it then makes the whole home screen wider. after the press the readout is only hidden with `.opacity(0)`, so its width still counts.\n\nchange:\n- `.frame(minWidth: 0, maxWidth: .infinity)` on the readout in `mealPanel`, so it takes the width of the screen and never more.\n- 2 more, smaller steps in its `ViewThatFits`, with a fixed `.dynamicTypeSize` like in `ForecastChart.swift`, so the values still fit with large text.\n\ntested in the simulator (iPhone 17 Pro, iOS 26.5), mg/dL, Smooth Glucose on, 12 h clock, text size extra-extra-large, one long press on the chart:\n- before: the loop status, the bell, the y axis labels and the cards are cut off on the right, also after the press\n- after: nothing is cut off, during and after the press\n\nalso tested on smaller phones (iPhone SE 3rd generation, iPhone 17e): nothing is cut off.\n\n| before | after |\n| --- | --- |\n| <img width=\"300\" alt=\"before\" src=\"https://github.com/user-attachments/assets/a0f216f0-c443-4fef-9f97-9ca0b1c676ff\" /> | <img width=\"300\" alt=\"after\" src=\"https://github.com/user-attachments/assets/21e4acf5-f76c-4d67-ba1f-55c60ca92609\" /> |\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1958",
+      "mergedAt": "2026-12-29T21:23:25Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1927,
+      "title": "Move to Async Device Delegates and Link Doses to Their Determination",
+      "body": "LoopKit dropped `delegateQueue` and replaced `decisionId` with a required `doseId`. This moves Trio and its kits over, and uses the id to link each temp basal and SMB to the determination that drove it.\n\n## Changes\n\n- `DeviceDataManager`, `PluginSource`, `WatchCGMHost`: async delegate methods, no delegate queue\n- `OrefDetermination`: `tempBasalDoseId` and `smbDoseId`, separate because one determination can drive both. `PumpEventStored`: `doseId`, as reported back by the pump (lightweight migration)\n- `PumpEventStored.drivingDetermination()` finds the determination for a dose, also when the pump reports it late\n- Remove `pumpManagerRecommendsLoop` and `performOnCGMManagerQueue`, both unused now\n- Kits track `trio` instead of `trio-next-dev`, merged with their upstream `dev`. The old pins stay reachable; LoopKit's previous `trio` is tagged `trio-legacy`\n- TandemKit is pinned to a new `trio` branch in jwoglom/TandemKit: `loop-dev` merged with `dev`\n- SyaiKit URL points to `ETolboom/SyaiKit`. `CODEOWNERS` files that came in with the upstream sync are removed from the kit `trio` branches\n- G6SensorKit is pinned to `main`, which also ignores implausible battery readings, confirms a low battery with a second reading, shows temporary sensor issues and failed sensors, and keeps the entered sensor code when a sensor starts\n- LibreTransmitter includes LoopKit/LibreTransmitter#74: Libre 2 sensor status, alerts and new settings screens\n- SyaiKit adds V1.5 sensors and regional uploads\n\nManual, remote, watch and shortcut boluses get an id but no determination. Doses from before this change and doses started on the pump have no link.\n\n> [!IMPORTANT]\n> - Do not delete `trio-next-dev` before this is merged.\n\n## Testing\n\n- TrioTests: 1476 tests in 174 suites pass. \"Can parse mmol/L settings to mg/dL\" failed in one run and passed in four reruns\n- Opening an old Core Data store with the new model keeps its rows\n- Kit suites pass for LoopKit, Omnipod, Tandem, Dana, Medtrum, Syai, G6 core, LibreTransmitter, LibreLoop, Eversense, AccuChek and TidepoolService\n- G7SensorKit: all 218 tests pass. Two tests expected a new sensor to replace the current one at once; with our next-sensor feature (LoopKit/G7SensorKit#152) that only happens once the current one has ended, so they now use an expired sensor. `testDiscoveringASensorSchedulesTheSessionTimedAlerts` failed in one run and passed in 20 repeats\n- Not run: MinimedKit and RileyLinkKit suites, and any pump or CGM on a device\n\n## Dosing\n\nTrio's own dose calculation is unchanged. The enactment and pump event paths are touched, and the new kit pins change some dose amounts and records:\n\n- DanaKit (bastiaanv/DanaKit#62): basal rates and boluses are rounded to 0.01 U instead of truncated, so some are 0.01 U higher than before\n- OmnipodKit (loopandlearn/OmnipodKit#236): a dose that would end before its start is recorded as more insulin delivered, not less\n- OmnipodKit (loopandlearn/OmnipodKit#237): a pod fault no longer ends delivery before the pod's last answer. IOB could read too high after a fault, so it can now be lower than before\n\n- DanaKit (bastiaanv/DanaKit#79, bastiaanv/DanaKit#84): suspends and boluses read from the pump's history get corrected dates. An extended bolus read both before and after the update could be stored twice, so IOB would be too high. Upstream calls this unlikely; not tested\n\nSome kits also change the glucose values Trio doses on:\n\n- LibreTransmitter (LoopKit/LibreTransmitter#74), for everyone who never changed these settings:\n  - The sensor-age adjustment is on by default, to match the manufacturer's algorithm. It raises readings on a new sensor, lows most of all: 4 hours after start, 54 mg/dL shows as 81 mg/dL. This can delay low alerts and increase dosing. It can be turned off in the CGM settings\n  - Smoothing defaults to temperature smoothing instead of 5-point averaging\n  - Both need to be in the release notes\n- SyaiKit (ETolboom/SyaiKit#16): a single false spike is replaced by a nearby reading, as in the official app\n\nThis list may not be complete. All of it needs in-vitro testing before merge.\n\n## Follow-ups\n\n- Trio ignores LoopKit's new `pumpRemoved` / `pumpAdded` events. A pump removed while suspended may leave the suspend open in IOB (see LoopKit/LoopKit#729). Not reproduced yet\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1927",
+      "mergedAt": "2026-12-29T21:24:25Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1927,
+      "title": "Move to Async Device Delegates and Link Doses to Their Determination",
+      "body": "LoopKit dropped `delegateQueue` and replaced `decisionId` with a required `doseId`. This moves Trio and its kits over, and uses the id to link each temp basal and SMB to the determination that drove it.\n\n## Changes\n\n- `DeviceDataManager`, `PluginSource`, `WatchCGMHost`: async delegate methods, no delegate queue\n- `OrefDetermination`: `tempBasalDoseId` and `smbDoseId`, separate because one determination can drive both. `PumpEventStored`: `doseId`, as reported back by the pump (lightweight migration)\n- `PumpEventStored.drivingDetermination()` finds the determination for a dose, also when the pump reports it late\n- Remove `pumpManagerRecommendsLoop` and `performOnCGMManagerQueue`, both unused now\n- Kits track `trio` instead of `trio-next-dev`, merged with their upstream `dev`. The old pins stay reachable; LoopKit's previous `trio` is tagged `trio-legacy`\n- TandemKit is pinned to a new `trio` branch in jwoglom/TandemKit: `loop-dev` merged with `dev`\n- SyaiKit URL points to `ETolboom/SyaiKit`. `CODEOWNERS` files that came in with the upstream sync are removed from the kit `trio` branches\n- G6SensorKit is pinned to `main`, which also ignores implausible battery readings, confirms a low battery with a second reading, shows temporary sensor issues and failed sensors, and keeps the entered sensor code when a sensor starts\n- LibreTransmitter includes LoopKit/LibreTransmitter#74: Libre 2 sensor status, alerts and new settings screens\n- SyaiKit adds V1.5 sensors and regional uploads\n\nManual, remote, watch and shortcut boluses get an id but no determination. Doses from before this change and doses started on the pump have no link.\n\n> [!IMPORTANT]\n> - Do not delete `trio-next-dev` before this is merged.\n\n## Testing\n\n- TrioTests: 1476 tests in 174 suites pass. \"Can parse mmol/L settings to mg/dL\" failed in one run and passed in four reruns\n- Opening an old Core Data store with the new model keeps its rows\n- Kit suites pass for LoopKit, Omnipod, Tandem, Dana, Medtrum, Syai, G6 core, LibreTransmitter, LibreLoop, Eversense, AccuChek and TidepoolService\n- G7SensorKit: all 218 tests pass. Two tests expected a new sensor to replace the current one at once; with our next-sensor feature (LoopKit/G7SensorKit#152) that only happens once the current one has ended, so they now use an expired sensor. `testDiscoveringASensorSchedulesTheSessionTimedAlerts` failed in one run and passed in 20 repeats\n- Not run: MinimedKit and RileyLinkKit suites, and any pump or CGM on a device\n\n## Dosing\n\nTrio's own dose calculation is unchanged. The enactment and pump event paths are touched, and the new kit pins change some dose amounts and records:\n\n- DanaKit (bastiaanv/DanaKit#62): basal rates and boluses are rounded to 0.01 U instead of truncated, so some are 0.01 U higher than before\n- OmnipodKit (loopandlearn/OmnipodKit#236): a dose that would end before its start is recorded as more insulin delivered, not less\n- OmnipodKit (loopandlearn/OmnipodKit#237): a pod fault no longer ends delivery before the pod's last answer. IOB could read too high after a fault, so it can now be lower than before\n\n- DanaKit (bastiaanv/DanaKit#79, bastiaanv/DanaKit#84): suspends and boluses read from the pump's history get corrected dates. An extended bolus read both before and after the update could be stored twice, so IOB would be too high. Upstream calls this unlikely; not tested\n\nSome kits also change the glucose values Trio doses on:\n\n- LibreTransmitter (LoopKit/LibreTransmitter#74), for everyone who never changed these settings:\n  - The sensor-age adjustment is on by default, to match the manufacturer's algorithm. It raises readings on a new sensor, lows most of all: 4 hours after start, 54 mg/dL shows as 81 mg/dL. This can delay low alerts and increase dosing. It can be turned off in the CGM settings\n  - Smoothing defaults to temperature smoothing instead of 5-point averaging\n  - Both need to be in the release notes\n- SyaiKit (ETolboom/SyaiKit#16): a single false spike is replaced by a nearby reading, as in the official app\n\nThis list may not be complete. All of it needs in-vitro testing before merge.\n\n## Follow-ups\n\n- Trio ignores LoopKit's new `pumpRemoved` / `pumpAdded` events. A pump removed while suspended may leave the suspend open in IOB (see LoopKit/LoopKit#729). Not reproduced yet\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1927",
+      "mergedAt": "2026-12-29T21:24:25Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "5edd206bb87b7cc65648024087b172c794e8c8cf",
+      "subject": "Keep the hidden chart readout from widening the home screen (#1958)",
+      "author": "/dev/null",
+      "authoredAt": "2026-12-29T23:23:24+02:00"
+    },
+    {
+      "sha": "ccbbd97fbc8755a04c79a42c8bb0df97dd6e5611",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.22 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-29T21:23:38Z"
+    },
+    {
+      "sha": "8a4392405fe793ede2ba237282b7278dc848a4d2",
+      "subject": "Move to Async Device Delegates and Link Doses to Their Determination (#1927)",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-29T14:24:25-07:00"
+    },
+    {
+      "sha": "2bf8e9bc31fb5d15d89a8d4fb964a9dce6314821",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.23 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2026-12-29T21:24:40Z"
+    },
+    {
+      "sha": "4f60a5d429f3e53aa10d29aa2f20164f7744572b",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2026-12-29T18:09:47-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": ".gitmodules"
+    },
+    {
+      "status": "M",
+      "path": "AccuChekKit"
+    },
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "DanaKit"
+    },
+    {
+      "status": "M",
+      "path": "EversenseKit"
+    },
+    {
+      "status": "M",
+      "path": "G6SensorKit"
+    },
+    {
+      "status": "M",
+      "path": "G7SensorKit"
+    },
+    {
+      "status": "M",
+      "path": "LibreLoop"
+    },
+    {
+      "status": "M",
+      "path": "LibreTransmitter"
+    },
+    {
+      "status": "M",
+      "path": "LoopKit"
+    },
+    {
+      "status": "M",
+      "path": "MedtrumKit"
+    },
+    {
+      "status": "M",
+      "path": "MinimedKit"
+    },
+    {
+      "status": "M",
+      "path": "Model/Classes+Properties/OrefDetermination+CoreDataProperties.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/Classes+Properties/PumpEventStored+CoreDataProperties.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/Helper/PumpEvent+helper.swift"
+    },
+    {
+      "status": "M",
+      "path": "Model/TrioCoreDataPersistentContainer.xcdatamodeld/TrioCoreDataPersistentContainer.xcdatamodel/contents"
+    },
+    {
+      "status": "M",
+      "path": "OmnipodKit"
+    },
+    {
+      "status": "M",
+      "path": "RileyLinkKit"
+    },
+    {
+      "status": "M",
+      "path": "SyaiKit"
+    },
+    {
+      "status": "M",
+      "path": "TandemKit"
+    },
+    {
+      "status": "M",
+      "path": "TidepoolService"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Devices/WatchCGMHost.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio Watch App Extension/Devices/WatchDeviceManagers.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/APSManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/CGM/PluginSource.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/DeviceDataManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/FetchGlucoseManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/OpenAPS/OpenAPS.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/Storage/PumpHistoryStorage.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Helpers/DispatchQueue+Extensions.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/HomeStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/Chart/ChartElements/ChartSelectionRow.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Home/View/HomeRootView+MealPanel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/WatchConfig/WatchConfigStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Network/TidepoolManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/WatchManager/AppleWatchManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventFinalizationTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpEventPredicateTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpHistoryStorageTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CoreDataTests/PumpStatusStorageTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/G6SensorKitTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TherapyProfileTests/TherapyProfileTestSupport.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/TidepoolTherapySettingsTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "dexcom-share-client-swift"
+    },
+    {
+      "status": "M",
+      "path": "scripts/define_common_trio.sh"
+    }
+  ]
+}
