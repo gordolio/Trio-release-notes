@@ -1,0 +1,22 @@
+{
+  "inputHash": "7e8853fac7e72642dd6cc693d34a645f6999fcc051d1aae22ef5b20c0a931dcf",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1955",
+    "title": "LiveActivity uses the app's version and build",
+    "changes": [
+      "The LiveActivity extension now uses the main app's version and build number.",
+      "You should see no change in app behavior."
+    ],
+    "category": "internal-and-build-system",
+    "sourceIds": [
+      "pr:gordolio/Trio#1955",
+      "commit:36613d921c04"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

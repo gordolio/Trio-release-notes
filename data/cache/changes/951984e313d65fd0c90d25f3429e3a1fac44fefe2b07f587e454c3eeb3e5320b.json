@@ -1,0 +1,22 @@
+{
+  "inputHash": "be6a2d3c6b47c659f865e9d89b8a200a4086391dd37ff983b1aa24787b177243",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1951",
+    "title": "Bolus calculator follows smoothed glucose",
+    "changes": [
+      "Bolus calculator now uses smoothed glucose values when smoothing is enabled.",
+      "Low-glucose warnings and a raw-BG safety check still use the lower of raw and smoothed."
+    ],
+    "category": "algorithm-and-dosing",
+    "sourceIds": [
+      "pr:nightscout/Trio#1951",
+      "diff:951984e313d6"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

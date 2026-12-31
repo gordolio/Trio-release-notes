@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio Build ab5442b</title>
+  <style>
+    :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
+    body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    section { margin-top: 2.5rem; }
+    article { border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding: 1rem 0; }
+    .sources, footer { font-size: .875rem; opacity: .8; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trio Build ab5442b</h1>
+    <p>Built 2026-12-31T21:46:22.000Z from <code>4f60a5d..ab5442b</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Watch upload logging and late batch retention</h3><ul><li>Upload logs now show whether each watch upload used cellular or Wi-Fi.</li><li>Phone now preserves and accepts watch log batches that arrive late so log lines aren&#39;t lost.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1943" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Bolus calculator follows smoothed glucose</h3><ul><li>Bolus calculator now uses smoothed glucose values when smoothing is enabled.</li><li>Low-glucose warnings and a raw-BG safety check still use the lower of raw and smoothed.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1951" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Safe legacy pump status migration</h3><ul><li>App will no longer crash on first launch after updating from older versions.</li><li>Legacy pump status will be imported at startup so prior pump state is kept.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1938" rel="noreferrer">View source on GitHub</a></p></article></section>
+<section><h2>Internal and Build-System Changes</h2><article><h3>Stabilize pump status history tests</h3><ul><li>No user-visible change; only test code updated to prevent intermittent pump status history test failures.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1941" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>LiveActivity uses the app&#39;s version and build</h3><ul><li>The LiveActivity extension now uses the main app&#39;s version and build number.</li><li>You should see no change in app behavior.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1955" rel="noreferrer">View source on GitHub</a></p></article></section>
+  </main>
+  <footer>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/53042434078">Source workflow 53042434078</a></p>
+  </footer>
+</body>
+</html>
