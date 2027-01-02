@@ -1,0 +1,407 @@
+{
+  "schemaVersion": "2",
+  "metadata": {
+    "sourceWorkflowRunId": 53302968351,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/53302968351",
+    "sourceBranch": "dev",
+    "previousBuiltSha": "ab5442b532304e3940e0f474c9e918e23e96350b",
+    "currentBuiltSha": "9e3994a4b557a614db3b538def9f88ef4c71871e",
+    "shortSha": "9e3994a",
+    "buildDate": "2027-01-02T13:28:26.000Z",
+    "generationDate": "2027-01-02T13:39:04.895Z",
+    "generatorVersion": "0.3.1",
+    "promptVersion": "7",
+    "model": "openai/gpt-5-mini"
+  },
+  "highlights": [
+    {
+      "changeId": "pr:nightscout/Trio#1944",
+      "title": "Delayed critical alarms ring on time",
+      "changes": [
+        "Delayed critical alarms now sound on schedule even if Trio is suspended.",
+        "The two-hour \"Trio Not Active\" alarm will ring at its intended time."
+      ],
+      "category": "alerting-and-safety",
+      "sourceIds": [
+        "pr:nightscout/Trio#1944",
+        "diff:b1a426fe03ba"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1944"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1944",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1944: Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+          "url": "https://github.com/nightscout/Trio/pull/1944"
+        },
+        {
+          "id": "diff:b1a426fe03ba",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1944",
+          "url": "https://github.com/gordolio/Trio/compare/c07d35b5510325c2eaca364a17d5332edd66585e...b3af322e3e423df7e513b00d4e1ac7b14b493729"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1959",
+      "title": "Fix CGM calibration NaN with identical sensor values",
+      "changes": [
+        "Calibrations with identical sensor values now produce a correct finite offset instead of 500 mg/dL.",
+        "Non-finite (invalid) calibration entries are ignored."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1959",
+        "diff:110d33541076"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1959"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1959",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1959: Fix CalibrationService NaN when calibrations share the same sensor value",
+          "url": "https://github.com/nightscout/Trio/pull/1959"
+        },
+        {
+          "id": "diff:110d33541076",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1959",
+          "url": "https://github.com/gordolio/Trio/compare/fec2b9613b2b44bb1275c158c6ef6f7f6233a7cb...ff3042e7a5763aea913227e4eceb7c92661309be"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1975",
+      "title": "Medtrum dosing and bolus stall alert",
+      "changes": [
+        "Medtrum-connected doses are rounded down to 0.05 U steps and boluses under 0.05 U are refused.",
+        "A new critical alert notifies you if a bolus stalls (possible occlusion)."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1975",
+        "commit:b4eb12729c59",
+        "diff:e0bc3a78a49e"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1975"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1975",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1975: Bump LoopKit and MedtrumKit",
+          "url": "https://github.com/nightscout/Trio/pull/1975"
+        },
+        {
+          "id": "commit:b4eb12729c59",
+          "type": "commit",
+          "title": "Bump MedtrumKit to patch records",
+          "url": "https://github.com/gordolio/Trio/commit/b4eb12729c59087597682857a81433720d5b8fda"
+        },
+        {
+          "id": "diff:e0bc3a78a49e",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1975",
+          "url": "https://github.com/gordolio/Trio/compare/6a44d980f6a0f04b7d5568dff7edd30c8cc7f4c1...f16648212a7d0567e94bcae458e30499a1d4019b"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1981",
+      "title": "Dropped calibrations are logged, not marked added",
+      "changes": [
+        "Non-finite calibration values are dropped and logged as warnings.",
+        "The \"Calibration added\" message appears only when a calibration is actually stored."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1981",
+        "commit:e48e4c22be08"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1981"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1981",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1981: fix(calibration): log dropped calibrations instead of reporting them as added",
+          "url": "https://github.com/nightscout/Trio/pull/1981"
+        },
+        {
+          "id": "commit:e48e4c22be08",
+          "type": "commit",
+          "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+          "url": "https://github.com/gordolio/Trio/commit/e48e4c22be08538751a40465fec6750a2e803599"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "new-features",
+      "title": "New Features",
+      "items": []
+    },
+    {
+      "category": "fixes",
+      "title": "Fixes",
+      "items": []
+    },
+    {
+      "category": "algorithm-and-dosing",
+      "title": "Algorithm and Dosing Changes",
+      "items": []
+    },
+    {
+      "category": "pump-and-cgm",
+      "title": "Pump and CGM Changes",
+      "items": []
+    },
+    {
+      "category": "alerting-and-safety",
+      "title": "Alerting and Safety Changes",
+      "items": []
+    },
+    {
+      "category": "interface-improvements",
+      "title": "Interface Improvements",
+      "items": []
+    },
+    {
+      "category": "origin-only-customizations",
+      "title": "Origin-Only Customizations",
+      "items": []
+    },
+    {
+      "category": "internal-and-build-system",
+      "title": "Internal and Build-System Changes",
+      "items": []
+    },
+    {
+      "category": "known-concerns",
+      "title": "Known Concerns",
+      "items": []
+    }
+  ],
+  "maintenanceHotspots": [],
+  "includedPullRequests": [
+    {
+      "repository": "gordolio/Trio",
+      "number": 1944,
+      "title": "Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+      "body": "## Summary\n\nOn iOS 26+ with AlarmKit allowed, a critical alert with a delay can ring hours late. This affects the 2-hour \"Trio Not Active\" alarm.\n\nThe AlarmKit alarm was only scheduled once Trio's in-app timer for the alert fired. That timer stands still while iOS has Trio suspended. The matching system notification does arrive on time, but it is posted without sound, because AlarmKit is expected to ring. So nothing is heard until Trio runs long enough for the timer to catch up.\n\nSeen in a log from a device on iOS 26+: a critical alarm due after 120 min rang about 3 hours after its due time, seconds before Trio came to the foreground.\n\n## Changes\n\n- `CriticalAlertAlarmScheduler.scheduleAlarm` uses the alert's delay as the AlarmKit fire date, so the system rings it on time without Trio running.\n- `TrioAlertManager.issueAlert` hands delayed critical alerts to AlarmKit when they are issued. The in-app timer no longer rings those a second time.\n- If AlarmKit refuses the alarm, the system notification is scheduled again with its sound.\n- `alarmScheduler` always exists now. Before, an alarm set by an earlier launch could not be cancelled until something else had created the scheduler.\n- An alarm that is retracted or re-armed while AlarmKit is still scheduling it is cancelled or left to the newer one.\n\n## Testing\n\n- Full `Trio Tests` scheme: 1468 tests in 174 suites pass (iPhone 17 simulator, iOS 27.2). Includes a new test for the alarm's fire date.\n\n## Hotspots\n\n- `NotLoopingMonitor` retracts and re-issues its alerts after every loop, so the AlarmKit alarm is now cancelled and set again each time.\n- The alarm now also rings if Trio was terminated. For \"Trio Not Active\" that is intended.\n- A pump left suspended still triggers the alarm at 120 minutes, now even if Trio was force-quit. This includes intentional disconnects, such as swimming with a tubed pump.\n- An AlarmKit alarm rings until it is stopped. Trio still ends it after its usual burst, but when suspended only at its next wake.\n\n## Not changed\n\n- Time-sensitive warnings (20 to 100 min) are still normal notifications with \"Override Silence & Focus\" off. With it on, they are critical, so they are now scheduled as AlarmKit alarms too.\n- Without AlarmKit, delayed alerts behave as before.\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1944",
+      "mergedAt": "2027-01-01T10:10:48Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1944,
+      "title": "Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+      "body": "## Summary\n\nOn iOS 26+ with AlarmKit allowed, a critical alert with a delay can ring hours late. This affects the 2-hour \"Trio Not Active\" alarm.\n\nThe AlarmKit alarm was only scheduled once Trio's in-app timer for the alert fired. That timer stands still while iOS has Trio suspended. The matching system notification does arrive on time, but it is posted without sound, because AlarmKit is expected to ring. So nothing is heard until Trio runs long enough for the timer to catch up.\n\nSeen in a log from a device on iOS 26+: a critical alarm due after 120 min rang about 3 hours after its due time, seconds before Trio came to the foreground.\n\n## Changes\n\n- `CriticalAlertAlarmScheduler.scheduleAlarm` uses the alert's delay as the AlarmKit fire date, so the system rings it on time without Trio running.\n- `TrioAlertManager.issueAlert` hands delayed critical alerts to AlarmKit when they are issued. The in-app timer no longer rings those a second time.\n- If AlarmKit refuses the alarm, the system notification is scheduled again with its sound.\n- `alarmScheduler` always exists now. Before, an alarm set by an earlier launch could not be cancelled until something else had created the scheduler.\n- An alarm that is retracted or re-armed while AlarmKit is still scheduling it is cancelled or left to the newer one.\n\n## Testing\n\n- Full `Trio Tests` scheme: 1468 tests in 174 suites pass (iPhone 17 simulator, iOS 27.2). Includes a new test for the alarm's fire date.\n\n## Hotspots\n\n- `NotLoopingMonitor` retracts and re-issues its alerts after every loop, so the AlarmKit alarm is now cancelled and set again each time.\n- The alarm now also rings if Trio was terminated. For \"Trio Not Active\" that is intended.\n- A pump left suspended still triggers the alarm at 120 minutes, now even if Trio was force-quit. This includes intentional disconnects, such as swimming with a tubed pump.\n- An AlarmKit alarm rings until it is stopped. Trio still ends it after its usual burst, but when suspended only at its next wake.\n\n## Not changed\n\n- Time-sensitive warnings (20 to 100 min) are still normal notifications with \"Override Silence & Focus\" off. With it on, they are critical, so they are now scheduled as AlarmKit alarms too.\n- Without AlarmKit, delayed alerts behave as before.\n\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1944",
+      "mergedAt": "2027-01-01T10:10:48Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1959,
+      "title": "Fix CalibrationService NaN when calibrations share the same sensor value",
+      "body": "When two or more calibrations share the same raw sensor value (for example, `100 -> 110` and `100 -> 116` mg/dL), `sum2 = average(xs * xs) - pow(average(xs), 2)` is `0`, so `BaseCalibrationService.slope` divides by zero (`NaN`). Because `min(max(Double.nan, 0.8), 1.25)` remains `NaN`, `intercept` also becomes `NaN`.\n\nIn `linearRegression(_:)`, `(intercept + slope * Double(x)).clamped(Config.minValue ... Config.maxValue)` hits `BinaryFloatingPoint.clamped` (`Interpolation.swift`), where `guard self < range.upperBound else { return range.upperBound }` evaluates `Double.nan < 500` as `false` and returns `500` (`500 mg/dL`) for every calibrated sensor reading instead of the expected `113 mg/dL` offset. `addCalibration(_:)` also accepts non-finite inputs without checking.\n\n## Changes\n\n- `CalibrationService.slope`: return `1` when `sum2 <= 0` or when intermediate/result values are not finite, so repeated sensor values compute a pure offset (matching single-point calibration).\n- `CalibrationService.intercept`: return `0` if the computed intercept is not finite.\n- `CalibrationService.addCalibration(_:)`: ignore entries with non-finite `x` or `y`.\n- `CalibrationsTests`: add `testIdenticalSensorValuesProduceFiniteOffset` covering `100 -> 110` and `100 -> 116`, verifying `slope == 1`, `intercept == 13`, and `Int(calibrate(value: 100)) == 113` (vs `500` on `dev`).\n\n## Testing\n\n- Ran `TrioTests/CalibrationTests` in the iOS Simulator (Xcode 27): 4/4 passed (the new test fails all 4 expectations on `dev`, where `Int(calibrate(value: 100))` returns `500`).\n- Not run: full `Trio Tests` suite or on-device calibration flow.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1959",
+      "mergedAt": "2027-01-01T09:54:30Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1959,
+      "title": "Fix CalibrationService NaN when calibrations share the same sensor value",
+      "body": "When two or more calibrations share the same raw sensor value (for example, `100 -> 110` and `100 -> 116` mg/dL), `sum2 = average(xs * xs) - pow(average(xs), 2)` is `0`, so `BaseCalibrationService.slope` divides by zero (`NaN`). Because `min(max(Double.nan, 0.8), 1.25)` remains `NaN`, `intercept` also becomes `NaN`.\n\nIn `linearRegression(_:)`, `(intercept + slope * Double(x)).clamped(Config.minValue ... Config.maxValue)` hits `BinaryFloatingPoint.clamped` (`Interpolation.swift`), where `guard self < range.upperBound else { return range.upperBound }` evaluates `Double.nan < 500` as `false` and returns `500` (`500 mg/dL`) for every calibrated sensor reading instead of the expected `113 mg/dL` offset. `addCalibration(_:)` also accepts non-finite inputs without checking.\n\n## Changes\n\n- `CalibrationService.slope`: return `1` when `sum2 <= 0` or when intermediate/result values are not finite, so repeated sensor values compute a pure offset (matching single-point calibration).\n- `CalibrationService.intercept`: return `0` if the computed intercept is not finite.\n- `CalibrationService.addCalibration(_:)`: ignore entries with non-finite `x` or `y`.\n- `CalibrationsTests`: add `testIdenticalSensorValuesProduceFiniteOffset` covering `100 -> 110` and `100 -> 116`, verifying `slope == 1`, `intercept == 13`, and `Int(calibrate(value: 100)) == 113` (vs `500` on `dev`).\n\n## Testing\n\n- Ran `TrioTests/CalibrationTests` in the iOS Simulator (Xcode 27): 4/4 passed (the new test fails all 4 expectations on `dev`, where `Int(calibrate(value: 100))` returns `500`).\n- Not run: full `Trio Tests` suite or on-device calibration flow.\n",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1959",
+      "mergedAt": "2027-01-01T09:54:30Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1975,
+      "title": "Bump LoopKit and MedtrumKit",
+      "body": "Trio `dev` does not build with Xcode 26.2 because of an expression in LoopKit. This pulls in the fix and brings MedtrumKit up to date with upstream.\n\n## Changes\n  - LoopKit: fix the Xcode 26.2 build (LoopKit/LoopKit#744) and the watchOS build (LoopKit/LoopKit#740)\n  - MedtrumKit: merge 52 upstream commits, mainly patch records (jbr7rr/MedtrumKit#224): doses are checked against the patch's own records\n  - MedtrumKit: async delegate and `doseId` for the new driver, also open upstream as jbr7rr/MedtrumKit#237\n  - MedtrumKit: new critical alert when a bolus stalls, a possible occlusion. Silent tones are removed\n\n## Dosing\n  Trio's own dose calculation is unchanged. MedtrumKit now rounds temp basals and boluses down to the patch's 0.05 steps instead of to the nearest, so some are up to 0.025 U/h or 0.025 U lower than before. A bolus below 0.05 U is refused. How doses are confirmed and recorded has also changed, which feeds IOB.\n\n## Testing\n  - Pass on Xcode 27.2: 1492 Trio, 631 LoopKit and 727 MedtrumKit tests",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1975",
+      "mergedAt": "2027-01-01T06:33:27Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1975,
+      "title": "Bump LoopKit and MedtrumKit",
+      "body": "Trio `dev` does not build with Xcode 26.2 because of an expression in LoopKit. This pulls in the fix and brings MedtrumKit up to date with upstream.\n\n## Changes\n  - LoopKit: fix the Xcode 26.2 build (LoopKit/LoopKit#744) and the watchOS build (LoopKit/LoopKit#740)\n  - MedtrumKit: merge 52 upstream commits, mainly patch records (jbr7rr/MedtrumKit#224): doses are checked against the patch's own records\n  - MedtrumKit: async delegate and `doseId` for the new driver, also open upstream as jbr7rr/MedtrumKit#237\n  - MedtrumKit: new critical alert when a bolus stalls, a possible occlusion. Silent tones are removed\n\n## Dosing\n  Trio's own dose calculation is unchanged. MedtrumKit now rounds temp basals and boluses down to the patch's 0.05 steps instead of to the nearest, so some are up to 0.025 U/h or 0.025 U lower than before. A bolus below 0.05 U is refused. How doses are confirmed and recorded has also changed, which feeds IOB.\n\n## Testing\n  - Pass on Xcode 27.2: 1492 Trio, 631 LoopKit and 727 MedtrumKit tests",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1975",
+      "mergedAt": "2027-01-01T06:33:27Z"
+    },
+    {
+      "repository": "gordolio/Trio",
+      "number": 1981,
+      "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+      "body": "Follow-up to #1959, from the review nits by @trioneer-dev.\n\n## Changes\n\n- `addCalibration` now returns whether the calibration was stored. A non-finite value is still dropped, and is now logged as a warning. \"Calibration added\" is only logged when it was stored.\n- `CalibrationsTests.swift`: `@Test(...)` and `func` are on one line, as SwiftFormat writes them.\n- New test: non-finite values are rejected.\n\nThe `isFinite` guards in `slope` and `intercept` are unchanged.\n\n## Testing\n\n`TrioTests/CalibrationTests`: 5/5 pass on the iPhone 16 (iOS 18.0) and iPhone 18 Pro (iOS 27.3) simulators.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1981",
+      "mergedAt": "2027-01-01T22:23:17Z"
+    },
+    {
+      "repository": "nightscout/Trio",
+      "number": 1981,
+      "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+      "body": "Follow-up to #1959, from the review nits by @trioneer-dev.\n\n## Changes\n\n- `addCalibration` now returns whether the calibration was stored. A non-finite value is still dropped, and is now logged as a warning. \"Calibration added\" is only logged when it was stored.\n- `CalibrationsTests.swift`: `@Test(...)` and `func` are on one line, as SwiftFormat writes them.\n- New test: non-finite values are rejected.\n\nThe `isFinite` guards in `slope` and `intercept` are unchanged.\n\n## Testing\n\n`TrioTests/CalibrationTests`: 5/5 pass on the iPhone 16 (iOS 18.0) and iPhone 18 Pro (iOS 27.3) simulators.",
+      "labels": [],
+      "url": "https://github.com/nightscout/Trio/pull/1981",
+      "mergedAt": "2027-01-01T22:23:17Z"
+    }
+  ],
+  "includedCommits": [
+    {
+      "sha": "ff6cf636d37a8dd87e656c6447fec3a01d178e7f",
+      "subject": "Ring delayed critical alarms on time while suspended",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-24T16:17:17-07:00"
+    },
+    {
+      "sha": "9090e57b23ae65820f693b3c61c1ab5b2fcce32e",
+      "subject": "Fix CalibrationService NaN trap when calibrations share the same sensor value",
+      "author": "Iskander Vafin",
+      "authoredAt": "2026-12-29T01:21:01+03:00"
+    },
+    {
+      "sha": "1a636f4524aac03e72f45a83e5407ea21c505b2c",
+      "subject": "Bump LoopKit to fix Xcode 26.2 builds",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-31T11:40:46-07:00"
+    },
+    {
+      "sha": "b4eb12729c59087597682857a81433720d5b8fda",
+      "subject": "Bump MedtrumKit to patch records",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-31T11:40:46-07:00"
+    },
+    {
+      "sha": "f16648212a7d0567e94bcae458e30499a1d4019b",
+      "subject": "Merge pull request #1975 from dnzxy/update/loopkit-medtrumkit",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-31T23:33:26-07:00"
+    },
+    {
+      "sha": "cc355486a2403df96ae8c2def2d425e4b9902529",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.29 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T06:34:26Z"
+    },
+    {
+      "sha": "ff3042e7a5763aea913227e4eceb7c92661309be",
+      "subject": "Merge pull request #1959 from d3xr/fix/calibration-identical-sensor-values",
+      "author": "ETolboom",
+      "authoredAt": "2027-01-01T10:54:29+01:00"
+    },
+    {
+      "sha": "820517a6522ce168b27a8b997a23d683996dd30f",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.30 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T09:54:40Z"
+    },
+    {
+      "sha": "e48e4c22be08538751a40465fec6750a2e803599",
+      "subject": "fix(calibration): log dropped calibrations instead of reporting them as added",
+      "author": "Erik Tolboom",
+      "authoredAt": "2027-01-01T11:02:21+01:00"
+    },
+    {
+      "sha": "b3af322e3e423df7e513b00d4e1ac7b14b493729",
+      "subject": "Merge pull request #1944 from dnzxy/fix/delayed-critical-alarms",
+      "author": "ETolboom",
+      "authoredAt": "2027-01-01T11:10:47+01:00"
+    },
+    {
+      "sha": "d3721cd097aa0c221fe8fc5a68d473a471badd57",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.31 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T10:11:26Z"
+    },
+    {
+      "sha": "49c03c91bbeb7fa638e77aacfde58304da4250c2",
+      "subject": "Merge pull request #1981 from ETolboom/fix/calibration-followup",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2027-01-01T15:23:16-07:00"
+    },
+    {
+      "sha": "cae0c29027380456a66daa693a6c64684ecd27a1",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.32 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T22:23:31Z"
+    },
+    {
+      "sha": "9e3994a4b557a614db3b538def9f88ef4c71871e",
+      "subject": "Merge branch 'nightscout:dev' into dev",
+      "author": "Gordon Child",
+      "authoredAt": "2027-01-02T07:19:37-06:00"
+    }
+  ],
+  "includedFiles": [
+    {
+      "status": "M",
+      "path": "Config.xcconfig"
+    },
+    {
+      "status": "M",
+      "path": "LoopKit"
+    },
+    {
+      "status": "M",
+      "path": "MedtrumKit"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/APS/CGM/Calibrations/CalibrationService.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Modules/Calibrations/CalibrationsStateModel.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/CriticalAlertAlarmScheduler.swift"
+    },
+    {
+      "status": "M",
+      "path": "Trio/Sources/Services/Alerts/TrioAlertManager.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CalibrationsTests.swift"
+    },
+    {
+      "status": "M",
+      "path": "TrioTests/CriticalAlertAudioPlayerTests.swift"
+    }
+  ]
+}

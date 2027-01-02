@@ -1,0 +1,22 @@
+{
+  "inputHash": "cfc74059cb9c73689f03c576f7807c965e4fd4e7bf24734256a4d62fb2e8af8b",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1981",
+    "title": "Dropped calibrations are logged, not marked added",
+    "changes": [
+      "Non-finite calibration values are dropped and logged as warnings.",
+      "The \"Calibration added\" message appears only when a calibration is actually stored."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1981",
+      "commit:e48e4c22be08"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

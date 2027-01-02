@@ -1,118 +1,159 @@
 {
   "schemaVersion": "2",
   "metadata": {
-    "sourceWorkflowRunId": 53042434078,
-    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/53042434078",
+    "sourceWorkflowRunId": 53302968351,
+    "sourceWorkflowRunUrl": "https://github.com/gordolio/Trio/actions/runs/53302968351",
     "sourceBranch": "dev",
-    "previousBuiltSha": "4f60a5d429f3e53aa10d29aa2f20164f7744572b",
-    "currentBuiltSha": "ab5442b532304e3940e0f474c9e918e23e96350b",
-    "shortSha": "ab5442b",
-    "buildDate": "2026-12-31T21:46:22.000Z",
-    "generationDate": "2026-12-31T22:06:37.504Z",
+    "previousBuiltSha": "ab5442b532304e3940e0f474c9e918e23e96350b",
+    "currentBuiltSha": "9e3994a4b557a614db3b538def9f88ef4c71871e",
+    "shortSha": "9e3994a",
+    "buildDate": "2027-01-02T13:28:26.000Z",
+    "generationDate": "2027-01-02T13:39:04.895Z",
     "generatorVersion": "0.3.1",
     "promptVersion": "7",
     "model": "openai/gpt-5-mini"
   },
   "highlights": [
     {
-      "changeId": "pr:nightscout/Trio#1943",
-      "title": "Watch upload logging and late batch retention",
+      "changeId": "pr:nightscout/Trio#1944",
+      "title": "Delayed critical alarms ring on time",
       "changes": [
-        "Upload logs now show whether each watch upload used cellular or Wi-Fi.",
-        "Phone now preserves and accepts watch log batches that arrive late so log lines aren't lost."
+        "Delayed critical alarms now sound on schedule even if Trio is suspended.",
+        "The two-hour \"Trio Not Active\" alarm will ring at its intended time."
       ],
-      "category": "fixes",
+      "category": "alerting-and-safety",
       "sourceIds": [
-        "pr:nightscout/Trio#1943",
-        "diff:ad4b63918942"
+        "pr:nightscout/Trio#1944",
+        "diff:b1a426fe03ba"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1943"
+        "pr:nightscout/Trio#1944"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1943",
+          "id": "pr:nightscout/Trio#1944",
           "type": "pull-request",
-          "title": "nightscout/Trio#1943: Watch log: name each upload's network, and keep batches that arrive late",
-          "url": "https://github.com/nightscout/Trio/pull/1943"
+          "title": "nightscout/Trio#1944: Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+          "url": "https://github.com/nightscout/Trio/pull/1944"
         },
         {
-          "id": "diff:ad4b63918942",
+          "id": "diff:b1a426fe03ba",
           "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1943",
-          "url": "https://github.com/gordolio/Trio/compare/e8b89e2d26a3b7e888b53deb8a64fea23aa1bf38...c98264c42841a001cf9a2df83c588c3a741316c6"
+          "title": "Diff for pr:nightscout/Trio#1944",
+          "url": "https://github.com/gordolio/Trio/compare/c07d35b5510325c2eaca364a17d5332edd66585e...b3af322e3e423df7e513b00d4e1ac7b14b493729"
         }
       ]
     },
     {
-      "changeId": "pr:nightscout/Trio#1951",
-      "title": "Bolus calculator follows smoothed glucose",
+      "changeId": "pr:nightscout/Trio#1959",
+      "title": "Fix CGM calibration NaN with identical sensor values",
       "changes": [
-        "Bolus calculator now uses smoothed glucose values when smoothing is enabled.",
-        "Low-glucose warnings and a raw-BG safety check still use the lower of raw and smoothed."
+        "Calibrations with identical sensor values now produce a correct finite offset instead of 500 mg/dL.",
+        "Non-finite (invalid) calibration entries are ignored."
       ],
-      "category": "algorithm-and-dosing",
+      "category": "pump-and-cgm",
       "sourceIds": [
-        "pr:nightscout/Trio#1951",
-        "diff:951984e313d6"
+        "pr:nightscout/Trio#1959",
+        "diff:110d33541076"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1951"
+        "pr:nightscout/Trio#1959"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1951",
+          "id": "pr:nightscout/Trio#1959",
           "type": "pull-request",
-          "title": "nightscout/Trio#1951: Use Smoothed Glucose in Bolus Calculator (Fixes #1947)",
-          "url": "https://github.com/nightscout/Trio/pull/1951"
+          "title": "nightscout/Trio#1959: Fix CalibrationService NaN when calibrations share the same sensor value",
+          "url": "https://github.com/nightscout/Trio/pull/1959"
         },
         {
-          "id": "diff:951984e313d6",
+          "id": "diff:110d33541076",
           "type": "diff",
-          "title": "Diff for pr:nightscout/Trio#1951",
-          "url": "https://github.com/gordolio/Trio/compare/acacc2ee07ff9a883977c56600a2e75555f00bf5...31cad2190114ef3c64e19f5000c2bd124174330c"
+          "title": "Diff for pr:nightscout/Trio#1959",
+          "url": "https://github.com/gordolio/Trio/compare/fec2b9613b2b44bb1275c158c6ef6f7f6233a7cb...ff3042e7a5763aea913227e4eceb7c92661309be"
         }
       ]
     },
     {
-      "changeId": "pr:nightscout/Trio#1938",
-      "title": "Safe legacy pump status migration",
+      "changeId": "pr:nightscout/Trio#1975",
+      "title": "Medtrum dosing and bolus stall alert",
       "changes": [
-        "App will no longer crash on first launch after updating from older versions.",
-        "Legacy pump status will be imported at startup so prior pump state is kept."
+        "Medtrum-connected doses are rounded down to 0.05 U steps and boluses under 0.05 U are refused.",
+        "A new critical alert notifies you if a bolus stalls (possible occlusion)."
       ],
-      "category": "fixes",
+      "category": "pump-and-cgm",
       "sourceIds": [
-        "pr:nightscout/Trio#1938",
-        "commit:f3fcabbc63ed"
+        "pr:nightscout/Trio#1975",
+        "commit:b4eb12729c59",
+        "diff:e0bc3a78a49e"
       ],
       "confidence": "high",
       "humanReviewRequired": false,
       "changeIds": [
-        "pr:nightscout/Trio#1938"
+        "pr:nightscout/Trio#1975"
       ],
       "highlight": true,
       "provenance": "upstream",
       "sources": [
         {
-          "id": "pr:nightscout/Trio#1938",
+          "id": "pr:nightscout/Trio#1975",
           "type": "pull-request",
-          "title": "nightscout/Trio#1938: Migrate the pump status file after Core Data is loaded",
-          "url": "https://github.com/nightscout/Trio/pull/1938"
+          "title": "nightscout/Trio#1975: Bump LoopKit and MedtrumKit",
+          "url": "https://github.com/nightscout/Trio/pull/1975"
         },
         {
-          "id": "commit:f3fcabbc63ed",
+          "id": "commit:b4eb12729c59",
           "type": "commit",
-          "title": "Migrate the pump status file once the persistent stores are loaded (#1938)",
-          "url": "https://github.com/gordolio/Trio/commit/f3fcabbc63ed2e2bc659013433c4266dabc68a6f"
+          "title": "Bump MedtrumKit to patch records",
+          "url": "https://github.com/gordolio/Trio/commit/b4eb12729c59087597682857a81433720d5b8fda"
+        },
+        {
+          "id": "diff:e0bc3a78a49e",
+          "type": "diff",
+          "title": "Diff for pr:nightscout/Trio#1975",
+          "url": "https://github.com/gordolio/Trio/compare/6a44d980f6a0f04b7d5568dff7edd30c8cc7f4c1...f16648212a7d0567e94bcae458e30499a1d4019b"
+        }
+      ]
+    },
+    {
+      "changeId": "pr:nightscout/Trio#1981",
+      "title": "Dropped calibrations are logged, not marked added",
+      "changes": [
+        "Non-finite calibration values are dropped and logged as warnings.",
+        "The \"Calibration added\" message appears only when a calibration is actually stored."
+      ],
+      "category": "pump-and-cgm",
+      "sourceIds": [
+        "pr:nightscout/Trio#1981",
+        "commit:e48e4c22be08"
+      ],
+      "confidence": "high",
+      "humanReviewRequired": false,
+      "changeIds": [
+        "pr:nightscout/Trio#1981"
+      ],
+      "highlight": true,
+      "provenance": "upstream",
+      "sources": [
+        {
+          "id": "pr:nightscout/Trio#1981",
+          "type": "pull-request",
+          "title": "nightscout/Trio#1981: fix(calibration): log dropped calibrations instead of reporting them as added",
+          "url": "https://github.com/nightscout/Trio/pull/1981"
+        },
+        {
+          "id": "commit:e48e4c22be08",
+          "type": "commit",
+          "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+          "url": "https://github.com/gordolio/Trio/commit/e48e4c22be08538751a40465fec6750a2e803599"
         }
       ]
     }
@@ -156,75 +197,7 @@
     {
       "category": "internal-and-build-system",
       "title": "Internal and Build-System Changes",
-      "items": [
-        {
-          "changeId": "pr:nightscout/Trio#1941",
-          "title": "Stabilize pump status history tests",
-          "changes": [
-            "No user-visible change; only test code updated to prevent intermittent pump status history test failures."
-          ],
-          "category": "internal-and-build-system",
-          "sourceIds": [
-            "pr:gordolio/Trio#1941",
-            "commit:d02bbbada0a9"
-          ],
-          "confidence": "high",
-          "humanReviewRequired": false,
-          "changeIds": [
-            "pr:nightscout/Trio#1941"
-          ],
-          "highlight": false,
-          "provenance": "upstream",
-          "sources": [
-            {
-              "id": "pr:gordolio/Trio#1941",
-              "type": "pull-request",
-              "title": "gordolio/Trio#1941: Fix intermittent pump status history test failure",
-              "url": "https://github.com/nightscout/Trio/pull/1941"
-            },
-            {
-              "id": "commit:d02bbbada0a9",
-              "type": "commit",
-              "title": "test(pump): give each stored pump status its own date",
-              "url": "https://github.com/gordolio/Trio/commit/d02bbbada0a968b31985d8d0fd2bdff23eea8382"
-            }
-          ]
-        },
-        {
-          "changeId": "pr:nightscout/Trio#1955",
-          "title": "LiveActivity uses the app's version and build",
-          "changes": [
-            "The LiveActivity extension now uses the main app's version and build number.",
-            "You should see no change in app behavior."
-          ],
-          "category": "internal-and-build-system",
-          "sourceIds": [
-            "pr:gordolio/Trio#1955",
-            "commit:36613d921c04"
-          ],
-          "confidence": "high",
-          "humanReviewRequired": false,
-          "changeIds": [
-            "pr:nightscout/Trio#1955"
-          ],
-          "highlight": false,
-          "provenance": "upstream",
-          "sources": [
-            {
-              "id": "pr:gordolio/Trio#1955",
-              "type": "pull-request",
-              "title": "gordolio/Trio#1955: LiveActivity: take the app's version and build number",
-              "url": "https://github.com/nightscout/Trio/pull/1955"
-            },
-            {
-              "id": "commit:36613d921c04",
-              "type": "commit",
-              "title": "LiveActivity: take the app's version and build number",
-              "url": "https://github.com/gordolio/Trio/commit/36613d921c04a8f64c18263cc1e88a2ebf948775"
-            }
-          ]
-        }
-      ]
+      "items": []
     },
     {
       "category": "known-concerns",
@@ -236,281 +209,161 @@
   "includedPullRequests": [
     {
       "repository": "gordolio/Trio",
-      "number": 1941,
-      "title": "Fix intermittent pump status history test failure",
-      "body": "## Problem\n\n`PumpStatusStorageTests/testSuspendResumeHistory` fails now and then. The last two rows come back swapped: `active` before `resuming`.\n\n## Cause\n\nThe test stores six statuses back to back and reads them back sorted by date. `Date()` has microsecond resolution, so two stores can get exactly the same date. Rows with equal dates have no defined order, and here they came back in reverse, most likely because the `byDate` index is descending.\n\nA temporary probe repeated the same sequence 4,000 times. The order was wrong 714 times, each time with equal dates, and never when all dates were different.\n\n## Change\n\nTests only. A small helper waits for the clock to move on after each store, about a microsecond. It is used in the three tests that store several different statuses in a row: `testSuspendResumeHistory`, `testInactive` and `testPumpRemoved`. The expectations are unchanged.\n\nThe storage code is not changed. In the app, this would need two status changes within the same microsecond, or the clock set back between two changes (see below). The stored status is not used for dosing. Outside the storage itself, it is only read for the Nightscout upload when no pump is connected.\n\n## Testing\n\n| | Before | After |\n|---|---|---|\n| Suite repeated 200 times: failures of this test | 27 | 0 |\n| 48 full runs (40 on iOS 27.3, 8 on iOS 18.0): failures of this test | not run on this base | 0 |\n\nIn earlier batches of 48 full runs without this change, the test failed in 0 to 4 runs per batch.\n\n## Suspend and resume dates in the app\n\nTested after the question in the comments. None of this is changed by this PR.\n\n- **Pump status storage:** with equal dates, or with the clock set back in between, the older status counts as the last one (wrong in 500 of 500 runs). This only affects the status sent to Nightscout when no pump is connected. Never dating a row at or before the previous one fixes it. That fix is not in this PR.\n- **Pump history, used for IOB:** this uses the date the pump driver reports. With equal dates, autosens and meal throw `pumpSuspendResumeMismatch`, or the resume is dropped. With swapped dates the resume is dropped, and IOB reads too low without an error.\n- **DanaKit** could cause such a swap when a suspend and resume done on the pump were read in one sync. Confirmed on a real Dana-i, fix in bastiaanv/DanaKit#79.\n\n## Not fixed here\n\n6 of the 48 full runs failed for other reasons:\n\n- `RemoteTreatmentGuardOrchestrationTests` in 3 runs, fixed in #1940.\n- The device log crash (`Unable to load persistent stores`) in 2 runs, fixed in #1939.\n- `WatchLogIngestTests/overlappingBatches` in 1 run, fixed in #1942.\n\nTogether with #1939, #1940 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).",
+      "number": 1944,
+      "title": "Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+      "body": "## Summary\n\nOn iOS 26+ with AlarmKit allowed, a critical alert with a delay can ring hours late. This affects the 2-hour \"Trio Not Active\" alarm.\n\nThe AlarmKit alarm was only scheduled once Trio's in-app timer for the alert fired. That timer stands still while iOS has Trio suspended. The matching system notification does arrive on time, but it is posted without sound, because AlarmKit is expected to ring. So nothing is heard until Trio runs long enough for the timer to catch up.\n\nSeen in a log from a device on iOS 26+: a critical alarm due after 120 min rang about 3 hours after its due time, seconds before Trio came to the foreground.\n\n## Changes\n\n- `CriticalAlertAlarmScheduler.scheduleAlarm` uses the alert's delay as the AlarmKit fire date, so the system rings it on time without Trio running.\n- `TrioAlertManager.issueAlert` hands delayed critical alerts to AlarmKit when they are issued. The in-app timer no longer rings those a second time.\n- If AlarmKit refuses the alarm, the system notification is scheduled again with its sound.\n- `alarmScheduler` always exists now. Before, an alarm set by an earlier launch could not be cancelled until something else had created the scheduler.\n- An alarm that is retracted or re-armed while AlarmKit is still scheduling it is cancelled or left to the newer one.\n\n## Testing\n\n- Full `Trio Tests` scheme: 1468 tests in 174 suites pass (iPhone 17 simulator, iOS 27.2). Includes a new test for the alarm's fire date.\n\n## Hotspots\n\n- `NotLoopingMonitor` retracts and re-issues its alerts after every loop, so the AlarmKit alarm is now cancelled and set again each time.\n- The alarm now also rings if Trio was terminated. For \"Trio Not Active\" that is intended.\n- A pump left suspended still triggers the alarm at 120 minutes, now even if Trio was force-quit. This includes intentional disconnects, such as swimming with a tubed pump.\n- An AlarmKit alarm rings until it is stopped. Trio still ends it after its usual burst, but when suspended only at its next wake.\n\n## Not changed\n\n- Time-sensitive warnings (20 to 100 min) are still normal notifications with \"Override Silence & Focus\" off. With it on, they are critical, so they are now scheduled as AlarmKit alarms too.\n- Without AlarmKit, delayed alerts behave as before.\n\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1941",
-      "mergedAt": "2026-12-31T01:08:31Z"
+      "url": "https://github.com/nightscout/Trio/pull/1944",
+      "mergedAt": "2027-01-01T10:10:48Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1941,
-      "title": "Fix intermittent pump status history test failure",
-      "body": "## Problem\n\n`PumpStatusStorageTests/testSuspendResumeHistory` fails now and then. The last two rows come back swapped: `active` before `resuming`.\n\n## Cause\n\nThe test stores six statuses back to back and reads them back sorted by date. `Date()` has microsecond resolution, so two stores can get exactly the same date. Rows with equal dates have no defined order, and here they came back in reverse, most likely because the `byDate` index is descending.\n\nA temporary probe repeated the same sequence 4,000 times. The order was wrong 714 times, each time with equal dates, and never when all dates were different.\n\n## Change\n\nTests only. A small helper waits for the clock to move on after each store, about a microsecond. It is used in the three tests that store several different statuses in a row: `testSuspendResumeHistory`, `testInactive` and `testPumpRemoved`. The expectations are unchanged.\n\nThe storage code is not changed. In the app, this would need two status changes within the same microsecond, or the clock set back between two changes (see below). The stored status is not used for dosing. Outside the storage itself, it is only read for the Nightscout upload when no pump is connected.\n\n## Testing\n\n| | Before | After |\n|---|---|---|\n| Suite repeated 200 times: failures of this test | 27 | 0 |\n| 48 full runs (40 on iOS 27.3, 8 on iOS 18.0): failures of this test | not run on this base | 0 |\n\nIn earlier batches of 48 full runs without this change, the test failed in 0 to 4 runs per batch.\n\n## Suspend and resume dates in the app\n\nTested after the question in the comments. None of this is changed by this PR.\n\n- **Pump status storage:** with equal dates, or with the clock set back in between, the older status counts as the last one (wrong in 500 of 500 runs). This only affects the status sent to Nightscout when no pump is connected. Never dating a row at or before the previous one fixes it. That fix is not in this PR.\n- **Pump history, used for IOB:** this uses the date the pump driver reports. With equal dates, autosens and meal throw `pumpSuspendResumeMismatch`, or the resume is dropped. With swapped dates the resume is dropped, and IOB reads too low without an error.\n- **DanaKit** could cause such a swap when a suspend and resume done on the pump were read in one sync. Confirmed on a real Dana-i, fix in bastiaanv/DanaKit#79.\n\n## Not fixed here\n\n6 of the 48 full runs failed for other reasons:\n\n- `RemoteTreatmentGuardOrchestrationTests` in 3 runs, fixed in #1940.\n- The device log crash (`Unable to load persistent stores`) in 2 runs, fixed in #1939.\n- `WatchLogIngestTests/overlappingBatches` in 1 run, fixed in #1942.\n\nTogether with #1939, #1940 and #1942, 48 full runs of the unit tests were all green (40 on iOS 27.3, 8 on iOS 18.0).",
+      "number": 1944,
+      "title": "Fix Delayed Critical Alarms Ringing Late While Trio Is Suspended",
+      "body": "## Summary\n\nOn iOS 26+ with AlarmKit allowed, a critical alert with a delay can ring hours late. This affects the 2-hour \"Trio Not Active\" alarm.\n\nThe AlarmKit alarm was only scheduled once Trio's in-app timer for the alert fired. That timer stands still while iOS has Trio suspended. The matching system notification does arrive on time, but it is posted without sound, because AlarmKit is expected to ring. So nothing is heard until Trio runs long enough for the timer to catch up.\n\nSeen in a log from a device on iOS 26+: a critical alarm due after 120 min rang about 3 hours after its due time, seconds before Trio came to the foreground.\n\n## Changes\n\n- `CriticalAlertAlarmScheduler.scheduleAlarm` uses the alert's delay as the AlarmKit fire date, so the system rings it on time without Trio running.\n- `TrioAlertManager.issueAlert` hands delayed critical alerts to AlarmKit when they are issued. The in-app timer no longer rings those a second time.\n- If AlarmKit refuses the alarm, the system notification is scheduled again with its sound.\n- `alarmScheduler` always exists now. Before, an alarm set by an earlier launch could not be cancelled until something else had created the scheduler.\n- An alarm that is retracted or re-armed while AlarmKit is still scheduling it is cancelled or left to the newer one.\n\n## Testing\n\n- Full `Trio Tests` scheme: 1468 tests in 174 suites pass (iPhone 17 simulator, iOS 27.2). Includes a new test for the alarm's fire date.\n\n## Hotspots\n\n- `NotLoopingMonitor` retracts and re-issues its alerts after every loop, so the AlarmKit alarm is now cancelled and set again each time.\n- The alarm now also rings if Trio was terminated. For \"Trio Not Active\" that is intended.\n- A pump left suspended still triggers the alarm at 120 minutes, now even if Trio was force-quit. This includes intentional disconnects, such as swimming with a tubed pump.\n- An AlarmKit alarm rings until it is stopped. Trio still ends it after its usual burst, but when suspended only at its next wake.\n\n## Not changed\n\n- Time-sensitive warnings (20 to 100 min) are still normal notifications with \"Override Silence & Focus\" off. With it on, they are critical, so they are now scheduled as AlarmKit alarms too.\n- Without AlarmKit, delayed alerts behave as before.\n\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1941",
-      "mergedAt": "2026-12-31T01:08:31Z"
+      "url": "https://github.com/nightscout/Trio/pull/1944",
+      "mergedAt": "2027-01-01T10:10:48Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1943,
-      "title": "Watch log: name each upload's network, and keep batches that arrive late",
-      "body": "A small addition to PR#1825.\r\n\r\nEach of the watch's Nightscout requests now logs one line with the way it went, e.g. Nightscout request /api/v1/entries: via cellular:\r\n\r\n\"via cellular\" or \"via Wi-Fi or the iPhone\"\r\n\", low data\" in Low Data Mode\r\n\", no answer\" when it connected but nothing came back\r\n\"no connection made\" when no connection was set up or reused: a refused port, a DNS failure, a connect timeout, or watchOS not allowing the network (-1009 in the background)\r\n\r\nThe line is written from each request's own URLSessionTaskMetrics, in didFinishCollecting. There is no shared state, and the upload lines don't carry a route. A transaction counts as connected only if it set up a connection (connectEndDate) or reused an open one (isReusedConnection). NWPathMonitor can't tell on the watch: watchOS allows that low-level networking only to audio streaming apps (TN3135), and it reports \"no network\" even while uploads go through.\r\n\r\nHelps answer \"did the watch upload on its own cellular?\" from a log. An earlier version ran in the watch-mode testers' builds from 19 December, and their logs show both \"via cellular\" and \"via Wi-Fi or the iPhone\". This version is going into their next builds, to be checked on a real watch on cellular, on Wi-Fi and with the iPhone relaying.\r\n\r\n\r\nSecond commit: watch log batches that arrive out of order\r\n\r\nWatch log files can reach the iPhone out of order. A stuck transfer often arrives after newer ones. The phone only kept entries above its highest stored seq, so it dropped the late file's entries and still acknowledged them. A tester lost a whole day of watch log lines this way. This follows up on #1942, which handled batches that overlap.\r\n\r\nThe phone also stores entries above a gap, and keeps the ranges it has for each watch install.\r\nThe ack is the end of the unbroken run, so the watch resends what's missing below it.\r\nThe first file of each send says which seq it was sent after. If the watch's resend starts above that seq and the file arrived whole, the watch no longer has those entries, and the phone gives the gap up at once. Otherwise it waits 6 h.\r\nA new phone starts at the watch's first batch.\r\nTests cover late batches, resends, pruned rings, cut-off files and a new phone.\r\n\r\nClauded.\r\n",
+      "number": 1959,
+      "title": "Fix CalibrationService NaN when calibrations share the same sensor value",
+      "body": "When two or more calibrations share the same raw sensor value (for example, `100 -> 110` and `100 -> 116` mg/dL), `sum2 = average(xs * xs) - pow(average(xs), 2)` is `0`, so `BaseCalibrationService.slope` divides by zero (`NaN`). Because `min(max(Double.nan, 0.8), 1.25)` remains `NaN`, `intercept` also becomes `NaN`.\n\nIn `linearRegression(_:)`, `(intercept + slope * Double(x)).clamped(Config.minValue ... Config.maxValue)` hits `BinaryFloatingPoint.clamped` (`Interpolation.swift`), where `guard self < range.upperBound else { return range.upperBound }` evaluates `Double.nan < 500` as `false` and returns `500` (`500 mg/dL`) for every calibrated sensor reading instead of the expected `113 mg/dL` offset. `addCalibration(_:)` also accepts non-finite inputs without checking.\n\n## Changes\n\n- `CalibrationService.slope`: return `1` when `sum2 <= 0` or when intermediate/result values are not finite, so repeated sensor values compute a pure offset (matching single-point calibration).\n- `CalibrationService.intercept`: return `0` if the computed intercept is not finite.\n- `CalibrationService.addCalibration(_:)`: ignore entries with non-finite `x` or `y`.\n- `CalibrationsTests`: add `testIdenticalSensorValuesProduceFiniteOffset` covering `100 -> 110` and `100 -> 116`, verifying `slope == 1`, `intercept == 13`, and `Int(calibrate(value: 100)) == 113` (vs `500` on `dev`).\n\n## Testing\n\n- Ran `TrioTests/CalibrationTests` in the iOS Simulator (Xcode 27): 4/4 passed (the new test fails all 4 expectations on `dev`, where `Int(calibrate(value: 100))` returns `500`).\n- Not run: full `Trio Tests` suite or on-device calibration flow.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1943",
-      "mergedAt": "2026-12-31T06:08:53Z"
+      "url": "https://github.com/nightscout/Trio/pull/1959",
+      "mergedAt": "2027-01-01T09:54:30Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1943,
-      "title": "Watch log: name each upload's network, and keep batches that arrive late",
-      "body": "A small addition to PR#1825.\r\n\r\nEach of the watch's Nightscout requests now logs one line with the way it went, e.g. Nightscout request /api/v1/entries: via cellular:\r\n\r\n\"via cellular\" or \"via Wi-Fi or the iPhone\"\r\n\", low data\" in Low Data Mode\r\n\", no answer\" when it connected but nothing came back\r\n\"no connection made\" when no connection was set up or reused: a refused port, a DNS failure, a connect timeout, or watchOS not allowing the network (-1009 in the background)\r\n\r\nThe line is written from each request's own URLSessionTaskMetrics, in didFinishCollecting. There is no shared state, and the upload lines don't carry a route. A transaction counts as connected only if it set up a connection (connectEndDate) or reused an open one (isReusedConnection). NWPathMonitor can't tell on the watch: watchOS allows that low-level networking only to audio streaming apps (TN3135), and it reports \"no network\" even while uploads go through.\r\n\r\nHelps answer \"did the watch upload on its own cellular?\" from a log. An earlier version ran in the watch-mode testers' builds from 19 December, and their logs show both \"via cellular\" and \"via Wi-Fi or the iPhone\". This version is going into their next builds, to be checked on a real watch on cellular, on Wi-Fi and with the iPhone relaying.\r\n\r\n\r\nSecond commit: watch log batches that arrive out of order\r\n\r\nWatch log files can reach the iPhone out of order. A stuck transfer often arrives after newer ones. The phone only kept entries above its highest stored seq, so it dropped the late file's entries and still acknowledged them. A tester lost a whole day of watch log lines this way. This follows up on #1942, which handled batches that overlap.\r\n\r\nThe phone also stores entries above a gap, and keeps the ranges it has for each watch install.\r\nThe ack is the end of the unbroken run, so the watch resends what's missing below it.\r\nThe first file of each send says which seq it was sent after. If the watch's resend starts above that seq and the file arrived whole, the watch no longer has those entries, and the phone gives the gap up at once. Otherwise it waits 6 h.\r\nA new phone starts at the watch's first batch.\r\nTests cover late batches, resends, pruned rings, cut-off files and a new phone.\r\n\r\nClauded.\r\n",
+      "number": 1959,
+      "title": "Fix CalibrationService NaN when calibrations share the same sensor value",
+      "body": "When two or more calibrations share the same raw sensor value (for example, `100 -> 110` and `100 -> 116` mg/dL), `sum2 = average(xs * xs) - pow(average(xs), 2)` is `0`, so `BaseCalibrationService.slope` divides by zero (`NaN`). Because `min(max(Double.nan, 0.8), 1.25)` remains `NaN`, `intercept` also becomes `NaN`.\n\nIn `linearRegression(_:)`, `(intercept + slope * Double(x)).clamped(Config.minValue ... Config.maxValue)` hits `BinaryFloatingPoint.clamped` (`Interpolation.swift`), where `guard self < range.upperBound else { return range.upperBound }` evaluates `Double.nan < 500` as `false` and returns `500` (`500 mg/dL`) for every calibrated sensor reading instead of the expected `113 mg/dL` offset. `addCalibration(_:)` also accepts non-finite inputs without checking.\n\n## Changes\n\n- `CalibrationService.slope`: return `1` when `sum2 <= 0` or when intermediate/result values are not finite, so repeated sensor values compute a pure offset (matching single-point calibration).\n- `CalibrationService.intercept`: return `0` if the computed intercept is not finite.\n- `CalibrationService.addCalibration(_:)`: ignore entries with non-finite `x` or `y`.\n- `CalibrationsTests`: add `testIdenticalSensorValuesProduceFiniteOffset` covering `100 -> 110` and `100 -> 116`, verifying `slope == 1`, `intercept == 13`, and `Int(calibrate(value: 100)) == 113` (vs `500` on `dev`).\n\n## Testing\n\n- Ran `TrioTests/CalibrationTests` in the iOS Simulator (Xcode 27): 4/4 passed (the new test fails all 4 expectations on `dev`, where `Int(calibrate(value: 100))` returns `500`).\n- Not run: full `Trio Tests` suite or on-device calibration flow.\n",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1943",
-      "mergedAt": "2026-12-31T06:08:53Z"
+      "url": "https://github.com/nightscout/Trio/pull/1959",
+      "mergedAt": "2027-01-01T09:54:30Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1951,
-      "title": "Use Smoothed Glucose in Bolus Calculator (Fixes #1947)",
-      "body": "## Summary\n\nWith glucose smoothing on, oref works from smoothed glucose, but the bolus calculator and its detail sheet used raw readings. The correction dose and the numbers shown could therefore differ from what the algorithm sees. The calculator now uses the same value as oref via `BaseGlucoseStorage.algorithmGlucoseValue`: smoothed when it is available, raw for finger pricks and 38 readings.\n\n**Dosing impact:** with smoothing on, the correction part of the recommendation now follows smoothed glucose and smoothed delta. With smoothing off, nothing changes. The 54 mg/dL block and the \"Glucose is very low\" warning check the lower of raw and smoothed, so smoothing lag on a fast drop cannot hide a low.\n\n## Changes\n\n- `BolusCalculationManager`: current glucose and delta come from `algorithmGlucoseValue`. New optional `CalculationInput.rawBG` keeps the raw value for the low-glucose guard.\n- `TreatmentsStateModel` / `PopupView`: the detail sheet shows the same value, with a sparkles icon when it is smoothed. New `isGlucoseVeryLow` drives both low-glucose warnings.\n- `algorithmGlucoseValue`: `roundingBehavior` now defaults to the handler oref uses.\n- Removed the \"Trio would give\" row and its `algorithmSuggestedBolus` / test.\n\n## Testing\n\n- `BolusCalculatorTests`: 12/12 pass, iPhone 17 Pro simulator, iOS 27.2. New test: raw 50 / smoothed 70 → 0 U, and the correction uses 70.\n\nFixes #1947.\n",
+      "number": 1975,
+      "title": "Bump LoopKit and MedtrumKit",
+      "body": "Trio `dev` does not build with Xcode 26.2 because of an expression in LoopKit. This pulls in the fix and brings MedtrumKit up to date with upstream.\n\n## Changes\n  - LoopKit: fix the Xcode 26.2 build (LoopKit/LoopKit#744) and the watchOS build (LoopKit/LoopKit#740)\n  - MedtrumKit: merge 52 upstream commits, mainly patch records (jbr7rr/MedtrumKit#224): doses are checked against the patch's own records\n  - MedtrumKit: async delegate and `doseId` for the new driver, also open upstream as jbr7rr/MedtrumKit#237\n  - MedtrumKit: new critical alert when a bolus stalls, a possible occlusion. Silent tones are removed\n\n## Dosing\n  Trio's own dose calculation is unchanged. MedtrumKit now rounds temp basals and boluses down to the patch's 0.05 steps instead of to the nearest, so some are up to 0.025 U/h or 0.025 U lower than before. A bolus below 0.05 U is refused. How doses are confirmed and recorded has also changed, which feeds IOB.\n\n## Testing\n  - Pass on Xcode 27.2: 1492 Trio, 631 LoopKit and 727 MedtrumKit tests",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1951",
-      "mergedAt": "2026-12-30T16:53:36Z"
+      "url": "https://github.com/nightscout/Trio/pull/1975",
+      "mergedAt": "2027-01-01T06:33:27Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1951,
-      "title": "Use Smoothed Glucose in Bolus Calculator (Fixes #1947)",
-      "body": "## Summary\n\nWith glucose smoothing on, oref works from smoothed glucose, but the bolus calculator and its detail sheet used raw readings. The correction dose and the numbers shown could therefore differ from what the algorithm sees. The calculator now uses the same value as oref via `BaseGlucoseStorage.algorithmGlucoseValue`: smoothed when it is available, raw for finger pricks and 38 readings.\n\n**Dosing impact:** with smoothing on, the correction part of the recommendation now follows smoothed glucose and smoothed delta. With smoothing off, nothing changes. The 54 mg/dL block and the \"Glucose is very low\" warning check the lower of raw and smoothed, so smoothing lag on a fast drop cannot hide a low.\n\n## Changes\n\n- `BolusCalculationManager`: current glucose and delta come from `algorithmGlucoseValue`. New optional `CalculationInput.rawBG` keeps the raw value for the low-glucose guard.\n- `TreatmentsStateModel` / `PopupView`: the detail sheet shows the same value, with a sparkles icon when it is smoothed. New `isGlucoseVeryLow` drives both low-glucose warnings.\n- `algorithmGlucoseValue`: `roundingBehavior` now defaults to the handler oref uses.\n- Removed the \"Trio would give\" row and its `algorithmSuggestedBolus` / test.\n\n## Testing\n\n- `BolusCalculatorTests`: 12/12 pass, iPhone 17 Pro simulator, iOS 27.2. New test: raw 50 / smoothed 70 → 0 U, and the correction uses 70.\n\nFixes #1947.\n",
+      "number": 1975,
+      "title": "Bump LoopKit and MedtrumKit",
+      "body": "Trio `dev` does not build with Xcode 26.2 because of an expression in LoopKit. This pulls in the fix and brings MedtrumKit up to date with upstream.\n\n## Changes\n  - LoopKit: fix the Xcode 26.2 build (LoopKit/LoopKit#744) and the watchOS build (LoopKit/LoopKit#740)\n  - MedtrumKit: merge 52 upstream commits, mainly patch records (jbr7rr/MedtrumKit#224): doses are checked against the patch's own records\n  - MedtrumKit: async delegate and `doseId` for the new driver, also open upstream as jbr7rr/MedtrumKit#237\n  - MedtrumKit: new critical alert when a bolus stalls, a possible occlusion. Silent tones are removed\n\n## Dosing\n  Trio's own dose calculation is unchanged. MedtrumKit now rounds temp basals and boluses down to the patch's 0.05 steps instead of to the nearest, so some are up to 0.025 U/h or 0.025 U lower than before. A bolus below 0.05 U is refused. How doses are confirmed and recorded has also changed, which feeds IOB.\n\n## Testing\n  - Pass on Xcode 27.2: 1492 Trio, 631 LoopKit and 727 MedtrumKit tests",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1951",
-      "mergedAt": "2026-12-30T16:53:36Z"
+      "url": "https://github.com/nightscout/Trio/pull/1975",
+      "mergedAt": "2027-01-01T06:33:27Z"
     },
     {
       "repository": "gordolio/Trio",
-      "number": 1955,
-      "title": "LiveActivity: take the app's version and build number",
-      "body": "Follow-up to #1914, reported in the PR's comments: after an Xcode Cloud upload, App Store Connect warns\r\n\r\nITMS-90473: CFBundleShortVersionString Mismatch — LiveActivityExtension reports version 1.0, while Trio reports 1.1.0.\r\n\r\n#1914 aligned the watch app and the complication with the main app, but the LiveActivity extension still had MARKETING_VERSION = 1.0 and CURRENT_PROJECT_VERSION = 1.\r\n\r\nThis sets both in its Debug and Release configurations to the same values the other targets use:\r\n\r\nMARKETING_VERSION = \"$(APP_VERSION)\";\r\nCURRENT_PROJECT_VERSION = \"$(APP_BUILD_NUMBER)\";\r\n\r\nBoth come from Config.xcconfig, which is the project's base configuration, so nothing else changes. The only remaining 1.0 targets are the watch app's unit tests, which aren't shipped.\r\n\r\nThanks to @Vera1989 on #1914 for the report and the fix.",
+      "number": 1981,
+      "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+      "body": "Follow-up to #1959, from the review nits by @trioneer-dev.\n\n## Changes\n\n- `addCalibration` now returns whether the calibration was stored. A non-finite value is still dropped, and is now logged as a warning. \"Calibration added\" is only logged when it was stored.\n- `CalibrationsTests.swift`: `@Test(...)` and `func` are on one line, as SwiftFormat writes them.\n- New test: non-finite values are rejected.\n\nThe `isFinite` guards in `slope` and `intercept` are unchanged.\n\n## Testing\n\n`TrioTests/CalibrationTests`: 5/5 pass on the iPhone 16 (iOS 18.0) and iPhone 18 Pro (iOS 27.3) simulators.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1955",
-      "mergedAt": "2026-12-30T22:31:39Z"
+      "url": "https://github.com/nightscout/Trio/pull/1981",
+      "mergedAt": "2027-01-01T22:23:17Z"
     },
     {
       "repository": "nightscout/Trio",
-      "number": 1955,
-      "title": "LiveActivity: take the app's version and build number",
-      "body": "Follow-up to #1914, reported in the PR's comments: after an Xcode Cloud upload, App Store Connect warns\r\n\r\nITMS-90473: CFBundleShortVersionString Mismatch — LiveActivityExtension reports version 1.0, while Trio reports 1.1.0.\r\n\r\n#1914 aligned the watch app and the complication with the main app, but the LiveActivity extension still had MARKETING_VERSION = 1.0 and CURRENT_PROJECT_VERSION = 1.\r\n\r\nThis sets both in its Debug and Release configurations to the same values the other targets use:\r\n\r\nMARKETING_VERSION = \"$(APP_VERSION)\";\r\nCURRENT_PROJECT_VERSION = \"$(APP_BUILD_NUMBER)\";\r\n\r\nBoth come from Config.xcconfig, which is the project's base configuration, so nothing else changes. The only remaining 1.0 targets are the watch app's unit tests, which aren't shipped.\r\n\r\nThanks to @Vera1989 on #1914 for the report and the fix.",
+      "number": 1981,
+      "title": "fix(calibration): log dropped calibrations instead of reporting them as added",
+      "body": "Follow-up to #1959, from the review nits by @trioneer-dev.\n\n## Changes\n\n- `addCalibration` now returns whether the calibration was stored. A non-finite value is still dropped, and is now logged as a warning. \"Calibration added\" is only logged when it was stored.\n- `CalibrationsTests.swift`: `@Test(...)` and `func` are on one line, as SwiftFormat writes them.\n- New test: non-finite values are rejected.\n\nThe `isFinite` guards in `slope` and `intercept` are unchanged.\n\n## Testing\n\n`TrioTests/CalibrationTests`: 5/5 pass on the iPhone 16 (iOS 18.0) and iPhone 18 Pro (iOS 27.3) simulators.",
       "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1955",
-      "mergedAt": "2026-12-30T22:31:39Z"
-    },
-    {
-      "repository": "gordolio/Trio",
-      "number": 1938,
-      "title": "Migrate the pump status file after Core Data is loaded",
-      "body": "The old monitor/status.json was migrated when the pump status storage was created. A shortcut or remote command can create it before the Core Data stores are loaded, and saving at that point throws an exception that Swift cannot catch, so the app can crash on the first launch after updating from a version before 1.1.0. The migration now runs at startup together with the other JSON imports, after Core Data has been initialized. Same issue as the one found in the review of #1931.\n",
-      "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1938",
-      "mergedAt": "2026-12-30T16:52:05Z"
-    },
-    {
-      "repository": "nightscout/Trio",
-      "number": 1938,
-      "title": "Migrate the pump status file after Core Data is loaded",
-      "body": "The old monitor/status.json was migrated when the pump status storage was created. A shortcut or remote command can create it before the Core Data stores are loaded, and saving at that point throws an exception that Swift cannot catch, so the app can crash on the first launch after updating from a version before 1.1.0. The migration now runs at startup together with the other JSON imports, after Core Data has been initialized. Same issue as the one found in the review of #1931.\n",
-      "labels": [],
-      "url": "https://github.com/nightscout/Trio/pull/1938",
-      "mergedAt": "2026-12-30T16:52:05Z"
+      "url": "https://github.com/nightscout/Trio/pull/1981",
+      "mergedAt": "2027-01-01T22:23:17Z"
     }
   ],
   "includedCommits": [
     {
-      "sha": "d02bbbada0a968b31985d8d0fd2bdff23eea8382",
-      "subject": "test(pump): give each stored pump status its own date",
+      "sha": "ff6cf636d37a8dd87e656c6447fec3a01d178e7f",
+      "subject": "Ring delayed critical alarms on time while suspended",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-24T16:17:17-07:00"
+    },
+    {
+      "sha": "9090e57b23ae65820f693b3c61c1ab5b2fcce32e",
+      "subject": "Fix CalibrationService NaN trap when calibrations share the same sensor value",
+      "author": "Iskander Vafin",
+      "authoredAt": "2026-12-29T01:21:01+03:00"
+    },
+    {
+      "sha": "1a636f4524aac03e72f45a83e5407ea21c505b2c",
+      "subject": "Bump LoopKit to fix Xcode 26.2 builds",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-31T11:40:46-07:00"
+    },
+    {
+      "sha": "b4eb12729c59087597682857a81433720d5b8fda",
+      "subject": "Bump MedtrumKit to patch records",
+      "author": "dnzxy",
+      "authoredAt": "2026-12-31T11:40:46-07:00"
+    },
+    {
+      "sha": "f16648212a7d0567e94bcae458e30499a1d4019b",
+      "subject": "Merge pull request #1975 from dnzxy/update/loopkit-medtrumkit",
+      "author": "Deniz \"Dan\" Cengiz",
+      "authoredAt": "2026-12-31T23:33:26-07:00"
+    },
+    {
+      "sha": "cc355486a2403df96ae8c2def2d425e4b9902529",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.29 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T06:34:26Z"
+    },
+    {
+      "sha": "ff3042e7a5763aea913227e4eceb7c92661309be",
+      "subject": "Merge pull request #1959 from d3xr/fix/calibration-identical-sensor-values",
+      "author": "ETolboom",
+      "authoredAt": "2027-01-01T10:54:29+01:00"
+    },
+    {
+      "sha": "820517a6522ce168b27a8b997a23d683996dd30f",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.30 [skip ci]",
+      "author": "github-actions[bot]",
+      "authoredAt": "2027-01-01T09:54:40Z"
+    },
+    {
+      "sha": "e48e4c22be08538751a40465fec6750a2e803599",
+      "subject": "fix(calibration): log dropped calibrations instead of reporting them as added",
       "author": "Erik Tolboom",
-      "authoredAt": "2026-12-24T13:45:14+01:00"
+      "authoredAt": "2027-01-01T11:02:21+01:00"
     },
     {
-      "sha": "e3464137d21edbb70b74d626f6bd2efe2a8f9a1d",
-      "subject": "Watch readings upload: the log says which way each upload went",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-24T20:48:48Z"
-    },
-    {
-      "sha": "1555e662ccc515510e55a771dd220d5f0ee771d5",
-      "subject": "Watch log: a batch that arrives after a newer one is still stored",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-24T23:29:51Z"
-    },
-    {
-      "sha": "69f56e96b1531812e8566992f2808d9832f99bc3",
-      "subject": "Watch upload log: each request logs its own route; no route when none connected",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-25T23:07:00Z"
-    },
-    {
-      "sha": "187bc3ba4af8f52f46b780909decfbda84f1e6f5",
-      "subject": "Merge branch 'dev' into feature/watch-upload-network",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-25T17:15:14-06:00"
-    },
-    {
-      "sha": "10836016bc4817840cc8aa2fe1dd987f35ce77ea",
-      "subject": "Use smoothed glucose in bolus calculator (#1947)",
-      "author": "dnzxy",
-      "authoredAt": "2026-12-26T22:39:07-07:00"
-    },
-    {
-      "sha": "36dc3ca14e7956980e6893349b6ec3c9c867ed5a",
-      "subject": "Remove algorithm bolus row from bolus details (#1947)",
-      "author": "dnzxy",
-      "authoredAt": "2026-12-26T22:39:07-07:00"
-    },
-    {
-      "sha": "3f905fc86f3871b97cd13b4bc8619047a513db1f",
-      "subject": "Merge branch 'dev' into feature/watch-upload-network",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-27T06:39:25-06:00"
-    },
-    {
-      "sha": "29fb1fbb0cb8173617e57c8b70c730df60dab629",
-      "subject": "Watch log ingest: a given-up gap is still stored when it comes; first contact uses the watch's ack",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-27T22:25:19Z"
-    },
-    {
-      "sha": "690265fcf2d0a7432473ed888a75a0184683d939",
-      "subject": "Merge branch 'dev' into feature/watch-upload-network",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-27T20:47:07-06:00"
-    },
-    {
-      "sha": "36613d921c04a8f64c18263cc1e88a2ebf948775",
-      "subject": "LiveActivity: take the app's version and build number",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-28T11:27:36Z"
-    },
-    {
-      "sha": "4590fdc04b815cad4740d0c8d0b6ba3258b89537",
-      "subject": "Keep track of whether the current value is a finger prick.",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-29T22:28:47-07:00"
-    },
-    {
-      "sha": "ccf4bf5d6e0f1f73f6427e5137d4e4b2bbe023f1",
-      "subject": "Set it next to the smoothed flag.",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-29T22:28:57-07:00"
-    },
-    {
-      "sha": "8a80da3b6cab4c48c3f1e9e66064113e4a316b54",
-      "subject": "Move into helper",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-29T22:29:27-07:00"
-    },
-    {
-      "sha": "eaa1b6d81cca1ac159b72b213be42b834d56a72e",
-      "subject": "Add current glucose marker helper (#1947)",
-      "author": "dnzxy",
-      "authoredAt": "2026-12-29T22:32:32-07:00"
-    },
-    {
-      "sha": "222632b8bdfe206274d05aa384fc138df56d9ca0",
-      "subject": "1/4 Apply suggestion from @ETolboom",
+      "sha": "b3af322e3e423df7e513b00d4e1ac7b14b493729",
+      "subject": "Merge pull request #1944 from dnzxy/fix/delayed-critical-alarms",
       "author": "ETolboom",
-      "authoredAt": "2026-12-30T10:14:49+01:00"
+      "authoredAt": "2027-01-01T11:10:47+01:00"
     },
     {
-      "sha": "30f2f8170ae6b457e72aa0878bbad3583794825c",
-      "subject": "2/4 Apply suggestion from @ETolboom",
-      "author": "ETolboom",
-      "authoredAt": "2026-12-30T10:15:06+01:00"
-    },
-    {
-      "sha": "75d4ca60ab8e3c92d886a53c7ea128a1c075cd5f",
-      "subject": "3/4 Apply suggestion from @ETolboom",
-      "author": "ETolboom",
-      "authoredAt": "2026-12-30T10:15:17+01:00"
-    },
-    {
-      "sha": "d41907b5ad03e3ca87301ae805d4ace97489e257",
-      "subject": "4/4 Apply suggestion from @ETolboom",
-      "author": "ETolboom",
-      "authoredAt": "2026-12-30T10:15:29+01:00"
-    },
-    {
-      "sha": "ee51fa9bcc6915b50a8db971a4f17b99fa249cf9",
-      "subject": "Merge branch 'dev' into fix/live-activity-version",
-      "author": "kristinkand",
-      "authoredAt": "2026-12-30T05:18:07-06:00"
-    },
-    {
-      "sha": "f3fcabbc63ed2e2bc659013433c4266dabc68a6f",
-      "subject": "Migrate the pump status file once the persistent stores are loaded (#1938)",
-      "author": "Jonas Björkert",
-      "authoredAt": "2026-12-30T17:52:04+01:00"
-    },
-    {
-      "sha": "f02280a245818fdc5c986a7292cda7f5bbf0a85c",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.24 [skip ci]",
+      "sha": "d3721cd097aa0c221fe8fc5a68d473a471badd57",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.31 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-30T16:52:18Z"
+      "authoredAt": "2027-01-01T10:11:26Z"
     },
     {
-      "sha": "31cad2190114ef3c64e19f5000c2bd124174330c",
-      "subject": "Merge pull request #1951 from dnzxy/fix/bolus-calc-smoothed-glucose",
+      "sha": "49c03c91bbeb7fa638e77aacfde58304da4250c2",
+      "subject": "Merge pull request #1981 from ETolboom/fix/calibration-followup",
       "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-30T09:53:35-07:00"
+      "authoredAt": "2027-01-01T15:23:16-07:00"
     },
     {
-      "sha": "c8e685dd6a7b80fdb0dc5099b821fc448775f9d4",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.25 [skip ci]",
+      "sha": "cae0c29027380456a66daa693a6c64684ecd27a1",
+      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.32 [skip ci]",
       "author": "github-actions[bot]",
-      "authoredAt": "2026-12-30T16:53:52Z"
+      "authoredAt": "2027-01-01T22:23:31Z"
     },
     {
-      "sha": "e4970267138a351cb77b1af974426304cd50a09b",
-      "subject": "Merge pull request #1955 from kristinkand/fix/live-activity-version",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-30T15:31:38-07:00"
-    },
-    {
-      "sha": "feb1c0c8f70fb821bb73e2380147641c20514b0e",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.26 [skip ci]",
-      "author": "github-actions[bot]",
-      "authoredAt": "2026-12-30T22:31:54Z"
-    },
-    {
-      "sha": "4b699eb3c39f14d2a7e35055dcdc2f98a32958c3",
-      "subject": "Merge pull request #1941 from ETolboom/fix/pump-status-history-order",
-      "author": "Deniz \"Dan\" Cengiz",
-      "authoredAt": "2026-12-30T18:08:30-07:00"
-    },
-    {
-      "sha": "7b662d954b010e97c3bf582a8244caf4cd9fb05a",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.27 [skip ci]",
-      "author": "github-actions[bot]",
-      "authoredAt": "2026-12-31T01:08:45Z"
-    },
-    {
-      "sha": "c98264c42841a001cf9a2df83c588c3a741316c6",
-      "subject": "Merge pull request #1943 from kristinkand/feature/watch-upload-network",
-      "author": "trioneer-dev",
-      "authoredAt": "2026-12-30T23:08:52-07:00"
-    },
-    {
-      "sha": "6a44d980f6a0f04b7d5568dff7edd30c8cc7f4c1",
-      "subject": "CI: Bump APP_DEV_VERSION to 1.1.0.28 [skip ci]",
-      "author": "github-actions[bot]",
-      "authoredAt": "2026-12-31T06:09:08Z"
-    },
-    {
-      "sha": "ab5442b532304e3940e0f474c9e918e23e96350b",
+      "sha": "9e3994a4b557a614db3b538def9f88ef4c71871e",
       "subject": "Merge branch 'nightscout:dev' into dev",
       "author": "Gordon Child",
-      "authoredAt": "2026-12-31T15:23:38-06:00"
+      "authoredAt": "2027-01-02T07:19:37-06:00"
     }
   ],
   "includedFiles": [
@@ -520,67 +373,35 @@
     },
     {
       "status": "M",
-      "path": "Trio Watch App Extension/Devices/WatchNightscoutUploader.swift"
+      "path": "LoopKit"
     },
     {
       "status": "M",
-      "path": "Trio Watch App Extension/Helper/WatchLogger.swift"
+      "path": "MedtrumKit"
     },
     {
       "status": "M",
-      "path": "Trio.xcodeproj/project.pbxproj"
+      "path": "Trio/Sources/APS/CGM/Calibrations/CalibrationService.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/APS/Storage/GlucoseStorage.swift"
+      "path": "Trio/Sources/Modules/Calibrations/CalibrationsStateModel.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/APS/Storage/PumpStatusStorage.swift"
+      "path": "Trio/Sources/Services/Alerts/CriticalAlertAlarmScheduler.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Application/TrioApp.swift"
+      "path": "Trio/Sources/Services/Alerts/TrioAlertManager.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Logger/Watch/WatchLogEntry.swift"
+      "path": "TrioTests/CalibrationsTests.swift"
     },
     {
       "status": "M",
-      "path": "Trio/Sources/Logger/Watch/WatchLogIngest.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/TreatmentsStateModel.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/PopupView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Modules/Treatments/View/TreatmentsRootView.swift"
-    },
-    {
-      "status": "M",
-      "path": "Trio/Sources/Services/BolusCalculator/BolusCalculationManager.swift"
-    },
-    {
-      "status": "D",
-      "path": "TrioTests/AlgorithmSuggestedBolusTests.swift"
-    },
-    {
-      "status": "M",
-      "path": "TrioTests/BolusCalculatorTests/BolusCalculatorTests.swift"
-    },
-    {
-      "status": "M",
-      "path": "TrioTests/CoreDataTests/PumpStatusStorageTests.swift"
-    },
-    {
-      "status": "M",
-      "path": "TrioTests/Logging/WatchLogIngestTests.swift"
+      "path": "TrioTests/CriticalAlertAudioPlayerTests.swift"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "inputHash": "70df3927fdb3e41bb821305e04e600b06f49cdc0b69607ef3fb9860f5441f72a",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1975",
+    "title": "Medtrum dosing and bolus stall alert",
+    "changes": [
+      "Medtrum-connected doses are rounded down to 0.05 U steps and boluses under 0.05 U are refused.",
+      "A new critical alert notifies you if a bolus stalls (possible occlusion)."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1975",
+      "commit:b4eb12729c59",
+      "diff:e0bc3a78a49e"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

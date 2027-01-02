@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trio Build 9e3994a</title>
+  <style>
+    :root { color-scheme: light dark; font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
+    body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    section { margin-top: 2.5rem; }
+    article { border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); padding: 1rem 0; }
+    .sources, footer { font-size: .875rem; opacity: .8; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trio Build 9e3994a</h1>
+    <p>Built 2027-01-02T13:28:26.000Z from <code>ab5442b..9e3994a</code>.</p>
+    <section><h2>Highlights</h2><article><h3>Delayed critical alarms ring on time</h3><ul><li>Delayed critical alarms now sound on schedule even if Trio is suspended.</li><li>The two-hour &quot;Trio Not Active&quot; alarm will ring at its intended time.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1944" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Fix CGM calibration NaN with identical sensor values</h3><ul><li>Calibrations with identical sensor values now produce a correct finite offset instead of 500 mg/dL.</li><li>Non-finite (invalid) calibration entries are ignored.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1959" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Medtrum dosing and bolus stall alert</h3><ul><li>Medtrum-connected doses are rounded down to 0.05 U steps and boluses under 0.05 U are refused.</li><li>A new critical alert notifies you if a bolus stalls (possible occlusion).</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1975" rel="noreferrer">View source on GitHub</a></p></article>
+<article><h3>Dropped calibrations are logged, not marked added</h3><ul><li>Non-finite calibration values are dropped and logged as warnings.</li><li>The &quot;Calibration added&quot; message appears only when a calibration is actually stored.</li></ul><p class="sources"><a href="https://github.com/nightscout/Trio/pull/1981" rel="noreferrer">View source on GitHub</a></p></article></section>
+  </main>
+  <footer>
+    <p><a href="https://github.com/gordolio/Trio/actions/runs/53302968351">Source workflow 53302968351</a></p>
+  </footer>
+</body>
+</html>

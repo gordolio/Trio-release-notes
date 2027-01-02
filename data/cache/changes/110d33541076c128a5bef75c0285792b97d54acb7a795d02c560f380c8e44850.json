@@ -1,0 +1,22 @@
+{
+  "inputHash": "f36f4372701d674c9259cd7c1c570a80873a27b88d8017c23d95a29012a32df0",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1959",
+    "title": "Fix CGM calibration NaN with identical sensor values",
+    "changes": [
+      "Calibrations with identical sensor values now produce a correct finite offset instead of 500 mg/dL.",
+      "Non-finite (invalid) calibration entries are ignored."
+    ],
+    "category": "pump-and-cgm",
+    "sourceIds": [
+      "pr:nightscout/Trio#1959",
+      "diff:110d33541076"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "inputHash": "6b66766e3575b731828937b62a9b001b907b79478d1869bfed9f70517098503c",
+  "promptVersion": "7",
+  "schemaVersion": "2",
+  "requestedModel": "openai/gpt-5-mini",
+  "responseModel": "openai/gpt-5-mini",
+  "summary": {
+    "changeId": "pr:nightscout/Trio#1944",
+    "title": "Delayed critical alarms ring on time",
+    "changes": [
+      "Delayed critical alarms now sound on schedule even if Trio is suspended.",
+      "The two-hour \"Trio Not Active\" alarm will ring at its intended time."
+    ],
+    "category": "alerting-and-safety",
+    "sourceIds": [
+      "pr:nightscout/Trio#1944",
+      "diff:b1a426fe03ba"
+    ],
+    "confidence": "high",
+    "humanReviewRequired": false
+  }
+}
